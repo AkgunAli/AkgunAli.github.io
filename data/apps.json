@@ -1,6 +1,6 @@
 {
   "$comment": "OTOMATİK ÜRETİLİR — elle düzenlemeyin. scripts/build.mjs --sync tarafından App Store'dan çekilir. Kısa açıklama/isim değişiklikleri için data/appstore.json içindeki overrides alanını kullanın.",
-  "syncedAt": "2026-11-27T13:52:14.089Z",
+  "syncedAt": "2026-11-29T13:24:04.701Z",
   "developer": {
     "id": 1672967762,
     "name": "Ali Akgun",
@@ -29,6 +29,58 @@
         "name": "Anlat Bul - Çocuklar İçin Tabu",
         "genre": "Games",
         "description": "CodingTech ‘Anlat Bul- Çocuklar İçin Tabu’ uygulaması, eğlenceli ve eğitici oyunlarıyla çocuklara kelimeleri öğrenme. ve keşfetme fırsatı sunuyor .\n \nCodingTech Bilişim’den çocukların çok seveceği, anne babaların çok faydalı bulacağı bir oyun daha: Anlat Bul- Çocuklar İçin Tabu!"
+      },
+      "rating": 5,
+      "ratingCount": 4
+    },
+    {
+      "id": 6769936058,
+      "url": "https://apps.apple.com/app/id6769936058",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/4a/9f/bc4a9f11-368d-d8af-9f7e-385188396abf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-05-20T07:00:00Z",
+      "updated": "2026-11-13T22:20:00Z",
+      "version": "1.4",
+      "price": 0,
+      "tr": {
+        "name": "Deutsch mit Ali Abi: A1-B2",
+        "genre": "Education",
+        "description": "Deutsch mit Ali Abi: A1-B2 is a simple, fun and practical German learning app designed to help you improve your German step by step.\n\nLearn German words organized by A1, A2, B1 and B2 levels, listen to pronunciations, practice with dialogs and stories, and build your vocabulary through daily exercises.\n\nThe app is more than a vocabulary list. You can practice with word cards, matching games, balloon word games, writing templates and letter examples.\n\nYou can also chat with Ali Abi, your AI German speaking partner, to practice real conversation and use the words you learn in a more natural way.\n\nThe app supports Turkish, English, Spanish, French, Italian, Portuguese, Russian, Japanese and Korean, so you can learn German words with meanings in your own language.\n\nKey features:\n\n• German words organized by A1, A2, B1 and B2 levels\n• Word of the day and daily vocabulary practice\n• Audio pronunciation support\n• Dialog and story listening practice\n• Word cards and meaning reveal system\n• Matching and balloon vocabulary games\n• German writing templates and letter examples\n• AI-powered German conversation with Ali Abi\n• Multilingual word meanings\n• Clean, modern and easy-to-use design\n\nMake German vocabulary, listening, writing and speaking practice easier and more enjoyable with Deutsch mit Ali Abi."
+      },
+      "en": {
+        "name": "Deutsch mit Ali Abi: A1-B2",
+        "genre": "Education",
+        "description": "Deutsch mit Ali Abi: A1-B2 is a simple, fun and practical German learning app designed to help you improve your German step by step.\n\nLearn German words organized by A1, A2, B1 and B2 levels, listen to pronunciations, practice with dialogs and stories, and build your vocabulary through daily exercises.\n\nThe app is more than a vocabulary list. You can practice with word cards, matching games, balloon word games, writing templates and letter examples.\n\nYou can also chat with Ali Abi, your AI German speaking partner, to practice real conversation and use the words you learn in a more natural way.\n\nThe app supports Turkish, English, Spanish, French, Italian, Portuguese, Russian, Japanese and Korean, so you can learn German words with meanings in your own language.\n\nKey features:\n\n• German words organized by A1, A2, B1 and B2 levels\n• Word of the day and daily vocabulary practice\n• Audio pronunciation support\n• Dialog and story listening practice\n• Word cards and meaning reveal system\n• Matching and balloon vocabulary games\n• German writing templates and letter examples\n• AI-powered German conversation with Ali Abi\n• Multilingual word meanings\n• Clean, modern and easy-to-use design\n\nMake German vocabulary, listening, writing and speaking practice easier and more enjoyable with Deutsch mit Ali Abi."
+      },
+      "de": {
+        "name": "Deutsch mit Ali Abi: A1-B2",
+        "genre": "Education",
+        "description": "Deutsch mit Ali Abi: A1-B2 is a simple, fun and practical German learning app designed to help you improve your German step by step.\n\nLearn German words organized by A1, A2, B1 and B2 levels, listen to pronunciations, practice with dialogs and stories, and build your vocabulary through daily exercises.\n\nThe app is more than a vocabulary list. You can practice with word cards, matching games, balloon word games, writing templates and letter examples.\n\nYou can also chat with Ali Abi, your AI German speaking partner, to practice real conversation and use the words you learn in a more natural way.\n\nThe app supports Turkish, English, Spanish, French, Italian, Portuguese, Russian, Japanese and Korean, so you can learn German words with meanings in your own language.\n\nKey features:\n\n• German words organized by A1, A2, B1 and B2 levels\n• Word of the day and daily vocabulary practice\n• Audio pronunciation support\n• Dialog and story listening practice\n• Word cards and meaning reveal system\n• Matching and balloon vocabulary games\n• German writing templates and letter examples\n• AI-powered German conversation with Ali Abi\n• Multilingual word meanings\n• Clean, modern and easy-to-use design\n\nMake German vocabulary, listening, writing and speaking practice easier and more enjoyable with Deutsch mit Ali Abi."
+      },
+      "rating": 5,
+      "ratingCount": 3
+    },
+    {
+      "id": 6759639265,
+      "url": "https://apps.apple.com/app/id6759639265",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/34/fe/2534fe19-2759-b813-1fd1-ebc71098b4d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-02-26T08:00:00Z",
+      "updated": "2026-04-25T08:51:43Z",
+      "version": "1.5",
+      "price": 0,
+      "tr": {
+        "name": "Quran Qibla Prayer Times Pro",
+        "genre": "Reference",
+        "description": "With its modern and user-friendly design, Quran Mubin will be your closest companion in your daily religious life. Whether you read the Holy Quran, follow prayer times, or find your Qibla in seconds.\n\nKey Features:\n\nHoly Quran: The Quran is with you at any time with different translations and impressive recitations.\n\nPrecise Prayer Times: The most accurate times and adhan reminders based on your location.\n\nQibla Finder: Accurate direction all over the world with advanced compass technology.\n\nDaily Hadith and Dhikr: Start each day with a hadith, track your tasbihat with the dhikr counter feature.\n\nMulti-Language Support: Available in 10 different languages.\n\nQuran Mubin is designed with an ad-free and simple structure to focus entirely on your worship. Download now and start your spiritual journey."
+      },
+      "en": {
+        "name": "Quran Qibla Prayer Times Pro",
+        "genre": "Reference",
+        "description": "With its modern and user-friendly design, Quran Mubin will be your closest companion in your daily religious life. Whether you read the Holy Quran, follow prayer times, or find your Qibla in seconds.\n\nKey Features:\n\nHoly Quran: The Quran is with you at any time with different translations and impressive recitations.\n\nPrecise Prayer Times: The most accurate times and adhan reminders based on your location.\n\nQibla Finder: Accurate direction all over the world with advanced compass technology.\n\nDaily Hadith and Dhikr: Start each day with a hadith, track your tasbihat with the dhikr counter feature.\n\nMulti-Language Support: Available in 10 different languages.\n\nQuran Mubin is designed with an ad-free and simple structure to focus entirely on your worship. Download now and start your spiritual journey."
+      },
+      "de": {
+        "name": "Koran Qibla Gebetszeiten Pro",
+        "genre": "Reference",
+        "description": "Mit seinem modernen und benutzerfreundlichen Design wird Quran Mubin Ihr engster Begleiter in Ihrem täglichen religiösen Leben sein. Lesen Sie den Heiligen Koran, verfolgen Sie die Gebetszeiten or find your Qibla in seconds.\n\nHauptmerkmale:\n\nHeiliger Koran: Der Koran ist jederzeit bei Ihnen mit verschiedenen Übersetzungen und beeindruckenden Rezitationen.\n\nPräzise Gebetszeiten: Die genauesten Zeiten und Adhan-Erinnerungen basierend auf Ihrem Standort.\n\nQibla-Finder: Genaue Richtung auf der ganzen Welt mit fortschrittlicher Kompasstechnologie.\n\nTäglich Hadith und Dhikr: Beginnen Sie jeden Tag mit einem Hadith, verfolgen Sie Ihre Tasbihat mit der Dhikr-Zähler-Funktion.\n\nMehrsprachige Unterstützung: Verfügbar in 10 verschiedenen Sprachen.\n\nQuran Mubin ist mit einer werbefreien und einfachen Struktur konzipiert, damit Sie sich ganz auf Ihren Gottesdienst konzentrieren können. Laden Sie es jetzt herunter und beginnen Sie Ihre spirituelle Reise."
       },
       "rating": 5,
       "ratingCount": 4
@@ -86,32 +138,6 @@
       "ratingCount": 0
     },
     {
-      "id": 6759639265,
-      "url": "https://apps.apple.com/app/id6759639265",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/34/fe/2534fe19-2759-b813-1fd1-ebc71098b4d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-02-26T08:00:00Z",
-      "updated": "2026-04-25T08:51:43Z",
-      "version": "1.5",
-      "price": 0,
-      "tr": {
-        "name": "Quran Qibla Prayer Times Pro",
-        "genre": "Reference",
-        "description": "With its modern and user-friendly design, Quran Mubin will be your closest companion in your daily religious life. Whether you read the Holy Quran, follow prayer times, or find your Qibla in seconds.\n\nKey Features:\n\nHoly Quran: The Quran is with you at any time with different translations and impressive recitations.\n\nPrecise Prayer Times: The most accurate times and adhan reminders based on your location.\n\nQibla Finder: Accurate direction all over the world with advanced compass technology.\n\nDaily Hadith and Dhikr: Start each day with a hadith, track your tasbihat with the dhikr counter feature.\n\nMulti-Language Support: Available in 10 different languages.\n\nQuran Mubin is designed with an ad-free and simple structure to focus entirely on your worship. Download now and start your spiritual journey."
-      },
-      "en": {
-        "name": "Quran Qibla Prayer Times Pro",
-        "genre": "Reference",
-        "description": "With its modern and user-friendly design, Quran Mubin will be your closest companion in your daily religious life. Whether you read the Holy Quran, follow prayer times, or find your Qibla in seconds.\n\nKey Features:\n\nHoly Quran: The Quran is with you at any time with different translations and impressive recitations.\n\nPrecise Prayer Times: The most accurate times and adhan reminders based on your location.\n\nQibla Finder: Accurate direction all over the world with advanced compass technology.\n\nDaily Hadith and Dhikr: Start each day with a hadith, track your tasbihat with the dhikr counter feature.\n\nMulti-Language Support: Available in 10 different languages.\n\nQuran Mubin is designed with an ad-free and simple structure to focus entirely on your worship. Download now and start your spiritual journey."
-      },
-      "de": {
-        "name": "Koran Qibla Gebetszeiten Pro",
-        "genre": "Reference",
-        "description": "Mit seinem modernen und benutzerfreundlichen Design wird Quran Mubin Ihr engster Begleiter in Ihrem täglichen religiösen Leben sein. Lesen Sie den Heiligen Koran, verfolgen Sie die Gebetszeiten or find your Qibla in seconds.\n\nHauptmerkmale:\n\nHeiliger Koran: Der Koran ist jederzeit bei Ihnen mit verschiedenen Übersetzungen und beeindruckenden Rezitationen.\n\nPräzise Gebetszeiten: Die genauesten Zeiten und Adhan-Erinnerungen basierend auf Ihrem Standort.\n\nQibla-Finder: Genaue Richtung auf der ganzen Welt mit fortschrittlicher Kompasstechnologie.\n\nTäglich Hadith und Dhikr: Beginnen Sie jeden Tag mit einem Hadith, verfolgen Sie Ihre Tasbihat mit der Dhikr-Zähler-Funktion.\n\nMehrsprachige Unterstützung: Verfügbar in 10 verschiedenen Sprachen.\n\nQuran Mubin ist mit einer werbefreien und einfachen Struktur konzipiert, damit Sie sich ganz auf Ihren Gottesdienst konzentrieren können. Laden Sie es jetzt herunter und beginnen Sie Ihre spirituelle Reise."
-      },
-      "rating": 5,
-      "ratingCount": 4
-    },
-    {
       "id": 6762889649,
       "url": "https://apps.apple.com/app/id6762889649",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/f6/c7/07f6c797-a3fc-2f93-d95a-04a4be9d6e87/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
@@ -136,32 +162,6 @@
       },
       "rating": 5,
       "ratingCount": 1
-    },
-    {
-      "id": 6769936058,
-      "url": "https://apps.apple.com/app/id6769936058",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/4a/9f/bc4a9f11-368d-d8af-9f7e-385188396abf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-05-20T07:00:00Z",
-      "updated": "2026-11-13T22:20:00Z",
-      "version": "1.4",
-      "price": 0,
-      "tr": {
-        "name": "Deutsch mit Ali Abi: A1-B2",
-        "genre": "Education",
-        "description": "Deutsch mit Ali Abi: A1-B2 is a simple, fun and practical German learning app designed to help you improve your German step by step.\n\nLearn German words organized by A1, A2, B1 and B2 levels, listen to pronunciations, practice with dialogs and stories, and build your vocabulary through daily exercises.\n\nThe app is more than a vocabulary list. You can practice with word cards, matching games, balloon word games, writing templates and letter examples.\n\nYou can also chat with Ali Abi, your AI German speaking partner, to practice real conversation and use the words you learn in a more natural way.\n\nThe app supports Turkish, English, Spanish, French, Italian, Portuguese, Russian, Japanese and Korean, so you can learn German words with meanings in your own language.\n\nKey features:\n\n• German words organized by A1, A2, B1 and B2 levels\n• Word of the day and daily vocabulary practice\n• Audio pronunciation support\n• Dialog and story listening practice\n• Word cards and meaning reveal system\n• Matching and balloon vocabulary games\n• German writing templates and letter examples\n• AI-powered German conversation with Ali Abi\n• Multilingual word meanings\n• Clean, modern and easy-to-use design\n\nMake German vocabulary, listening, writing and speaking practice easier and more enjoyable with Deutsch mit Ali Abi."
-      },
-      "en": {
-        "name": "Deutsch mit Ali Abi: A1-B2",
-        "genre": "Education",
-        "description": "Deutsch mit Ali Abi: A1-B2 is a simple, fun and practical German learning app designed to help you improve your German step by step.\n\nLearn German words organized by A1, A2, B1 and B2 levels, listen to pronunciations, practice with dialogs and stories, and build your vocabulary through daily exercises.\n\nThe app is more than a vocabulary list. You can practice with word cards, matching games, balloon word games, writing templates and letter examples.\n\nYou can also chat with Ali Abi, your AI German speaking partner, to practice real conversation and use the words you learn in a more natural way.\n\nThe app supports Turkish, English, Spanish, French, Italian, Portuguese, Russian, Japanese and Korean, so you can learn German words with meanings in your own language.\n\nKey features:\n\n• German words organized by A1, A2, B1 and B2 levels\n• Word of the day and daily vocabulary practice\n• Audio pronunciation support\n• Dialog and story listening practice\n• Word cards and meaning reveal system\n• Matching and balloon vocabulary games\n• German writing templates and letter examples\n• AI-powered German conversation with Ali Abi\n• Multilingual word meanings\n• Clean, modern and easy-to-use design\n\nMake German vocabulary, listening, writing and speaking practice easier and more enjoyable with Deutsch mit Ali Abi."
-      },
-      "de": {
-        "name": "Deutsch mit Ali Abi: A1-B2",
-        "genre": "Education",
-        "description": "Deutsch mit Ali Abi: A1-B2 is a simple, fun and practical German learning app designed to help you improve your German step by step.\n\nLearn German words organized by A1, A2, B1 and B2 levels, listen to pronunciations, practice with dialogs and stories, and build your vocabulary through daily exercises.\n\nThe app is more than a vocabulary list. You can practice with word cards, matching games, balloon word games, writing templates and letter examples.\n\nYou can also chat with Ali Abi, your AI German speaking partner, to practice real conversation and use the words you learn in a more natural way.\n\nThe app supports Turkish, English, Spanish, French, Italian, Portuguese, Russian, Japanese and Korean, so you can learn German words with meanings in your own language.\n\nKey features:\n\n• German words organized by A1, A2, B1 and B2 levels\n• Word of the day and daily vocabulary practice\n• Audio pronunciation support\n• Dialog and story listening practice\n• Word cards and meaning reveal system\n• Matching and balloon vocabulary games\n• German writing templates and letter examples\n• AI-powered German conversation with Ali Abi\n• Multilingual word meanings\n• Clean, modern and easy-to-use design\n\nMake German vocabulary, listening, writing and speaking practice easier and more enjoyable with Deutsch mit Ali Abi."
-      },
-      "rating": 5,
-      "ratingCount": 3
     },
     {
       "id": 6768466757,
