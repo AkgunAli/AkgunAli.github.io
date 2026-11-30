@@ -1,5 +1,26 @@
 [
   {
+    "id": "deutschmitaliabi",
+    "url": "https://deutschmitaliabi.com/",
+    "domain": "deutschmitaliabi.com",
+    "icon": "assets/img/deutschmitaliabi.webp",
+    "tr": {
+      "name": "Deutsch mit Ali Abi",
+      "tagline": "Almancayı hobi gibi öğrenin: A1–B2 kelime hazinesi, oyunlar, dinleme, yazma, 30 dilde gramer ve yapay zeka konuşma partneri — tarayıcıda ücretsiz.",
+      "genre": "Almanca Öğren"
+    },
+    "en": {
+      "name": "Deutsch mit Ali Abi",
+      "tagline": "Learn German like a hobby: A1–B2 vocabulary, games, listening, writing, grammar in 30 languages and an AI conversation partner — free in the browser.",
+      "genre": "Learn German"
+    },
+    "de": {
+      "name": "Deutsch mit Ali Abi",
+      "tagline": "Deutsch lernen wie ein Hobby: Wortschatz A1–B2, Spiele, Hören, Schreiben, Grammatik in 30 Sprachen und KI-Gesprächspartner – kostenlos im Browser.",
+      "genre": "Deutsch lernen"
+    }
+  },
+  {
     "id": "perfektlebenslauf",
     "url": "https://www.perfektlebenslauf.com/",
     "domain": "perfektlebenslauf.com",
