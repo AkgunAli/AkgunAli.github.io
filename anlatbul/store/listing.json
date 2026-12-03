@@ -146,5 +146,93 @@
    "hi"
   ],
   "pack": "in"
+ },
+ "ru": {
+  "name": "Anlat Bul: Party Game",
+  "subtitle": "Объясняй, показывай, угадывай",
+  "promo": "Четыре игры для вечеринки и карточки для твоей страны. Скажешь запретное слово — телефон зажужжит. Приложи его ко лбу и попроси подсказку вслух.",
+  "keywords": "крокодил,угадай,слово,вечеринка,игра,объяснить,лоб,друзья,команда,напеть,песня,звёзды,квиз",
+  "description": "Anlat Bul — игра для твоей следующей вечеринки: один игрок объясняет, показывает или напевает слово с карточки, остальные угадывают, пока не кончилось время.\n\nКарточки написаны для твоей страны: певцы, рэперы, знаменитости, клубы, сериалы, мемы и еда, которые знают все. Выбери страну и категории, разделитесь на команды и играйте.\n\n• Объясни: расскажи о слове, не называя четыре запретных. Микрофон слушает и жужжит, если ты оговоришься.\n• Лоб: приложи телефон ко лбу. Наклон вправо — угадал, влево — пропуск.\n• Скажи «подсказка», и телефон даст намёк, но не ответ: песню для певца, игрока для клуба.\n• Крокодил и Напой: без слов.\n• Наборы для стран с актуальными карточками в 8 категориях, по 30 в каждой.\n• Необязательная категория 18+ «Вечеринка» скрыта, пока ты не включишь её в настройках.",
+  "locales": [
+   "ru"
+  ],
+  "pack": "ru"
+ },
+ "uk": {
+  "name": "Anlat Bul: Party Game",
+  "subtitle": "Поясни, покажи, вгадай",
+  "promo": "Чотири ігри для вечірки й картки для твоєї країни. Скажеш заборонене слово — телефон задзижчить. Приклади його до чола й попроси підказку вголос.",
+  "keywords": "крокодил,вгадай,слово,вечірка,гра,пояснити,чоло,друзі,команда,наспівати,пісня,зірки,квіз",
+  "description": "Anlat Bul — гра для твоєї наступної вечірки: один гравець пояснює, показує або наспівує слово з картки, інші вгадують, доки не скінчився час.\n\nКартки написані для твоєї країни: співаки, репери, зірки, клуби, серіали, меми та їжа, які знають усі. Обери країну й категорії, розділіться на команди та грайте.\n\n• Поясни: розкажи про слово без чотирьох заборонених. Мікрофон слухає й дзижчить, якщо ти помилишся.\n• Чоло: приклади телефон до чола. Нахил праворуч — вгадав, ліворуч — пропуск.\n• Скажи «підказка», і телефон дасть натяк, а не відповідь: пісню для співака, гравця для клубу.\n• Крокодил і Наспівай: без слів.\n• Набори для країн з актуальними картками у 8 категоріях, по 30 у кожній.\n• Необов'язкова категорія 18+ «Вечірка» прихована, доки ти не ввімкнеш її в налаштуваннях.",
+  "locales": [
+   "uk"
+  ],
+  "pack": "ua"
+ },
+ "zh-Hant": {
+  "name": "Anlat Bul: Party Game",
+  "subtitle": "描述、比手畫腳、哼歌猜謎",
+  "promo": "四種派對遊戲，還有為你的國家打造的卡片。說出禁語手機就會震動。把手機放在額頭上，大聲說「提示」就能聽到線索。",
+  "keywords": "比手畫腳,猜詞,派對,遊戲,描述,額頭,朋友,團隊,哼歌,歌曲,明星,問答,聚會",
+  "description": "Anlat Bul 是下次聚會的必備遊戲：一位玩家描述、比手畫腳或哼出卡片上的詞，其他人在時間結束前搶答。\n\n卡片為你的國家而寫：大家都認識的歌手、饒舌歌手、名人、球隊、節目、迷因和美食。選擇國家和類別，分組開玩。\n\n• 描述：不能說出四個禁語。麥克風會聆聽，一說溜嘴就震動。\n• 額頭：把手機放在額頭上。向右傾是答對，向左傾是跳過。\n• 說「提示」，手機會給線索而不是答案：歌手給一首歌，球隊給一位球員。\n• 比手畫腳與哼歌：不能說話。\n• 各國卡包，8 個類別，每類 30 張最新卡片。\n• 選擇性的 18+ 派對之夜類別，在設定中開啟前不會出現。",
+  "locales": [
+   "zh-Hant"
+  ],
+  "pack": "tw"
+ },
+ "id": {
+  "name": "Anlat Bul: Party Game",
+  "subtitle": "Jelaskan, peragakan, tebak",
+  "promo": "Empat permainan pesta dan kartu khusus negaramu. Sebut kata terlarang, ponsel langsung berdengung. Taruh di dahi dan minta petunjuk dengan suara.",
+  "keywords": "tebak kata,pesta,permainan,jelaskan,dahi,teman,tim,senandung,lagu,artis,kuis,kumpul",
+  "description": "Anlat Bul adalah permainan untuk pesta berikutnya: satu pemain menjelaskan, memeragakan, atau menyenandungkan kata di kartu, yang lain menebak sebelum waktu habis.\n\nKartunya ditulis untuk negaramu: penyanyi, rapper, selebriti, klub, sinetron, meme, dan makanan yang semua orang tahu. Pilih negara dan kategori, bagi tim, lalu main.\n\n• Jelaskan: terangkan kata tanpa empat kata terlarang. Mikrofon mendengar dan berdengung kalau keceplosan.\n• Dahi: taruh ponsel di dahi. Miring ke kanan berarti benar, ke kiri berarti lewati.\n• Ucapkan \"petunjuk\" dan ponsel memberi clue, bukan jawaban: lagu untuk penyanyi, pemain untuk klub.\n• Peragakan dan Senandung: tanpa kata-kata.\n• Paket per negara dengan kartu terkini dalam 8 kategori, masing-masing 30 kartu.\n• Kategori opsional 18+ Malam Seru tersembunyi sampai kamu menyalakannya di Pengaturan.",
+  "locales": [
+   "id"
+  ],
+  "pack": "id"
+ },
+ "th": {
+  "name": "Anlat Bul: Party Game",
+  "subtitle": "อธิบาย ใบ้ท่า ฮัมเพลง ทายคำ",
+  "promo": "เกมปาร์ตี้สี่แบบ พร้อมการ์ดสำหรับประเทศของคุณ พูดคำต้องห้ามเมื่อไรโทรศัพท์จะสั่น วางไว้บนหน้าผากแล้วพูดว่า \"คำใบ้\" เพื่อฟังเบาะแส",
+  "keywords": "ใบ้คำ,ทายคำ,ปาร์ตี้,เกม,อธิบาย,หน้าผาก,เพื่อน,ทีม,ฮัมเพลง,เพลง,ดารา,ควิซ",
+  "description": "Anlat Bul คือเกมสำหรับปาร์ตี้ครั้งหน้า: ผู้เล่นหนึ่งคนอธิบาย ใบ้ท่า หรือฮัมคำบนการ์ด คนอื่นทายให้ทันก่อนหมดเวลา\n\nการ์ดเขียนมาเพื่อประเทศของคุณ: นักร้อง แร็ปเปอร์ คนดัง ทีมกีฬา รายการทีวี มีม และอาหารที่ทุกคนรู้จัก เลือกประเทศและหมวด แบ่งทีม แล้วเล่นเลย\n\n• อธิบาย: บอกคำโดยห้ามพูดคำต้องห้ามสี่คำ ไมโครโฟนฟังอยู่และจะสั่นถ้าเผลอพูด\n• หน้าผาก: วางโทรศัพท์บนหน้าผาก เอียงขวาคือถูก เอียงซ้ายคือข้าม\n• พูดว่า \"คำใบ้\" แล้วโทรศัพท์จะให้เบาะแส ไม่ใช่คำตอบ: เพลงสำหรับนักร้อง นักเตะสำหรับทีม\n• ใบ้ท่าและฮัมเพลง: ห้ามพูด\n• การ์ดแยกตามประเทศ 8 หมวด หมวดละ 30 ใบ\n• หมวด 18+ ปาร์ตี้ เป็นตัวเลือก ซ่อนไว้จนกว่าจะเปิดในการตั้งค่า",
+  "locales": [
+   "th"
+  ],
+  "pack": "th"
+ },
+ "vi": {
+  "name": "Anlat Bul: Party Game",
+  "subtitle": "Mô tả, diễn tả, ngân nga, đoán",
+  "promo": "Bốn trò chơi tiệc tùng và thẻ dành riêng cho đất nước bạn. Lỡ nói từ cấm là điện thoại rung. Đặt lên trán và nói \"gợi ý\" để nghe manh mối.",
+  "keywords": "đoán từ,tiệc,trò chơi,mô tả,trán,bạn bè,đội,ngân nga,bài hát,người nổi tiếng,đố vui",
+  "description": "Anlat Bul là trò chơi cho buổi tiệc tiếp theo: một người mô tả, diễn tả hoặc ngân nga từ trên thẻ, những người khác đoán trước khi hết giờ.\n\nThẻ được viết cho đất nước bạn: ca sĩ, rapper, người nổi tiếng, đội bóng, chương trình, meme và món ăn mà ai cũng biết. Chọn quốc gia, chủ đề, chia đội và chơi.\n\n• Mô tả: giải thích từ mà không dùng bốn từ cấm. Micro đang nghe và sẽ rung nếu bạn lỡ lời.\n• Trán: đặt điện thoại lên trán. Nghiêng phải là đúng, nghiêng trái là bỏ qua.\n• Nói \"gợi ý\" và điện thoại sẽ cho manh mối, không phải đáp án: một bài hát cho ca sĩ, một cầu thủ cho đội bóng.\n• Diễn tả và Ngân nga: không được nói.\n• Gói thẻ theo quốc gia, 8 chủ đề, mỗi chủ đề 30 thẻ mới.\n• Chủ đề 18+ Tiệc tùng là tùy chọn, ẩn cho đến khi bạn bật trong Cài đặt.",
+  "locales": [
+   "vi"
+  ],
+  "pack": "vn"
+ },
+ "ms": {
+  "name": "Anlat Bul: Party Game",
+  "subtitle": "Terangkan, lakonkan, teka",
+  "promo": "Empat permainan parti dan kad khas untuk negara anda. Sebut perkataan larangan, telefon terus berdengung. Letak di dahi dan minta petunjuk dengan suara.",
+  "keywords": "teka kata,parti,permainan,terangkan,dahi,kawan,pasukan,dendang,lagu,selebriti,kuiz,lepak",
+  "description": "Anlat Bul ialah permainan untuk parti seterusnya: seorang pemain menerangkan, melakonkan atau mendendangkan perkataan pada kad, yang lain meneka sebelum masa tamat.\n\nKad ditulis untuk negara anda: penyanyi, rapper, selebriti, kelab, drama, meme dan makanan yang semua orang tahu. Pilih negara dan kategori, bahagi pasukan dan main.\n\n• Terangkan: jelaskan perkataan tanpa empat perkataan larangan. Mikrofon mendengar dan berdengung jika terlepas cakap.\n• Dahi: letak telefon di dahi. Condong ke kanan untuk betul, ke kiri untuk langkau.\n• Sebut \"petunjuk\" dan telefon beri klu, bukan jawapan: lagu untuk penyanyi, pemain untuk kelab.\n• Lakonan dan Dendang: tanpa kata-kata.\n• Pek mengikut negara dengan kad terkini dalam 8 kategori, 30 kad setiap satu.\n• Kategori pilihan 18+ Malam Seronok tersembunyi sehingga anda menghidupkannya dalam Tetapan.",
+  "locales": [
+   "ms"
+  ],
+  "pack": "my"
+ },
+ "ar": {
+  "name": "Anlat Bul: Party Game",
+  "subtitle": "اشرح، مثّل، دندن، وخمّن",
+  "promo": "أربع ألعاب للسهرات وبطاقات مصممة لبلدك. إذا قلت كلمة ممنوعة يهتز الهاتف. ضعه على جبينك وقل «تلميح» لتسمع دليلاً.",
+  "keywords": "تخمين,كلمات,سهرة,لعبة,شرح,تمثيل,جبين,أصدقاء,فريق,دندنة,أغنية,مشاهير,مسابقة",
+  "description": "Anlat Bul لعبة سهرتك القادمة: لاعب يشرح الكلمة أو يمثلها أو يدندنها، والباقون يخمنون قبل انتهاء الوقت.\n\nالبطاقات مكتوبة لبلدك: مطربون ورابرز ومشاهير وأندية ومسلسلات وميمز وأكلات يعرفها الجميع. اختر البلد والفئات، وانقسموا إلى فرق والعبوا.\n\n• اشرح: صف الكلمة دون أن تقول الكلمات الأربع الممنوعة. الميكروفون يسمع ويهتز إذا زلّ لسانك.\n• الجبين: ضع الهاتف على جبينك. أمِله يميناً للإجابة الصحيحة ويساراً للتخطي.\n• قل «تلميح» فيعطيك الهاتف دليلاً لا الإجابة: أغنية للمطرب ولاعباً للنادي.\n• التمثيل والدندنة: بلا كلام.\n• حزم لكل بلد ببطاقات حديثة في 8 فئات، 30 بطاقة لكل فئة.\n• فئة 18+ السهرة اختيارية ومخفية حتى تفعّلها من الإعدادات.",
+  "locales": [
+   "ar-SA"
+  ],
+  "pack": "sa"
  }
 }
