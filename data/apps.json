@@ -1,6 +1,6 @@
 {
   "$comment": "OTOMATİK ÜRETİLİR — elle düzenlemeyin. scripts/build.mjs --sync tarafından App Store'dan çekilir. Kısa açıklama/isim değişiklikleri için data/appstore.json içindeki overrides alanını kullanın.",
-  "syncedAt": "2026-12-03T03:49:11.485Z",
+  "syncedAt": "2026-12-04T05:13:28.770Z",
   "developer": {
     "id": 1672967762,
     "name": "Ali Akgun",
@@ -112,32 +112,6 @@
       "ratingCount": 4
     },
     {
-      "id": 6836943130,
-      "url": "https://apps.apple.com/app/id6836943130",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/26/b7/ab26b77d-a360-49a7-6599-3079bb905c08/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-11-20T08:00:00Z",
-      "updated": "2026-11-20T17:15:39Z",
-      "version": "1.0",
-      "price": 0,
-      "tr": {
-        "name": "Block Crash: Color Sort",
-        "genre": "Games",
-        "description": "Move blocks from tower to tower. A block can only land on the same color or in an empty tower. Stack four of one color and they crash and vanish. Clear the whole box in the fewest moves to earn three stars.\n\nBlock Crash is a calm sorting puzzle that takes seconds to learn. Every box can be solved, and the target shows the smallest number of moves it takes.\n\n• Tap two towers, or slide from one to the other\n• Combos when one move sets off several crashes\n• 80 levels and a daily puzzle, the same for everyone\n• Free hints whenever you are stuck, and undo for every move\n• Every color also has a symbol, so it is colorblind-friendly\n• No timer, plays offline, no account, no ads\n• Available in 70 languages"
-      },
-      "en": {
-        "name": "Block Crash: Color Sort",
-        "genre": "Games",
-        "description": "Move blocks from tower to tower. A block can only land on the same color or in an empty tower. Stack four of one color and they crash and vanish. Clear the whole box in the fewest moves to earn three stars.\n\nBlock Crash is a calm sorting puzzle that takes seconds to learn. Every box can be solved, and the target shows the smallest number of moves it takes.\n\n• Tap two towers, or slide from one to the other\n• Combos when one move sets off several crashes\n• 80 levels and a daily puzzle, the same for everyone\n• Free hints whenever you are stuck, and undo for every move\n• Every color also has a symbol, so it is colorblind-friendly\n• No timer, plays offline, no account, no ads\n• Available in 70 languages"
-      },
-      "de": {
-        "name": "Block Crash: Farben sortieren",
-        "genre": "Games",
-        "description": "Bewege Blöcke von Turm zu Turm. Ein Block landet nur auf derselben Farbe oder in einem leeren Turm. Staple vier einer Farbe und sie zerbrechen. Leere die ganze Box mit möglichst wenigen Zügen für drei Sterne.\n\nBlock Crash ist ein entspanntes Sortierrätsel, das du in Sekunden verstehst. Jede Box ist lösbar, und das Ziel zeigt die kleinste mögliche Zahl an Zügen.\n\n• Tippe zwei Türme an oder wische von einem zum anderen\n• Kombos, wenn ein Zug mehrere Crashs auslöst\n• 80 Level und ein Tagesrätsel, für alle gleich\n• Kostenlose Tipps, wenn du feststeckst, und Rückgängig für jeden Zug\n• Jede Farbe hat auch ein Symbol, gut bei Farbschwäche\n• Kein Zeitdruck, offline spielbar, kein Konto, keine Werbung\n• In 70 Sprachen"
-      },
-      "rating": null,
-      "ratingCount": 0
-    },
-    {
       "id": 6834784021,
       "url": "https://apps.apple.com/app/id6834784021",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/32/87/ae328715-3c5a-a277-d373-499d886f43f7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
@@ -242,6 +216,58 @@
       "ratingCount": 2
     },
     {
+      "id": 6836943130,
+      "url": "https://apps.apple.com/app/id6836943130",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/26/b7/ab26b77d-a360-49a7-6599-3079bb905c08/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-11-20T08:00:00Z",
+      "updated": "2026-11-20T17:15:39Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Block Crash: Color Sort",
+        "genre": "Games",
+        "description": "Move blocks from tower to tower. A block can only land on the same color or in an empty tower. Stack four of one color and they crash and vanish. Clear the whole box in the fewest moves to earn three stars.\n\nBlock Crash is a calm sorting puzzle that takes seconds to learn. Every box can be solved, and the target shows the smallest number of moves it takes.\n\n• Tap two towers, or slide from one to the other\n• Combos when one move sets off several crashes\n• 80 levels and a daily puzzle, the same for everyone\n• Free hints whenever you are stuck, and undo for every move\n• Every color also has a symbol, so it is colorblind-friendly\n• No timer, plays offline, no account, no ads\n• Available in 70 languages"
+      },
+      "en": {
+        "name": "Block Crash: Color Sort",
+        "genre": "Games",
+        "description": "Move blocks from tower to tower. A block can only land on the same color or in an empty tower. Stack four of one color and they crash and vanish. Clear the whole box in the fewest moves to earn three stars.\n\nBlock Crash is a calm sorting puzzle that takes seconds to learn. Every box can be solved, and the target shows the smallest number of moves it takes.\n\n• Tap two towers, or slide from one to the other\n• Combos when one move sets off several crashes\n• 80 levels and a daily puzzle, the same for everyone\n• Free hints whenever you are stuck, and undo for every move\n• Every color also has a symbol, so it is colorblind-friendly\n• No timer, plays offline, no account, no ads\n• Available in 70 languages"
+      },
+      "de": {
+        "name": "Block Crash: Farben sortieren",
+        "genre": "Games",
+        "description": "Bewege Blöcke von Turm zu Turm. Ein Block landet nur auf derselben Farbe oder in einem leeren Turm. Staple vier einer Farbe und sie zerbrechen. Leere die ganze Box mit möglichst wenigen Zügen für drei Sterne.\n\nBlock Crash ist ein entspanntes Sortierrätsel, das du in Sekunden verstehst. Jede Box ist lösbar, und das Ziel zeigt die kleinste mögliche Zahl an Zügen.\n\n• Tippe zwei Türme an oder wische von einem zum anderen\n• Kombos, wenn ein Zug mehrere Crashs auslöst\n• 80 Level und ein Tagesrätsel, für alle gleich\n• Kostenlose Tipps, wenn du feststeckst, und Rückgängig für jeden Zug\n• Jede Farbe hat auch ein Symbol, gut bei Farbschwäche\n• Kein Zeitdruck, offline spielbar, kein Konto, keine Werbung\n• In 70 Sprachen"
+      },
+      "rating": 5,
+      "ratingCount": 1
+    },
+    {
+      "id": 6831680597,
+      "url": "https://apps.apple.com/app/id6831680597",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/e6/e7/ffe6e71d-836f-6a6a-4ca0-6e75a58733e0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-11-06T08:00:00Z",
+      "updated": "2026-11-09T17:23:45Z",
+      "version": "1.2",
+      "price": 0,
+      "tr": {
+        "name": "Schichtfrei – Shift Calendar",
+        "genre": "Productivity",
+        "description": "Schichtfrei is the shift calendar for everyone who works shifts – in healthcare, industry, logistics, hospitality, the police or the fire service.\n\n• Fill in a month in seconds: pick a shift and swipe across the days.\n• Scan your roster: Schichtfrei reads the printed plan right on your iPhone – the photo is never stored.\n• Just say it: “Monday to Friday early, weekend off”.\n• Set up a rotation, e.g. E E L L N N – –.\n• Night, Sunday and holiday hours, overtime balance and remaining vacation days. Public holidays for more than 200 countries and their regions are built in – fully offline.\n• Widgets for the Home and Lock Screen, reminders before your shift starts, export to your calendar.\n• PDF and CSV export for payroll.\n\nNo ads. No tracking. No account. Everything stays on your iPhone."
+      },
+      "en": {
+        "name": "Schichtfrei – Shift Calendar",
+        "genre": "Productivity",
+        "description": "Schichtfrei is the shift calendar for everyone who works shifts – in healthcare, industry, logistics, hospitality, the police or the fire service.\n\n• Fill in a month in seconds: pick a shift and swipe across the days.\n• Scan your roster: Schichtfrei reads the printed plan right on your iPhone – the photo is never stored.\n• Just say it: “Monday to Friday early, weekend off”.\n• Set up a rotation, e.g. E E L L N N – –.\n• Night, Sunday and holiday hours, overtime balance and remaining vacation days. Public holidays for more than 200 countries and their regions are built in – fully offline.\n• Widgets for the Home and Lock Screen, reminders before your shift starts, export to your calendar.\n• PDF and CSV export for payroll.\n\nNo ads. No tracking. No account. Everything stays on your iPhone."
+      },
+      "de": {
+        "name": "Schichtfrei – Dienstplan",
+        "genre": "Productivity",
+        "description": "Schichtfrei ist der Schichtkalender für alle, die im Schichtdienst arbeiten – in Pflege, Industrie, Logistik, Gastronomie oder bei Polizei und Feuerwehr.\n\n• Monat in Sekunden eintragen: Schicht wählen, über die Tage wischen.\n• Dienstplan scannen: Schichtfrei liest den Plan direkt auf deinem iPhone – das Foto wird nicht gespeichert.\n• Einfach sagen: „Montag bis Freitag Früh, Wochenende frei“.\n• Rotation einrichten, z. B. F F S S N N – –.\n• Nacht-, Sonntags- und Feiertagsstunden, Überstunden und Resturlaub. Feiertage aller 16 Bundesländer – und von über 200 weiteren Ländern und ihren Regionen, komplett offline.\n• Widgets für Home- und Sperrbildschirm, Wecker vor Schichtbeginn, Export in deinen Kalender.\n• PDF- und CSV-Export für die Abrechnung.\n\nKeine Werbung. Kein Tracking. Kein Konto. Alles bleibt auf deinem iPhone."
+      },
+      "rating": 5,
+      "ratingCount": 1
+    },
+    {
       "id": 6470124663,
       "url": "https://apps.apple.com/app/id6470124663",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/22/81/a6/2281a609-d3c0-38cd-b62b-6fad32b0125c/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/256x256bb.webp",
@@ -320,32 +346,6 @@
       "ratingCount": 0
     },
     {
-      "id": 6837457731,
-      "url": "https://apps.apple.com/app/id6837457731",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/1d/f1/321df128-f91c-f95b-0fe3-070b9dc1770a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-12-02T08:00:00Z",
-      "updated": "2026-12-02T18:31:10Z",
-      "version": "1.0",
-      "price": 0,
-      "tr": {
-        "name": "Fit: Block Pattern Puzzle",
-        "genre": "Games",
-        "description": "Drag one of three pieces onto the board. Fill a whole row or column and it clears. Somewhere on the board a pattern of cells glows gold: fill every one of them for a big bonus.\n\nFit is calm to pick up and hard to put down. Chain clears for combos up to ×5, clear a line in one colour for double points, catch gold cells, and turn, hammer or swap pieces when the board gets tight.\n\n• Drag, drop, clear: easy to learn\n• A glowing pattern to fill for big bonuses\n• Turn, hammer and new pieces when you're stuck\n• A daily puzzle with the same pieces for everyone\n• Leaderboards for today and all time, no account\n• Tile themes to unlock, no ads, 70 languages"
-      },
-      "en": {
-        "name": "Fit: Block Pattern Puzzle",
-        "genre": "Games",
-        "description": "Drag one of three pieces onto the board. Fill a whole row or column and it clears. Somewhere on the board a pattern of cells glows gold: fill every one of them for a big bonus.\n\nFit is calm to pick up and hard to put down. Chain clears for combos up to ×5, clear a line in one colour for double points, catch gold cells, and turn, hammer or swap pieces when the board gets tight.\n\n• Drag, drop, clear: easy to learn\n• A glowing pattern to fill for big bonuses\n• Turn, hammer and new pieces when you're stuck\n• A daily puzzle with the same pieces for everyone\n• Leaderboards for today and all time, no account\n• Tile themes to unlock, no ads, 70 languages"
-      },
-      "de": {
-        "name": "Fit: Block-Muster-Puzzle",
-        "genre": "Games",
-        "description": "Zieh eines von drei Teilen aufs Brett. Füll eine ganze Reihe oder Spalte und sie verschwindet. Irgendwo leuchtet ein Muster aus Feldern golden: Füll alle davon für einen großen Bonus.\n\nFit ist schnell gelernt und schwer wegzulegen. Kombos bis ×5, doppelte Punkte für einfarbige Reihen, goldene Felder, und Drehen, Hammer oder neue Teile, wenn das Brett voll wird.\n\n• Ziehen, ablegen, leeren: schnell gelernt\n• Ein leuchtendes Muster für große Boni\n• Drehen, Hammer und neue Teile in der Not\n• Ein Tagesrätsel mit denselben Teilen für alle\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Steinfarben freischalten, keine Werbung, 70 Sprachen"
-      },
-      "rating": null,
-      "ratingCount": 0
-    },
-    {
       "id": 6836359313,
       "url": "https://apps.apple.com/app/id6836359313",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/3e/be/6a3ebeec-6995-594c-d474-1eb784e2837e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
@@ -398,6 +398,32 @@
       "ratingCount": 0
     },
     {
+      "id": 6837457731,
+      "url": "https://apps.apple.com/app/id6837457731",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/1d/f1/321df128-f91c-f95b-0fe3-070b9dc1770a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-12-02T08:00:00Z",
+      "updated": "2026-12-02T18:31:10Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Fit: Block Pattern Puzzle",
+        "genre": "Games",
+        "description": "Drag one of three pieces onto the board. Fill a whole row or column and it clears. Somewhere on the board a pattern of cells glows gold: fill every one of them for a big bonus.\n\nFit is calm to pick up and hard to put down. Chain clears for combos up to ×5, clear a line in one colour for double points, catch gold cells, and turn, hammer or swap pieces when the board gets tight.\n\n• Drag, drop, clear: easy to learn\n• A glowing pattern to fill for big bonuses\n• Turn, hammer and new pieces when you're stuck\n• A daily puzzle with the same pieces for everyone\n• Leaderboards for today and all time, no account\n• Tile themes to unlock, no ads, 70 languages"
+      },
+      "en": {
+        "name": "Fit: Block Pattern Puzzle",
+        "genre": "Games",
+        "description": "Drag one of three pieces onto the board. Fill a whole row or column and it clears. Somewhere on the board a pattern of cells glows gold: fill every one of them for a big bonus.\n\nFit is calm to pick up and hard to put down. Chain clears for combos up to ×5, clear a line in one colour for double points, catch gold cells, and turn, hammer or swap pieces when the board gets tight.\n\n• Drag, drop, clear: easy to learn\n• A glowing pattern to fill for big bonuses\n• Turn, hammer and new pieces when you're stuck\n• A daily puzzle with the same pieces for everyone\n• Leaderboards for today and all time, no account\n• Tile themes to unlock, no ads, 70 languages"
+      },
+      "de": {
+        "name": "Fit: Block-Muster-Puzzle",
+        "genre": "Games",
+        "description": "Zieh eines von drei Teilen aufs Brett. Füll eine ganze Reihe oder Spalte und sie verschwindet. Irgendwo leuchtet ein Muster aus Feldern golden: Füll alle davon für einen großen Bonus.\n\nFit ist schnell gelernt und schwer wegzulegen. Kombos bis ×5, doppelte Punkte für einfarbige Reihen, goldene Felder, und Drehen, Hammer oder neue Teile, wenn das Brett voll wird.\n\n• Ziehen, ablegen, leeren: schnell gelernt\n• Ein leuchtendes Muster für große Boni\n• Drehen, Hammer und neue Teile in der Not\n• Ein Tagesrätsel mit denselben Teilen für alle\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Steinfarben freischalten, keine Werbung, 70 Sprachen"
+      },
+      "rating": null,
+      "ratingCount": 0
+    },
+    {
       "id": 6819028699,
       "url": "https://apps.apple.com/app/id6819028699",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/ba/99/73ba9924-706c-c70c-e25d-cc1f6ff795f4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
@@ -424,30 +450,30 @@
       "ratingCount": 1
     },
     {
-      "id": 6831680597,
-      "url": "https://apps.apple.com/app/id6831680597",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/e6/e7/ffe6e71d-836f-6a6a-4ca0-6e75a58733e0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-11-06T08:00:00Z",
-      "updated": "2026-11-09T17:23:45Z",
-      "version": "1.2",
+      "id": 6842317784,
+      "url": "https://apps.apple.com/app/id6842317784",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/7b/c3/7d7bc3b2-bc77-6047-e3f0-d7a5f57d6def/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-12-03T17:09:08Z",
+      "updated": "2026-12-03T17:09:08Z",
+      "version": "1.0",
       "price": 0,
       "tr": {
-        "name": "Schichtfrei – Shift Calendar",
-        "genre": "Productivity",
-        "description": "Schichtfrei is the shift calendar for everyone who works shifts – in healthcare, industry, logistics, hospitality, the police or the fire service.\n\n• Fill in a month in seconds: pick a shift and swipe across the days.\n• Scan your roster: Schichtfrei reads the printed plan right on your iPhone – the photo is never stored.\n• Just say it: “Monday to Friday early, weekend off”.\n• Set up a rotation, e.g. E E L L N N – –.\n• Night, Sunday and holiday hours, overtime balance and remaining vacation days. Public holidays for more than 200 countries and their regions are built in – fully offline.\n• Widgets for the Home and Lock Screen, reminders before your shift starts, export to your calendar.\n• PDF and CSV export for payroll.\n\nNo ads. No tracking. No account. Everything stays on your iPhone."
-      },
-      "en": {
-        "name": "Schichtfrei – Shift Calendar",
-        "genre": "Productivity",
-        "description": "Schichtfrei is the shift calendar for everyone who works shifts – in healthcare, industry, logistics, hospitality, the police or the fire service.\n\n• Fill in a month in seconds: pick a shift and swipe across the days.\n• Scan your roster: Schichtfrei reads the printed plan right on your iPhone – the photo is never stored.\n• Just say it: “Monday to Friday early, weekend off”.\n• Set up a rotation, e.g. E E L L N N – –.\n• Night, Sunday and holiday hours, overtime balance and remaining vacation days. Public holidays for more than 200 countries and their regions are built in – fully offline.\n• Widgets for the Home and Lock Screen, reminders before your shift starts, export to your calendar.\n• PDF and CSV export for payroll.\n\nNo ads. No tracking. No account. Everything stays on your iPhone."
+        "name": "Anlat Bul: Party Game",
+        "genre": "Games",
+        "description": "Anlat Bul is the game for your next party: one player describes, acts out or hums the word on the card, the others shout guesses before the clock runs out.\n\nThe cards are written for your country: the singers, rappers, celebrities, teams, shows, memes and food everyone around you knows. Pick a country, pick categories, split into teams and play.\n\n• Describe: explain the word without the four forbidden ones. The microphone listens and buzzes when you slip.\n• Forehead: hold the phone to your forehead. Tilt right for correct, left to pass.\n• Say \"hint\" out loud and the phone gives a clue, never the answer: a song for a singer, a player for a team.\n• Charades and Hum it: act it out or hum it, no words allowed.\n• Country packs with current cards in 8 categories, 30 cards each.\n• An optional 18+ Party Night category stays hidden until you turn it on in Settings."
       },
       "de": {
-        "name": "Schichtfrei – Dienstplan",
-        "genre": "Productivity",
-        "description": "Schichtfrei ist der Schichtkalender für alle, die im Schichtdienst arbeiten – in Pflege, Industrie, Logistik, Gastronomie oder bei Polizei und Feuerwehr.\n\n• Monat in Sekunden eintragen: Schicht wählen, über die Tage wischen.\n• Dienstplan scannen: Schichtfrei liest den Plan direkt auf deinem iPhone – das Foto wird nicht gespeichert.\n• Einfach sagen: „Montag bis Freitag Früh, Wochenende frei“.\n• Rotation einrichten, z. B. F F S S N N – –.\n• Nacht-, Sonntags- und Feiertagsstunden, Überstunden und Resturlaub. Feiertage aller 16 Bundesländer – und von über 200 weiteren Ländern und ihren Regionen, komplett offline.\n• Widgets für Home- und Sperrbildschirm, Wecker vor Schichtbeginn, Export in deinen Kalender.\n• PDF- und CSV-Export für die Abrechnung.\n\nKeine Werbung. Kein Tracking. Kein Konto. Alles bleibt auf deinem iPhone."
+        "name": "Anlat Bul: Party Game",
+        "genre": "Games",
+        "description": "Anlat Bul ist das Spiel für deine nächste Party: Einer erklärt, spielt vor oder summt das Wort auf der Karte, die anderen raten, bevor die Zeit abläuft.\n\nDie Karten sind für dein Land geschrieben: Sänger, Rapper, Promis, Vereine, Serien, Memes und Essen, die alle kennen. Land wählen, Kategorien wählen, Teams bilden, los.\n\n• Erklären: Beschreib das Wort ohne die vier verbotenen. Das Mikrofon hört mit und summt, wenn dir eins rausrutscht.\n• Stirn: Halt das Handy an die Stirn. Nach rechts kippen = richtig, nach links = passen.\n• Sag laut „Tipp“ und das Handy gibt einen Hinweis, nie die Lösung: ein Lied zum Sänger, ein Spieler zum Verein.\n• Pantomime und Summen: vorspielen oder summen, ohne Worte.\n• Länderpakete mit aktuellen Karten in 8 Kategorien, je 30 Karten.\n• Die optionale 18+ Kategorie Partynacht bleibt verborgen, bis du sie in den Einstellungen einschaltest."
       },
-      "rating": 5,
-      "ratingCount": 1
+      "en": {
+        "name": "Anlat Bul: Party Game",
+        "genre": "Games",
+        "description": "Anlat Bul is the game for your next party: one player describes, acts out or hums the word on the card, the others shout guesses before the clock runs out.\n\nThe cards are written for your country: the singers, rappers, celebrities, teams, shows, memes and food everyone around you knows. Pick a country, pick categories, split into teams and play.\n\n• Describe: explain the word without the four forbidden ones. The microphone listens and buzzes when you slip.\n• Forehead: hold the phone to your forehead. Tilt right for correct, left to pass.\n• Say \"hint\" out loud and the phone gives a clue, never the answer: a song for a singer, a player for a team.\n• Charades and Hum it: act it out or hum it, no words allowed.\n• Country packs with current cards in 8 categories, 30 cards each.\n• An optional 18+ Party Night category stays hidden until you turn it on in Settings."
+      },
+      "rating": null,
+      "ratingCount": 0
     },
     {
       "id": 6837383416,
@@ -473,7 +499,7 @@
         "description": "Ein kleiner Komet kreist auf einem von zwei Ringen um die Sonne. Tippe irgendwo, und er springt auf den anderen Ring. Rote Bögen beenden die Runde, Sterne bringen Punkte, jede Runde zählt.\n\nOrbit sieht ruhig aus und spielt sich schnell: Der Komet wird immer schneller, blinkende Bögen halten dich wach, und goldene Sterne, Schilde und Zeitlupe machen aus einer guten Runde eine großartige.\n\n• Ein Tippen, zwei Ringe: schnell gelernt\n• Kombos bis ×5 und goldene Sterne für 50\n• Schilde, Zeitlupe und \"Knapp!\"-Boni\n• Eine Tagesrunde mit demselben Himmel für alle\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Kometenfarben freischalten, keine Werbung, 70 Sprachen"
       },
       "rating": 5,
-      "ratingCount": 1
+      "ratingCount": 2
     }
   ]
 }
