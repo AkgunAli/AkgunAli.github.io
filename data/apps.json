@@ -1,6 +1,6 @@
 {
   "$comment": "OTOMATİK ÜRETİLİR — elle düzenlemeyin. scripts/build.mjs --sync tarafından App Store'dan çekilir. Kısa açıklama/isim değişiklikleri için data/appstore.json içindeki overrides alanını kullanın.",
-  "syncedAt": "2026-12-04T05:13:28.770Z",
+  "syncedAt": "2026-12-05T13:20:44.153Z",
   "developer": {
     "id": 1672967762,
     "name": "Ali Akgun",
@@ -60,6 +60,32 @@
       "ratingCount": 7
     },
     {
+      "id": 6837383416,
+      "url": "https://apps.apple.com/app/id6837383416",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/75/b8/9875b80e-8bd9-6f4b-d4f0-d48747fa056e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-11-30T08:00:00Z",
+      "updated": "2026-11-30T14:35:35Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Orbit: Comet Jump",
+        "genre": "Games",
+        "description": "A little comet circles the sun on one of two rings. Tap anywhere and it jumps to the other ring. Red arcs end the run, stars give points, and every lap counts.\n\nOrbit looks calm and plays fast: the comet speeds up as you go, blinking arcs keep you guessing, and golden stars, shields and slow motion turn a good run into a great one.\n\n• One tap, two rings: easy to learn\n• Combos up to ×5 and golden stars worth 50\n• Shields, slow motion and \"Close!\" bonuses\n• A daily run with the same sky for everyone\n• Leaderboards for today and all time, no account\n• Comet colours to unlock, no ads, 70 languages"
+      },
+      "en": {
+        "name": "Orbit: Comet Jump",
+        "genre": "Games",
+        "description": "A little comet circles the sun on one of two rings. Tap anywhere and it jumps to the other ring. Red arcs end the run, stars give points, and every lap counts.\n\nOrbit looks calm and plays fast: the comet speeds up as you go, blinking arcs keep you guessing, and golden stars, shields and slow motion turn a good run into a great one.\n\n• One tap, two rings: easy to learn\n• Combos up to ×5 and golden stars worth 50\n• Shields, slow motion and \"Close!\" bonuses\n• A daily run with the same sky for everyone\n• Leaderboards for today and all time, no account\n• Comet colours to unlock, no ads, 70 languages"
+      },
+      "de": {
+        "name": "Orbit: Kometensprung",
+        "genre": "Games",
+        "description": "Ein kleiner Komet kreist auf einem von zwei Ringen um die Sonne. Tippe irgendwo, und er springt auf den anderen Ring. Rote Bögen beenden die Runde, Sterne bringen Punkte, jede Runde zählt.\n\nOrbit sieht ruhig aus und spielt sich schnell: Der Komet wird immer schneller, blinkende Bögen halten dich wach, und goldene Sterne, Schilde und Zeitlupe machen aus einer guten Runde eine großartige.\n\n• Ein Tippen, zwei Ringe: schnell gelernt\n• Kombos bis ×5 und goldene Sterne für 50\n• Schilde, Zeitlupe und \"Knapp!\"-Boni\n• Eine Tagesrunde mit demselben Himmel für alle\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Kometenfarben freischalten, keine Werbung, 70 Sprachen"
+      },
+      "rating": 5,
+      "ratingCount": 2
+    },
+    {
       "id": 6769936058,
       "url": "https://apps.apple.com/app/id6769936058",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/4a/9f/bc4a9f11-368d-d8af-9f7e-385188396abf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
@@ -112,32 +138,6 @@
       "ratingCount": 4
     },
     {
-      "id": 6834784021,
-      "url": "https://apps.apple.com/app/id6834784021",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/32/87/ae328715-3c5a-a277-d373-499d886f43f7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-11-17T08:00:00Z",
-      "updated": "2026-11-17T12:50:21Z",
-      "version": "1.0",
-      "price": 0,
-      "tr": {
-        "name": "Der Die Das mit Ali Abi",
-        "genre": "Education",
-        "description": "Never guess der, die or das again.\n\nDer Die Das mit Ali Abi is a fast German article dictionary from the creator of Deutsch mit Ali Abi. Type any noun and instantly see its article, plural and meaning in your language.\n\nDICTIONARY\n• 89,000+ German nouns with article and plural\n• Fast search, works without umlauts too (a for ä, ss for ß)\n• Meaning in your language with on-device translation\n• Favorites and recent searches\n\nLEARN THE RULES\n• Endings that tell you the article, with real hit rates from the dictionary\n• Meaning groups: days, weather, cars, colors and more\n• Compound nouns: the last word decides\n\nPLAY\n• Word mode: pick the right article\n• Sentence mode: fill in the article in a real sentence, in every case\n• Duel a friend with a room code or invite link (Game Center)\n\nTRACK YOUR PROGRESS\n• Words you got right, words you opened, accuracy and daily streak\n• Word of the day and quiz reminders\n\nApp in 13 languages: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nNo account needed, no personal data collected."
-      },
-      "en": {
-        "name": "Der Die Das mit Ali Abi",
-        "genre": "Education",
-        "description": "Never guess der, die or das again.\n\nDer Die Das mit Ali Abi is a fast German article dictionary from the creator of Deutsch mit Ali Abi. Type any noun and instantly see its article, plural and meaning in your language.\n\nDICTIONARY\n• 89,000+ German nouns with article and plural\n• Fast search, works without umlauts too (a for ä, ss for ß)\n• Meaning in your language with on-device translation\n• Favorites and recent searches\n\nLEARN THE RULES\n• Endings that tell you the article, with real hit rates from the dictionary\n• Meaning groups: days, weather, cars, colors and more\n• Compound nouns: the last word decides\n\nPLAY\n• Word mode: pick the right article\n• Sentence mode: fill in the article in a real sentence, in every case\n• Duel a friend with a room code or invite link (Game Center)\n\nTRACK YOUR PROGRESS\n• Words you got right, words you opened, accuracy and daily streak\n• Word of the day and quiz reminders\n\nApp in 13 languages: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nNo account needed, no personal data collected."
-      },
-      "de": {
-        "name": "Der Die Das mit Ali Abi",
-        "genre": "Education",
-        "description": "Nie wieder der, die oder das raten.\n\nDer Die Das mit Ali Abi ist ein schnelles Artikel-Wörterbuch vom Macher von Deutsch mit Ali Abi. Gib ein Nomen ein und sieh sofort Artikel, Plural und Bedeutung in deiner Sprache.\n\nWÖRTERBUCH\n• Über 89.000 deutsche Nomen mit Artikel und Plural\n• Schnelle Suche, auch ohne Umlaute (a statt ä, ss statt ß)\n• Bedeutung in deiner Sprache per Übersetzung auf dem Gerät\n• Favoriten und letzte Suchen\n\nREGELN LERNEN\n• Endungen, die den Artikel verraten, mit echten Trefferquoten aus dem Wörterbuch\n• Bedeutungsgruppen: Tage, Wetter, Automarken, Farben und mehr\n• Komposita: Das letzte Wort entscheidet\n\nSPIELEN\n• Wortmodus: Wähle den richtigen Artikel\n• Satzmodus: Ergänze den Artikel in einem echten Satz, in allen Fällen\n• Duell mit Freunden per Raumcode oder Einladungslink (Game Center)\n\nFORTSCHRITT\n• Richtig beantwortete Wörter, geöffnete Wörter, Trefferquote und Tagesserie\n• Wort des Tages und Quiz-Erinnerungen\n\nApp in 13 Sprachen: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nKein Konto nötig, keine persönlichen Daten."
-      },
-      "rating": null,
-      "ratingCount": 0
-    },
-    {
       "id": 6446329316,
       "url": "https://apps.apple.com/app/id6446329316",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/d8/d6/ee/d8d6eea0-ed2b-d9cf-8fe9-357bcfccdfae/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/256x256bb.webp",
@@ -164,30 +164,30 @@
       "ratingCount": 15
     },
     {
-      "id": 6762889649,
-      "url": "https://apps.apple.com/app/id6762889649",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/f6/c7/07f6c797-a3fc-2f93-d95a-04a4be9d6e87/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-04-25T07:00:00Z",
-      "updated": "2026-04-26T06:16:44Z",
+      "id": 6834784021,
+      "url": "https://apps.apple.com/app/id6834784021",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/32/87/ae328715-3c5a-a277-d373-499d886f43f7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-11-17T08:00:00Z",
+      "updated": "2026-11-17T12:50:21Z",
       "version": "1.0",
       "price": 0,
       "tr": {
-        "name": "Magic PDF Pro: Offline Editor",
-        "genre": "Productivity",
-        "description": "Magic PDF Pro is the ultimate, privacy-focused PDF solution designed for professionals who demand security, speed, and powerful tools without compromising their data. Everything happens directly on your device-100% offline. No cloud, no servers, no internet required. Your documents never leave your pocket.\n\nPRIVACY FIRST\nRest easy knowing your sensitive documents are processed only on your iPhone. Magic PDF Pro utilizes Apple’s most advanced local frameworks to ensure your data stays private and secure, away from third-party clouds.\n\nLOCAL AI POWER\nExperience the future of document management with built-in AI that works entirely offline:\n- **AI Summary**: Get instant summaries of long documents without sending a single byte to a server.\n- **AI Chat with PDF**: Ask questions and get answers based on the document’s content using local RAG technology.\n- **Local Translation**: Translate text within your PDF across multiple languages privately.\n\nPROFESSIONAL EDITOR\nComprehensive annotation tools with a live preview:\n- **Draw & Highlight**: Mark up documents with natural drawing tools and professional highlighters.\n- **Add Text**: Place text anywhere with customizable fonts, sizes, and colors.\n- **Live Preview**: See your edits in real-time before committing changes.\n\nALL-IN-ONE TOOLBOX\n- **High-Quality Scanner**: Transform paper documents into professional PDFs using VisionKit.\n- **Smart Redaction**: Effortlessly \"black-out\" sensitive information with local OCR-powered text detection.\n- **Digital Signature**: Sign documents naturally with full PencilKit support.\n- **Merge & Split**: Combine multiple PDFs or extract specific pages into a new file.\n- **Image to PDF**: Convert your photos and gallery images into clean, formatted PDFs.\n- **Advanced Encryption**: Protect files with industrial-strength passwords and strip away hidden metadata.\n\nWHY MAGIC PDF PRO?\n- **Speed**: Instant processing without waiting for uploads or downloads.\n- **Reliability**: Works anywhere-on planes, in remote locations, or in high-security environments.\n- **Simplicity**: A sleek, premium interface designed for a seamless user experience.\n\nStop uploading your private documents to unknown servers. Download Magic PDF Pro today and experience professional PDF management with ultimate privacy."
+        "name": "Der Die Das mit Ali Abi",
+        "genre": "Education",
+        "description": "Never guess der, die or das again.\n\nDer Die Das mit Ali Abi is a fast German article dictionary from the creator of Deutsch mit Ali Abi. Type any noun and instantly see its article, plural and meaning in your language.\n\nDICTIONARY\n• 89,000+ German nouns with article and plural\n• Fast search, works without umlauts too (a for ä, ss for ß)\n• Meaning in your language with on-device translation\n• Favorites and recent searches\n\nLEARN THE RULES\n• Endings that tell you the article, with real hit rates from the dictionary\n• Meaning groups: days, weather, cars, colors and more\n• Compound nouns: the last word decides\n\nPLAY\n• Word mode: pick the right article\n• Sentence mode: fill in the article in a real sentence, in every case\n• Duel a friend with a room code or invite link (Game Center)\n\nTRACK YOUR PROGRESS\n• Words you got right, words you opened, accuracy and daily streak\n• Word of the day and quiz reminders\n\nApp in 13 languages: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nNo account needed, no personal data collected."
       },
       "en": {
-        "name": "Magic PDF Pro: Offline Editor",
-        "genre": "Productivity",
-        "description": "Magic PDF Pro is the ultimate, privacy-focused PDF solution designed for professionals who demand security, speed, and powerful tools without compromising their data. Everything happens directly on your device-100% offline. No cloud, no servers, no internet required. Your documents never leave your pocket.\n\nPRIVACY FIRST\nRest easy knowing your sensitive documents are processed only on your iPhone. Magic PDF Pro utilizes Apple’s most advanced local frameworks to ensure your data stays private and secure, away from third-party clouds.\n\nLOCAL AI POWER\nExperience the future of document management with built-in AI that works entirely offline:\n- **AI Summary**: Get instant summaries of long documents without sending a single byte to a server.\n- **AI Chat with PDF**: Ask questions and get answers based on the document’s content using local RAG technology.\n- **Local Translation**: Translate text within your PDF across multiple languages privately.\n\nPROFESSIONAL EDITOR\nComprehensive annotation tools with a live preview:\n- **Draw & Highlight**: Mark up documents with natural drawing tools and professional highlighters.\n- **Add Text**: Place text anywhere with customizable fonts, sizes, and colors.\n- **Live Preview**: See your edits in real-time before committing changes.\n\nALL-IN-ONE TOOLBOX\n- **High-Quality Scanner**: Transform paper documents into professional PDFs using VisionKit.\n- **Smart Redaction**: Effortlessly \"black-out\" sensitive information with local OCR-powered text detection.\n- **Digital Signature**: Sign documents naturally with full PencilKit support.\n- **Merge & Split**: Combine multiple PDFs or extract specific pages into a new file.\n- **Image to PDF**: Convert your photos and gallery images into clean, formatted PDFs.\n- **Advanced Encryption**: Protect files with industrial-strength passwords and strip away hidden metadata.\n\nWHY MAGIC PDF PRO?\n- **Speed**: Instant processing without waiting for uploads or downloads.\n- **Reliability**: Works anywhere-on planes, in remote locations, or in high-security environments.\n- **Simplicity**: A sleek, premium interface designed for a seamless user experience.\n\nStop uploading your private documents to unknown servers. Download Magic PDF Pro today and experience professional PDF management with ultimate privacy."
+        "name": "Der Die Das mit Ali Abi",
+        "genre": "Education",
+        "description": "Never guess der, die or das again.\n\nDer Die Das mit Ali Abi is a fast German article dictionary from the creator of Deutsch mit Ali Abi. Type any noun and instantly see its article, plural and meaning in your language.\n\nDICTIONARY\n• 89,000+ German nouns with article and plural\n• Fast search, works without umlauts too (a for ä, ss for ß)\n• Meaning in your language with on-device translation\n• Favorites and recent searches\n\nLEARN THE RULES\n• Endings that tell you the article, with real hit rates from the dictionary\n• Meaning groups: days, weather, cars, colors and more\n• Compound nouns: the last word decides\n\nPLAY\n• Word mode: pick the right article\n• Sentence mode: fill in the article in a real sentence, in every case\n• Duel a friend with a room code or invite link (Game Center)\n\nTRACK YOUR PROGRESS\n• Words you got right, words you opened, accuracy and daily streak\n• Word of the day and quiz reminders\n\nApp in 13 languages: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nNo account needed, no personal data collected."
       },
       "de": {
-        "name": "Magic PDF Pro: Offline-Editor",
-        "genre": "Productivity",
-        "description": "Magic PDF Pro ist die ultimative, datenschutzorientierte PDF-Lösung für Profis, die Sicherheit, Geschwindigkeit und leistungsstarke Tools verlangen, ohne ihre Daten zu gefährden. Alles passiert direkt auf Ihrem Gerät - 100 % offline. Keine Cloud, keine Server, kein Internet erforderlich. Ihre Dokumente verlassen nie Ihre Tasche.\n\n### DATENSCHUTZ ZUERST\nSeien Sie beruhigt, da Ihre sensiblen Dokumente nur auf Ihrem iPhone verarbeitet werden. Magic PDF Pro nutzt die fortschrittlichsten lokalen Frameworks von Apple, um sicherzustellen, dass Ihre Daten privat und sicher bleiben, fernab von Clouds von Drittanbietern.\n\n### LOKALE KI-POWER\nErleben Sie die Zukunft des Dokumentenmanagements mit integrierter KI, die vollständig offline arbeitet:\n- **KI-Zusammenfassung**: Erhalten Sie sofortige Zusammenfassungen langer Dokumente, ohne ein einziges Byte an einen Server zu senden.\n- **KI-Chat mit PDF**: Stellen Sie Fragen und erhalten Sie Antworten basierend auf dem Dokumenteninhalt mithilfe lokaler RAG-Technologie.\n- **Lokale Übersetzung**: Übersetzen Sie Text in Ihrem PDF privat in mehrere Sprachen.\n\n### PROFESSIONELLER EDITOR\nUmfassende Anmerkungstools mit Live-Vorschau:\n- **Zeichnen & Hervorheben**: Markieren Sie Dokumente mit natürlichen Zeichenwerkzeugen und professionellen Textmarkern.\n- **Text hinzufügen**: Platzieren Sie Text überall mit anpassbaren Schriftarten, -größen und -farben.\n- **Live-Vorschau**: Sehen Sie Ihre Bearbeitungen in Echtzeit, bevor Sie Änderungen übernehmen.\n\n### ALL-IN-ONE-WERKZEUGKASTEN\n- **Hochwertiger Scanner**: Verwandeln Sie Papierdokumente mit VisionKit in professionelle PDFs.\n- **Intelligente Schwärzung**: \"Schwärzen\" Sie vertrauliche Informationen mühelos mit lokaler OCR-gestützter Texterkennung.\n- **Digitale Signatur**: Signieren Sie Dokumente ganz natürlich mit voller PencilKit-Unterstützung.\n- **Zusammenführen & Teilen**: Kombinieren Sie mehrere PDFs oder extrahieren Sie bestimmte Seiten in eine neue Datei.\n- **Bild zu PDF**: Konvertieren Sie Ihre Fotos und Galeriebilder in saubere, formatierte PDFs.\n- **Erweiterte Verschlüsselung**: Schützen Sie Dateien mit Passwörtern in Industriestärke und entfernen Sie versteckte Metadaten.\n\n### WARUM MAGIC PDF PRO?\n- **Geschwindigkeit**: Sofortige Verarbeitung ohne Warten auf Uploads oder Downloads.\n- **Zuverlässigkeit**: Funktioniert überall - in Flugzeugen, an abgelegenen Orten oder in Hochsicherheitsumgebungen.\n- **Einfachheit**: Eine schlanke, erstklassige Benutzeroberfläche für ein nahtloses Benutzererlebnis.\n\nHören Sie auf, Ihre privaten Dokumente auf unbekannte Server hochzuladen. Laden Sie Magic PDF Pro noch heute herunter und erleben Sie professionelles PDF-Management mit ultimativer Privatsphäre."
+        "name": "Der Die Das mit Ali Abi",
+        "genre": "Education",
+        "description": "Nie wieder der, die oder das raten.\n\nDer Die Das mit Ali Abi ist ein schnelles Artikel-Wörterbuch vom Macher von Deutsch mit Ali Abi. Gib ein Nomen ein und sieh sofort Artikel, Plural und Bedeutung in deiner Sprache.\n\nWÖRTERBUCH\n• Über 89.000 deutsche Nomen mit Artikel und Plural\n• Schnelle Suche, auch ohne Umlaute (a statt ä, ss statt ß)\n• Bedeutung in deiner Sprache per Übersetzung auf dem Gerät\n• Favoriten und letzte Suchen\n\nREGELN LERNEN\n• Endungen, die den Artikel verraten, mit echten Trefferquoten aus dem Wörterbuch\n• Bedeutungsgruppen: Tage, Wetter, Automarken, Farben und mehr\n• Komposita: Das letzte Wort entscheidet\n\nSPIELEN\n• Wortmodus: Wähle den richtigen Artikel\n• Satzmodus: Ergänze den Artikel in einem echten Satz, in allen Fällen\n• Duell mit Freunden per Raumcode oder Einladungslink (Game Center)\n\nFORTSCHRITT\n• Richtig beantwortete Wörter, geöffnete Wörter, Trefferquote und Tagesserie\n• Wort des Tages und Quiz-Erinnerungen\n\nApp in 13 Sprachen: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nKein Konto nötig, keine persönlichen Daten."
       },
-      "rating": 5,
-      "ratingCount": 1
+      "rating": null,
+      "ratingCount": 0
     },
     {
       "id": 6759307332,
@@ -216,6 +216,32 @@
       "ratingCount": 2
     },
     {
+      "id": 6762889649,
+      "url": "https://apps.apple.com/app/id6762889649",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/f6/c7/07f6c797-a3fc-2f93-d95a-04a4be9d6e87/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-04-25T07:00:00Z",
+      "updated": "2026-04-26T06:16:44Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Magic PDF Pro: Offline Editor",
+        "genre": "Productivity",
+        "description": "Magic PDF Pro is the ultimate, privacy-focused PDF solution designed for professionals who demand security, speed, and powerful tools without compromising their data. Everything happens directly on your device-100% offline. No cloud, no servers, no internet required. Your documents never leave your pocket.\n\nPRIVACY FIRST\nRest easy knowing your sensitive documents are processed only on your iPhone. Magic PDF Pro utilizes Apple’s most advanced local frameworks to ensure your data stays private and secure, away from third-party clouds.\n\nLOCAL AI POWER\nExperience the future of document management with built-in AI that works entirely offline:\n- **AI Summary**: Get instant summaries of long documents without sending a single byte to a server.\n- **AI Chat with PDF**: Ask questions and get answers based on the document’s content using local RAG technology.\n- **Local Translation**: Translate text within your PDF across multiple languages privately.\n\nPROFESSIONAL EDITOR\nComprehensive annotation tools with a live preview:\n- **Draw & Highlight**: Mark up documents with natural drawing tools and professional highlighters.\n- **Add Text**: Place text anywhere with customizable fonts, sizes, and colors.\n- **Live Preview**: See your edits in real-time before committing changes.\n\nALL-IN-ONE TOOLBOX\n- **High-Quality Scanner**: Transform paper documents into professional PDFs using VisionKit.\n- **Smart Redaction**: Effortlessly \"black-out\" sensitive information with local OCR-powered text detection.\n- **Digital Signature**: Sign documents naturally with full PencilKit support.\n- **Merge & Split**: Combine multiple PDFs or extract specific pages into a new file.\n- **Image to PDF**: Convert your photos and gallery images into clean, formatted PDFs.\n- **Advanced Encryption**: Protect files with industrial-strength passwords and strip away hidden metadata.\n\nWHY MAGIC PDF PRO?\n- **Speed**: Instant processing without waiting for uploads or downloads.\n- **Reliability**: Works anywhere-on planes, in remote locations, or in high-security environments.\n- **Simplicity**: A sleek, premium interface designed for a seamless user experience.\n\nStop uploading your private documents to unknown servers. Download Magic PDF Pro today and experience professional PDF management with ultimate privacy."
+      },
+      "en": {
+        "name": "Magic PDF Pro: Offline Editor",
+        "genre": "Productivity",
+        "description": "Magic PDF Pro is the ultimate, privacy-focused PDF solution designed for professionals who demand security, speed, and powerful tools without compromising their data. Everything happens directly on your device-100% offline. No cloud, no servers, no internet required. Your documents never leave your pocket.\n\nPRIVACY FIRST\nRest easy knowing your sensitive documents are processed only on your iPhone. Magic PDF Pro utilizes Apple’s most advanced local frameworks to ensure your data stays private and secure, away from third-party clouds.\n\nLOCAL AI POWER\nExperience the future of document management with built-in AI that works entirely offline:\n- **AI Summary**: Get instant summaries of long documents without sending a single byte to a server.\n- **AI Chat with PDF**: Ask questions and get answers based on the document’s content using local RAG technology.\n- **Local Translation**: Translate text within your PDF across multiple languages privately.\n\nPROFESSIONAL EDITOR\nComprehensive annotation tools with a live preview:\n- **Draw & Highlight**: Mark up documents with natural drawing tools and professional highlighters.\n- **Add Text**: Place text anywhere with customizable fonts, sizes, and colors.\n- **Live Preview**: See your edits in real-time before committing changes.\n\nALL-IN-ONE TOOLBOX\n- **High-Quality Scanner**: Transform paper documents into professional PDFs using VisionKit.\n- **Smart Redaction**: Effortlessly \"black-out\" sensitive information with local OCR-powered text detection.\n- **Digital Signature**: Sign documents naturally with full PencilKit support.\n- **Merge & Split**: Combine multiple PDFs or extract specific pages into a new file.\n- **Image to PDF**: Convert your photos and gallery images into clean, formatted PDFs.\n- **Advanced Encryption**: Protect files with industrial-strength passwords and strip away hidden metadata.\n\nWHY MAGIC PDF PRO?\n- **Speed**: Instant processing without waiting for uploads or downloads.\n- **Reliability**: Works anywhere-on planes, in remote locations, or in high-security environments.\n- **Simplicity**: A sleek, premium interface designed for a seamless user experience.\n\nStop uploading your private documents to unknown servers. Download Magic PDF Pro today and experience professional PDF management with ultimate privacy."
+      },
+      "de": {
+        "name": "Magic PDF Pro: Offline-Editor",
+        "genre": "Productivity",
+        "description": "Magic PDF Pro ist die ultimative, datenschutzorientierte PDF-Lösung für Profis, die Sicherheit, Geschwindigkeit und leistungsstarke Tools verlangen, ohne ihre Daten zu gefährden. Alles passiert direkt auf Ihrem Gerät - 100 % offline. Keine Cloud, keine Server, kein Internet erforderlich. Ihre Dokumente verlassen nie Ihre Tasche.\n\n### DATENSCHUTZ ZUERST\nSeien Sie beruhigt, da Ihre sensiblen Dokumente nur auf Ihrem iPhone verarbeitet werden. Magic PDF Pro nutzt die fortschrittlichsten lokalen Frameworks von Apple, um sicherzustellen, dass Ihre Daten privat und sicher bleiben, fernab von Clouds von Drittanbietern.\n\n### LOKALE KI-POWER\nErleben Sie die Zukunft des Dokumentenmanagements mit integrierter KI, die vollständig offline arbeitet:\n- **KI-Zusammenfassung**: Erhalten Sie sofortige Zusammenfassungen langer Dokumente, ohne ein einziges Byte an einen Server zu senden.\n- **KI-Chat mit PDF**: Stellen Sie Fragen und erhalten Sie Antworten basierend auf dem Dokumenteninhalt mithilfe lokaler RAG-Technologie.\n- **Lokale Übersetzung**: Übersetzen Sie Text in Ihrem PDF privat in mehrere Sprachen.\n\n### PROFESSIONELLER EDITOR\nUmfassende Anmerkungstools mit Live-Vorschau:\n- **Zeichnen & Hervorheben**: Markieren Sie Dokumente mit natürlichen Zeichenwerkzeugen und professionellen Textmarkern.\n- **Text hinzufügen**: Platzieren Sie Text überall mit anpassbaren Schriftarten, -größen und -farben.\n- **Live-Vorschau**: Sehen Sie Ihre Bearbeitungen in Echtzeit, bevor Sie Änderungen übernehmen.\n\n### ALL-IN-ONE-WERKZEUGKASTEN\n- **Hochwertiger Scanner**: Verwandeln Sie Papierdokumente mit VisionKit in professionelle PDFs.\n- **Intelligente Schwärzung**: \"Schwärzen\" Sie vertrauliche Informationen mühelos mit lokaler OCR-gestützter Texterkennung.\n- **Digitale Signatur**: Signieren Sie Dokumente ganz natürlich mit voller PencilKit-Unterstützung.\n- **Zusammenführen & Teilen**: Kombinieren Sie mehrere PDFs oder extrahieren Sie bestimmte Seiten in eine neue Datei.\n- **Bild zu PDF**: Konvertieren Sie Ihre Fotos und Galeriebilder in saubere, formatierte PDFs.\n- **Erweiterte Verschlüsselung**: Schützen Sie Dateien mit Passwörtern in Industriestärke und entfernen Sie versteckte Metadaten.\n\n### WARUM MAGIC PDF PRO?\n- **Geschwindigkeit**: Sofortige Verarbeitung ohne Warten auf Uploads oder Downloads.\n- **Zuverlässigkeit**: Funktioniert überall - in Flugzeugen, an abgelegenen Orten oder in Hochsicherheitsumgebungen.\n- **Einfachheit**: Eine schlanke, erstklassige Benutzeroberfläche für ein nahtloses Benutzererlebnis.\n\nHören Sie auf, Ihre privaten Dokumente auf unbekannte Server hochzuladen. Laden Sie Magic PDF Pro noch heute herunter und erleben Sie professionelles PDF-Management mit ultimativer Privatsphäre."
+      },
+      "rating": 5,
+      "ratingCount": 1
+    },
+    {
       "id": 6836943130,
       "url": "https://apps.apple.com/app/id6836943130",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/26/b7/ab26b77d-a360-49a7-6599-3079bb905c08/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
@@ -239,15 +265,15 @@
         "description": "Bewege Blöcke von Turm zu Turm. Ein Block landet nur auf derselben Farbe oder in einem leeren Turm. Staple vier einer Farbe und sie zerbrechen. Leere die ganze Box mit möglichst wenigen Zügen für drei Sterne.\n\nBlock Crash ist ein entspanntes Sortierrätsel, das du in Sekunden verstehst. Jede Box ist lösbar, und das Ziel zeigt die kleinste mögliche Zahl an Zügen.\n\n• Tippe zwei Türme an oder wische von einem zum anderen\n• Kombos, wenn ein Zug mehrere Crashs auslöst\n• 80 Level und ein Tagesrätsel, für alle gleich\n• Kostenlose Tipps, wenn du feststeckst, und Rückgängig für jeden Zug\n• Jede Farbe hat auch ein Symbol, gut bei Farbschwäche\n• Kein Zeitdruck, offline spielbar, kein Konto, keine Werbung\n• In 70 Sprachen"
       },
       "rating": 5,
-      "ratingCount": 1
+      "ratingCount": 2
     },
     {
       "id": 6831680597,
       "url": "https://apps.apple.com/app/id6831680597",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/e6/e7/ffe6e71d-836f-6a6a-4ca0-6e75a58733e0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/83/17/41831796-308b-3860-63e9-185c351a6cf5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
       "released": "2026-11-06T08:00:00Z",
-      "updated": "2026-11-09T17:23:45Z",
-      "version": "1.2",
+      "updated": "2026-12-04T14:29:38Z",
+      "version": "1.3",
       "price": 0,
       "tr": {
         "name": "Schichtfrei – Shift Calendar",
@@ -346,32 +372,6 @@
       "ratingCount": 0
     },
     {
-      "id": 6836359313,
-      "url": "https://apps.apple.com/app/id6836359313",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/3e/be/6a3ebeec-6995-594c-d474-1eb784e2837e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-12-02T08:00:00Z",
-      "updated": "2026-12-02T21:16:38Z",
-      "version": "1.0",
-      "price": 0,
-      "tr": {
-        "name": "Popword: Word Drop Puzzle",
-        "genre": "Games",
-        "description": "Slide your finger across touching letters to spell a word. The tiles pop and everything above them falls into new places. Empty the box in the target number of words to earn three stars.\n\nPopword is a calm word puzzle that is quick to learn and hard to put down. Every box has a solution, and the target tells you how many words it takes.\n\n• Spell words in any direction, diagonals too\n• A daily puzzle and a word of the day, the same for everyone\n• Six categories to choose from: animals, food, home, nature, people and town\n• Easy, Medium or Hard: see first letters, word lengths, or nothing at all\n• Learning a language? Pick a beginner level for shorter words\n• Free hints whenever you are stuck, and undo for every word\n• Plays offline, no account, no ads\n• Available in 10 languages: English, German, French, Spanish, Italian, Portuguese, Dutch, Swedish, Danish and Turkish"
-      },
-      "en": {
-        "name": "Popword: Word Drop Puzzle",
-        "genre": "Games",
-        "description": "Slide your finger across touching letters to spell a word. The tiles pop and everything above them falls into new places. Empty the box in the target number of words to earn three stars.\n\nPopword is a calm word puzzle that is quick to learn and hard to put down. Every box has a solution, and the target tells you how many words it takes.\n\n• Spell words in any direction, diagonals too\n• A daily puzzle and a word of the day, the same for everyone\n• Six categories to choose from: animals, food, home, nature, people and town\n• Easy, Medium or Hard: see first letters, word lengths, or nothing at all\n• Learning a language? Pick a beginner level for shorter words\n• Free hints whenever you are stuck, and undo for every word\n• Plays offline, no account, no ads\n• Available in 10 languages: English, German, French, Spanish, Italian, Portuguese, Dutch, Swedish, Danish and Turkish"
-      },
-      "de": {
-        "name": "Popword: Word Drop Puzzle",
-        "genre": "Games",
-        "description": "Slide your finger across touching letters to spell a word. The tiles pop and everything above them falls into new places. Empty the box in the target number of words to earn three stars.\n\nPopword is a calm word puzzle that is quick to learn and hard to put down. Every box has a solution, and the target tells you how many words it takes.\n\n• Spell words in any direction, diagonals too\n• A daily puzzle and a word of the day, the same for everyone\n• Six categories to choose from: animals, food, home, nature, people and town\n• Easy, Medium or Hard: see first letters, word lengths, or nothing at all\n• Learning a language? Pick a beginner level for shorter words\n• Free hints whenever you are stuck, and undo for every word\n• Plays offline, no account, no ads\n• Available in 10 languages: English, German, French, Spanish, Italian, Portuguese, Dutch, Swedish, Danish and Turkish"
-      },
-      "rating": null,
-      "ratingCount": 0
-    },
-    {
       "id": 6839813701,
       "url": "https://apps.apple.com/app/id6839813701",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/66/0f/61660f61-4ddf-af8c-7393-0a9b6e1522e2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
@@ -393,6 +393,32 @@
         "name": "Knot: Entwirr das Bild",
         "genre": "Games",
         "description": "Jeder Knoten beginnt als Gewirr aus Punkten und Linien auf Heftpapier. Zieh einen Punkt, seine Linien folgen. Linien, die sich kreuzen, werden rot. Verschieb die Punkte, bis sich nichts mehr kreuzt, und der Knoten löst sich zu einer Zeichnung: Stern, Herz, Fisch, Rakete und zwanzig weitere.\n\nKnot ist ruhig, fühlt sich gut an und ist überraschend tief. Die ersten Knoten dauern Sekunden, spätere haben Dutzende Punkte und Linien. Mit wenigen Zügen gibt es drei Sterne, ein Tipp hilft beim Festhängen, und jeden Tag wartet ein neuer Knoten für alle.\n\n• Punkte ziehen, Linien entkreuzen: sofort gelernt\n• Jeder gelöste Knoten wird eine Zeichnung\n• 120 Level mit 24 Bildern zum Sammeln\n• Ein Tagesknoten, für alle gleich\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Rückgängig, Tipps, keine Werbung, 70 Sprachen"
+      },
+      "rating": null,
+      "ratingCount": 0
+    },
+    {
+      "id": 6836359313,
+      "url": "https://apps.apple.com/app/id6836359313",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/3e/be/6a3ebeec-6995-594c-d474-1eb784e2837e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-12-02T08:00:00Z",
+      "updated": "2026-12-02T21:16:38Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Popword: Word Drop Puzzle",
+        "genre": "Games",
+        "description": "Slide your finger across touching letters to spell a word. The tiles pop and everything above them falls into new places. Empty the box in the target number of words to earn three stars.\n\nPopword is a calm word puzzle that is quick to learn and hard to put down. Every box has a solution, and the target tells you how many words it takes.\n\n• Spell words in any direction, diagonals too\n• A daily puzzle and a word of the day, the same for everyone\n• Six categories to choose from: animals, food, home, nature, people and town\n• Easy, Medium or Hard: see first letters, word lengths, or nothing at all\n• Learning a language? Pick a beginner level for shorter words\n• Free hints whenever you are stuck, and undo for every word\n• Plays offline, no account, no ads\n• Available in 10 languages: English, German, French, Spanish, Italian, Portuguese, Dutch, Swedish, Danish and Turkish"
+      },
+      "en": {
+        "name": "Popword: Word Drop Puzzle",
+        "genre": "Games",
+        "description": "Slide your finger across touching letters to spell a word. The tiles pop and everything above them falls into new places. Empty the box in the target number of words to earn three stars.\n\nPopword is a calm word puzzle that is quick to learn and hard to put down. Every box has a solution, and the target tells you how many words it takes.\n\n• Spell words in any direction, diagonals too\n• A daily puzzle and a word of the day, the same for everyone\n• Six categories to choose from: animals, food, home, nature, people and town\n• Easy, Medium or Hard: see first letters, word lengths, or nothing at all\n• Learning a language? Pick a beginner level for shorter words\n• Free hints whenever you are stuck, and undo for every word\n• Plays offline, no account, no ads\n• Available in 10 languages: English, German, French, Spanish, Italian, Portuguese, Dutch, Swedish, Danish and Turkish"
+      },
+      "de": {
+        "name": "Popword: Word Drop Puzzle",
+        "genre": "Games",
+        "description": "Slide your finger across touching letters to spell a word. The tiles pop and everything above them falls into new places. Empty the box in the target number of words to earn three stars.\n\nPopword is a calm word puzzle that is quick to learn and hard to put down. Every box has a solution, and the target tells you how many words it takes.\n\n• Spell words in any direction, diagonals too\n• A daily puzzle and a word of the day, the same for everyone\n• Six categories to choose from: animals, food, home, nature, people and town\n• Easy, Medium or Hard: see first letters, word lengths, or nothing at all\n• Learning a language? Pick a beginner level for shorter words\n• Free hints whenever you are stuck, and undo for every word\n• Plays offline, no account, no ads\n• Available in 10 languages: English, German, French, Spanish, Italian, Portuguese, Dutch, Swedish, Danish and Turkish"
       },
       "rating": null,
       "ratingCount": 0
@@ -450,6 +476,32 @@
       "ratingCount": 1
     },
     {
+      "id": 6837052865,
+      "url": "https://apps.apple.com/app/id6837052865",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/fd/7a/0afd7ac7-e6a9-a03f-2e16-9acbc1e42700/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-12-05T08:31:29Z",
+      "updated": "2026-12-05T08:31:29Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Plop: Ball Merge Puzzle",
+        "genre": "Games",
+        "description": "Slide your finger over the cup and let go: the ball drops. Two balls of the same size that touch merge into a bigger one. Keep every ball below the dashed line, or the cup is full.\n\nPlop is a cheerful physics puzzle with eleven sizes of smiling balls. Chain merges for combos, plan where the next ball goes and try to make the biggest ball of all.\n\n• Easy to learn: slide, let go, merge\n• Combos up to ×5 for quick chains\n• A daily puzzle with the same balls for everyone\n• Leaderboards for today and all time, no account needed\n• One swap and one pop per game when you are stuck\n• No ads, no sign-up, available in 70 languages"
+      },
+      "en": {
+        "name": "Plop: Ball Merge Puzzle",
+        "genre": "Games",
+        "description": "Slide your finger over the cup and let go: the ball drops. Two balls of the same size that touch merge into a bigger one. Keep every ball below the dashed line, or the cup is full.\n\nPlop is a cheerful physics puzzle with eleven sizes of smiling balls. Chain merges for combos, plan where the next ball goes and try to make the biggest ball of all.\n\n• Easy to learn: slide, let go, merge\n• Combos up to ×5 for quick chains\n• A daily puzzle with the same balls for everyone\n• Leaderboards for today and all time, no account needed\n• One swap and one pop per game when you are stuck\n• No ads, no sign-up, available in 70 languages"
+      },
+      "de": {
+        "name": "Plop: Bälle verschmelzen",
+        "genre": "Games",
+        "description": "Wische mit dem Finger über den Becher und lass los: Der Ball fällt. Zwei gleich große Bälle, die sich berühren, verschmelzen zu einem größeren. Halte alle Bälle unter der gestrichelten Linie, sonst ist der Becher voll.\n\nPlop ist ein fröhliches Physikrätsel mit elf Größen lächelnder Bälle. Verkette Verschmelzungen zu Kombos, plane den nächsten Ball und erschaffe den größten Ball von allen.\n\n• Schnell gelernt: wischen, loslassen, verschmelzen\n• Kombos bis ×5 für schnelle Ketten\n• Ein Tagesrätsel mit denselben Bällen für alle\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Pro Spiel ein Tausch und ein Platzen, wenn du feststeckst\n• Keine Werbung, keine Anmeldung, in 70 Sprachen"
+      },
+      "rating": null,
+      "ratingCount": 0
+    },
+    {
       "id": 6842317784,
       "url": "https://apps.apple.com/app/id6842317784",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/7b/c3/7d7bc3b2-bc77-6047-e3f0-d7a5f57d6def/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
@@ -462,44 +514,18 @@
         "genre": "Games",
         "description": "Anlat Bul is the game for your next party: one player describes, acts out or hums the word on the card, the others shout guesses before the clock runs out.\n\nThe cards are written for your country: the singers, rappers, celebrities, teams, shows, memes and food everyone around you knows. Pick a country, pick categories, split into teams and play.\n\n• Describe: explain the word without the four forbidden ones. The microphone listens and buzzes when you slip.\n• Forehead: hold the phone to your forehead. Tilt right for correct, left to pass.\n• Say \"hint\" out loud and the phone gives a clue, never the answer: a song for a singer, a player for a team.\n• Charades and Hum it: act it out or hum it, no words allowed.\n• Country packs with current cards in 8 categories, 30 cards each.\n• An optional 18+ Party Night category stays hidden until you turn it on in Settings."
       },
-      "de": {
-        "name": "Anlat Bul: Party Game",
-        "genre": "Games",
-        "description": "Anlat Bul ist das Spiel für deine nächste Party: Einer erklärt, spielt vor oder summt das Wort auf der Karte, die anderen raten, bevor die Zeit abläuft.\n\nDie Karten sind für dein Land geschrieben: Sänger, Rapper, Promis, Vereine, Serien, Memes und Essen, die alle kennen. Land wählen, Kategorien wählen, Teams bilden, los.\n\n• Erklären: Beschreib das Wort ohne die vier verbotenen. Das Mikrofon hört mit und summt, wenn dir eins rausrutscht.\n• Stirn: Halt das Handy an die Stirn. Nach rechts kippen = richtig, nach links = passen.\n• Sag laut „Tipp“ und das Handy gibt einen Hinweis, nie die Lösung: ein Lied zum Sänger, ein Spieler zum Verein.\n• Pantomime und Summen: vorspielen oder summen, ohne Worte.\n• Länderpakete mit aktuellen Karten in 8 Kategorien, je 30 Karten.\n• Die optionale 18+ Kategorie Partynacht bleibt verborgen, bis du sie in den Einstellungen einschaltest."
-      },
       "en": {
         "name": "Anlat Bul: Party Game",
         "genre": "Games",
         "description": "Anlat Bul is the game for your next party: one player describes, acts out or hums the word on the card, the others shout guesses before the clock runs out.\n\nThe cards are written for your country: the singers, rappers, celebrities, teams, shows, memes and food everyone around you knows. Pick a country, pick categories, split into teams and play.\n\n• Describe: explain the word without the four forbidden ones. The microphone listens and buzzes when you slip.\n• Forehead: hold the phone to your forehead. Tilt right for correct, left to pass.\n• Say \"hint\" out loud and the phone gives a clue, never the answer: a song for a singer, a player for a team.\n• Charades and Hum it: act it out or hum it, no words allowed.\n• Country packs with current cards in 8 categories, 30 cards each.\n• An optional 18+ Party Night category stays hidden until you turn it on in Settings."
       },
+      "de": {
+        "name": "Anlat Bul: Party Game",
+        "genre": "Games",
+        "description": "Anlat Bul ist das Spiel für deine nächste Party: Einer erklärt, spielt vor oder summt das Wort auf der Karte, die anderen raten, bevor die Zeit abläuft.\n\nDie Karten sind für dein Land geschrieben: Sänger, Rapper, Promis, Vereine, Serien, Memes und Essen, die alle kennen. Land wählen, Kategorien wählen, Teams bilden, los.\n\n• Erklären: Beschreib das Wort ohne die vier verbotenen. Das Mikrofon hört mit und summt, wenn dir eins rausrutscht.\n• Stirn: Halt das Handy an die Stirn. Nach rechts kippen = richtig, nach links = passen.\n• Sag laut „Tipp“ und das Handy gibt einen Hinweis, nie die Lösung: ein Lied zum Sänger, ein Spieler zum Verein.\n• Pantomime und Summen: vorspielen oder summen, ohne Worte.\n• Länderpakete mit aktuellen Karten in 8 Kategorien, je 30 Karten.\n• Die optionale 18+ Kategorie Partynacht bleibt verborgen, bis du sie in den Einstellungen einschaltest."
+      },
       "rating": null,
       "ratingCount": 0
-    },
-    {
-      "id": 6837383416,
-      "url": "https://apps.apple.com/app/id6837383416",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/75/b8/9875b80e-8bd9-6f4b-d4f0-d48747fa056e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-11-30T08:00:00Z",
-      "updated": "2026-11-30T14:35:35Z",
-      "version": "1.0",
-      "price": 0,
-      "tr": {
-        "name": "Orbit: Comet Jump",
-        "genre": "Games",
-        "description": "A little comet circles the sun on one of two rings. Tap anywhere and it jumps to the other ring. Red arcs end the run, stars give points, and every lap counts.\n\nOrbit looks calm and plays fast: the comet speeds up as you go, blinking arcs keep you guessing, and golden stars, shields and slow motion turn a good run into a great one.\n\n• One tap, two rings: easy to learn\n• Combos up to ×5 and golden stars worth 50\n• Shields, slow motion and \"Close!\" bonuses\n• A daily run with the same sky for everyone\n• Leaderboards for today and all time, no account\n• Comet colours to unlock, no ads, 70 languages"
-      },
-      "en": {
-        "name": "Orbit: Comet Jump",
-        "genre": "Games",
-        "description": "A little comet circles the sun on one of two rings. Tap anywhere and it jumps to the other ring. Red arcs end the run, stars give points, and every lap counts.\n\nOrbit looks calm and plays fast: the comet speeds up as you go, blinking arcs keep you guessing, and golden stars, shields and slow motion turn a good run into a great one.\n\n• One tap, two rings: easy to learn\n• Combos up to ×5 and golden stars worth 50\n• Shields, slow motion and \"Close!\" bonuses\n• A daily run with the same sky for everyone\n• Leaderboards for today and all time, no account\n• Comet colours to unlock, no ads, 70 languages"
-      },
-      "de": {
-        "name": "Orbit: Kometensprung",
-        "genre": "Games",
-        "description": "Ein kleiner Komet kreist auf einem von zwei Ringen um die Sonne. Tippe irgendwo, und er springt auf den anderen Ring. Rote Bögen beenden die Runde, Sterne bringen Punkte, jede Runde zählt.\n\nOrbit sieht ruhig aus und spielt sich schnell: Der Komet wird immer schneller, blinkende Bögen halten dich wach, und goldene Sterne, Schilde und Zeitlupe machen aus einer guten Runde eine großartige.\n\n• Ein Tippen, zwei Ringe: schnell gelernt\n• Kombos bis ×5 und goldene Sterne für 50\n• Schilde, Zeitlupe und \"Knapp!\"-Boni\n• Eine Tagesrunde mit demselben Himmel für alle\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Kometenfarben freischalten, keine Werbung, 70 Sprachen"
-      },
-      "rating": 5,
-      "ratingCount": 2
     }
   ]
 }
