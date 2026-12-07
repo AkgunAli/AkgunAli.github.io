@@ -1,6 +1,6 @@
 {
   "$comment": "OTOMATİK ÜRETİLİR — elle düzenlemeyin. scripts/build.mjs --sync tarafından App Store'dan çekilir. Kısa açıklama/isim değişiklikleri için data/appstore.json içindeki overrides alanını kullanın.",
-  "syncedAt": "2026-12-05T13:20:44.153Z",
+  "syncedAt": "2026-12-07T15:21:21.560Z",
   "developer": {
     "id": 1672967762,
     "name": "Ali Akgun",
@@ -29,6 +29,32 @@
         "name": "Anlat Bul - Çocuklar İçin Tabu",
         "genre": "Games",
         "description": "CodingTech ‘Anlat Bul- Çocuklar İçin Tabu’ uygulaması, eğlenceli ve eğitici oyunlarıyla çocuklara kelimeleri öğrenme. ve keşfetme fırsatı sunuyor .\n \nCodingTech Bilişim’den çocukların çok seveceği, anne babaların çok faydalı bulacağı bir oyun daha: Anlat Bul- Çocuklar İçin Tabu!"
+      },
+      "rating": 5,
+      "ratingCount": 4
+    },
+    {
+      "id": 6759639265,
+      "url": "https://apps.apple.com/app/id6759639265",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/34/fe/2534fe19-2759-b813-1fd1-ebc71098b4d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-02-26T08:00:00Z",
+      "updated": "2026-04-25T08:51:43Z",
+      "version": "1.5",
+      "price": 0,
+      "tr": {
+        "name": "Quran Qibla Prayer Times Pro",
+        "genre": "Reference",
+        "description": "With its modern and user-friendly design, Quran Mubin will be your closest companion in your daily religious life. Whether you read the Holy Quran, follow prayer times, or find your Qibla in seconds.\n\nKey Features:\n\nHoly Quran: The Quran is with you at any time with different translations and impressive recitations.\n\nPrecise Prayer Times: The most accurate times and adhan reminders based on your location.\n\nQibla Finder: Accurate direction all over the world with advanced compass technology.\n\nDaily Hadith and Dhikr: Start each day with a hadith, track your tasbihat with the dhikr counter feature.\n\nMulti-Language Support: Available in 10 different languages.\n\nQuran Mubin is designed with an ad-free and simple structure to focus entirely on your worship. Download now and start your spiritual journey."
+      },
+      "en": {
+        "name": "Quran Qibla Prayer Times Pro",
+        "genre": "Reference",
+        "description": "With its modern and user-friendly design, Quran Mubin will be your closest companion in your daily religious life. Whether you read the Holy Quran, follow prayer times, or find your Qibla in seconds.\n\nKey Features:\n\nHoly Quran: The Quran is with you at any time with different translations and impressive recitations.\n\nPrecise Prayer Times: The most accurate times and adhan reminders based on your location.\n\nQibla Finder: Accurate direction all over the world with advanced compass technology.\n\nDaily Hadith and Dhikr: Start each day with a hadith, track your tasbihat with the dhikr counter feature.\n\nMulti-Language Support: Available in 10 different languages.\n\nQuran Mubin is designed with an ad-free and simple structure to focus entirely on your worship. Download now and start your spiritual journey."
+      },
+      "de": {
+        "name": "Koran Qibla Gebetszeiten Pro",
+        "genre": "Reference",
+        "description": "Mit seinem modernen und benutzerfreundlichen Design wird Quran Mubin Ihr engster Begleiter in Ihrem täglichen religiösen Leben sein. Lesen Sie den Heiligen Koran, verfolgen Sie die Gebetszeiten or find your Qibla in seconds.\n\nHauptmerkmale:\n\nHeiliger Koran: Der Koran ist jederzeit bei Ihnen mit verschiedenen Übersetzungen und beeindruckenden Rezitationen.\n\nPräzise Gebetszeiten: Die genauesten Zeiten und Adhan-Erinnerungen basierend auf Ihrem Standort.\n\nQibla-Finder: Genaue Richtung auf der ganzen Welt mit fortschrittlicher Kompasstechnologie.\n\nTäglich Hadith und Dhikr: Beginnen Sie jeden Tag mit einem Hadith, verfolgen Sie Ihre Tasbihat mit der Dhikr-Zähler-Funktion.\n\nMehrsprachige Unterstützung: Verfügbar in 10 verschiedenen Sprachen.\n\nQuran Mubin ist mit einer werbefreien und einfachen Struktur konzipiert, damit Sie sich ganz auf Ihren Gottesdienst konzentrieren können. Laden Sie es jetzt herunter und beginnen Sie Ihre spirituelle Reise."
       },
       "rating": 5,
       "ratingCount": 4
@@ -112,32 +138,6 @@
       "ratingCount": 3
     },
     {
-      "id": 6759639265,
-      "url": "https://apps.apple.com/app/id6759639265",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/34/fe/2534fe19-2759-b813-1fd1-ebc71098b4d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-02-26T08:00:00Z",
-      "updated": "2026-04-25T08:51:43Z",
-      "version": "1.5",
-      "price": 0,
-      "tr": {
-        "name": "Quran Qibla Prayer Times Pro",
-        "genre": "Reference",
-        "description": "With its modern and user-friendly design, Quran Mubin will be your closest companion in your daily religious life. Whether you read the Holy Quran, follow prayer times, or find your Qibla in seconds.\n\nKey Features:\n\nHoly Quran: The Quran is with you at any time with different translations and impressive recitations.\n\nPrecise Prayer Times: The most accurate times and adhan reminders based on your location.\n\nQibla Finder: Accurate direction all over the world with advanced compass technology.\n\nDaily Hadith and Dhikr: Start each day with a hadith, track your tasbihat with the dhikr counter feature.\n\nMulti-Language Support: Available in 10 different languages.\n\nQuran Mubin is designed with an ad-free and simple structure to focus entirely on your worship. Download now and start your spiritual journey."
-      },
-      "en": {
-        "name": "Quran Qibla Prayer Times Pro",
-        "genre": "Reference",
-        "description": "With its modern and user-friendly design, Quran Mubin will be your closest companion in your daily religious life. Whether you read the Holy Quran, follow prayer times, or find your Qibla in seconds.\n\nKey Features:\n\nHoly Quran: The Quran is with you at any time with different translations and impressive recitations.\n\nPrecise Prayer Times: The most accurate times and adhan reminders based on your location.\n\nQibla Finder: Accurate direction all over the world with advanced compass technology.\n\nDaily Hadith and Dhikr: Start each day with a hadith, track your tasbihat with the dhikr counter feature.\n\nMulti-Language Support: Available in 10 different languages.\n\nQuran Mubin is designed with an ad-free and simple structure to focus entirely on your worship. Download now and start your spiritual journey."
-      },
-      "de": {
-        "name": "Koran Qibla Gebetszeiten Pro",
-        "genre": "Reference",
-        "description": "Mit seinem modernen und benutzerfreundlichen Design wird Quran Mubin Ihr engster Begleiter in Ihrem täglichen religiösen Leben sein. Lesen Sie den Heiligen Koran, verfolgen Sie die Gebetszeiten or find your Qibla in seconds.\n\nHauptmerkmale:\n\nHeiliger Koran: Der Koran ist jederzeit bei Ihnen mit verschiedenen Übersetzungen und beeindruckenden Rezitationen.\n\nPräzise Gebetszeiten: Die genauesten Zeiten und Adhan-Erinnerungen basierend auf Ihrem Standort.\n\nQibla-Finder: Genaue Richtung auf der ganzen Welt mit fortschrittlicher Kompasstechnologie.\n\nTäglich Hadith und Dhikr: Beginnen Sie jeden Tag mit einem Hadith, verfolgen Sie Ihre Tasbihat mit der Dhikr-Zähler-Funktion.\n\nMehrsprachige Unterstützung: Verfügbar in 10 verschiedenen Sprachen.\n\nQuran Mubin ist mit einer werbefreien und einfachen Struktur konzipiert, damit Sie sich ganz auf Ihren Gottesdienst konzentrieren können. Laden Sie es jetzt herunter und beginnen Sie Ihre spirituelle Reise."
-      },
-      "rating": 5,
-      "ratingCount": 4
-    },
-    {
       "id": 6446329316,
       "url": "https://apps.apple.com/app/id6446329316",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/d8/d6/ee/d8d6eea0-ed2b-d9cf-8fe9-357bcfccdfae/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/256x256bb.webp",
@@ -164,32 +164,6 @@
       "ratingCount": 15
     },
     {
-      "id": 6834784021,
-      "url": "https://apps.apple.com/app/id6834784021",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/32/87/ae328715-3c5a-a277-d373-499d886f43f7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-11-17T08:00:00Z",
-      "updated": "2026-11-17T12:50:21Z",
-      "version": "1.0",
-      "price": 0,
-      "tr": {
-        "name": "Der Die Das mit Ali Abi",
-        "genre": "Education",
-        "description": "Never guess der, die or das again.\n\nDer Die Das mit Ali Abi is a fast German article dictionary from the creator of Deutsch mit Ali Abi. Type any noun and instantly see its article, plural and meaning in your language.\n\nDICTIONARY\n• 89,000+ German nouns with article and plural\n• Fast search, works without umlauts too (a for ä, ss for ß)\n• Meaning in your language with on-device translation\n• Favorites and recent searches\n\nLEARN THE RULES\n• Endings that tell you the article, with real hit rates from the dictionary\n• Meaning groups: days, weather, cars, colors and more\n• Compound nouns: the last word decides\n\nPLAY\n• Word mode: pick the right article\n• Sentence mode: fill in the article in a real sentence, in every case\n• Duel a friend with a room code or invite link (Game Center)\n\nTRACK YOUR PROGRESS\n• Words you got right, words you opened, accuracy and daily streak\n• Word of the day and quiz reminders\n\nApp in 13 languages: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nNo account needed, no personal data collected."
-      },
-      "en": {
-        "name": "Der Die Das mit Ali Abi",
-        "genre": "Education",
-        "description": "Never guess der, die or das again.\n\nDer Die Das mit Ali Abi is a fast German article dictionary from the creator of Deutsch mit Ali Abi. Type any noun and instantly see its article, plural and meaning in your language.\n\nDICTIONARY\n• 89,000+ German nouns with article and plural\n• Fast search, works without umlauts too (a for ä, ss for ß)\n• Meaning in your language with on-device translation\n• Favorites and recent searches\n\nLEARN THE RULES\n• Endings that tell you the article, with real hit rates from the dictionary\n• Meaning groups: days, weather, cars, colors and more\n• Compound nouns: the last word decides\n\nPLAY\n• Word mode: pick the right article\n• Sentence mode: fill in the article in a real sentence, in every case\n• Duel a friend with a room code or invite link (Game Center)\n\nTRACK YOUR PROGRESS\n• Words you got right, words you opened, accuracy and daily streak\n• Word of the day and quiz reminders\n\nApp in 13 languages: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nNo account needed, no personal data collected."
-      },
-      "de": {
-        "name": "Der Die Das mit Ali Abi",
-        "genre": "Education",
-        "description": "Nie wieder der, die oder das raten.\n\nDer Die Das mit Ali Abi ist ein schnelles Artikel-Wörterbuch vom Macher von Deutsch mit Ali Abi. Gib ein Nomen ein und sieh sofort Artikel, Plural und Bedeutung in deiner Sprache.\n\nWÖRTERBUCH\n• Über 89.000 deutsche Nomen mit Artikel und Plural\n• Schnelle Suche, auch ohne Umlaute (a statt ä, ss statt ß)\n• Bedeutung in deiner Sprache per Übersetzung auf dem Gerät\n• Favoriten und letzte Suchen\n\nREGELN LERNEN\n• Endungen, die den Artikel verraten, mit echten Trefferquoten aus dem Wörterbuch\n• Bedeutungsgruppen: Tage, Wetter, Automarken, Farben und mehr\n• Komposita: Das letzte Wort entscheidet\n\nSPIELEN\n• Wortmodus: Wähle den richtigen Artikel\n• Satzmodus: Ergänze den Artikel in einem echten Satz, in allen Fällen\n• Duell mit Freunden per Raumcode oder Einladungslink (Game Center)\n\nFORTSCHRITT\n• Richtig beantwortete Wörter, geöffnete Wörter, Trefferquote und Tagesserie\n• Wort des Tages und Quiz-Erinnerungen\n\nApp in 13 Sprachen: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nKein Konto nötig, keine persönlichen Daten."
-      },
-      "rating": null,
-      "ratingCount": 0
-    },
-    {
       "id": 6759307332,
       "url": "https://apps.apple.com/app/id6759307332",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/c1/8d/b2c18df2-24d5-0092-64db-354718108b0e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
@@ -214,6 +188,32 @@
       },
       "rating": 5,
       "ratingCount": 2
+    },
+    {
+      "id": 6834784021,
+      "url": "https://apps.apple.com/app/id6834784021",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/32/87/ae328715-3c5a-a277-d373-499d886f43f7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-11-17T08:00:00Z",
+      "updated": "2026-11-17T12:50:21Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Der Die Das mit Ali Abi",
+        "genre": "Education",
+        "description": "Never guess der, die or das again.\n\nDer Die Das mit Ali Abi is a fast German article dictionary from the creator of Deutsch mit Ali Abi. Type any noun and instantly see its article, plural and meaning in your language.\n\nDICTIONARY\n• 89,000+ German nouns with article and plural\n• Fast search, works without umlauts too (a for ä, ss for ß)\n• Meaning in your language with on-device translation\n• Favorites and recent searches\n\nLEARN THE RULES\n• Endings that tell you the article, with real hit rates from the dictionary\n• Meaning groups: days, weather, cars, colors and more\n• Compound nouns: the last word decides\n\nPLAY\n• Word mode: pick the right article\n• Sentence mode: fill in the article in a real sentence, in every case\n• Duel a friend with a room code or invite link (Game Center)\n\nTRACK YOUR PROGRESS\n• Words you got right, words you opened, accuracy and daily streak\n• Word of the day and quiz reminders\n\nApp in 13 languages: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nNo account needed, no personal data collected."
+      },
+      "en": {
+        "name": "Der Die Das mit Ali Abi",
+        "genre": "Education",
+        "description": "Never guess der, die or das again.\n\nDer Die Das mit Ali Abi is a fast German article dictionary from the creator of Deutsch mit Ali Abi. Type any noun and instantly see its article, plural and meaning in your language.\n\nDICTIONARY\n• 89,000+ German nouns with article and plural\n• Fast search, works without umlauts too (a for ä, ss for ß)\n• Meaning in your language with on-device translation\n• Favorites and recent searches\n\nLEARN THE RULES\n• Endings that tell you the article, with real hit rates from the dictionary\n• Meaning groups: days, weather, cars, colors and more\n• Compound nouns: the last word decides\n\nPLAY\n• Word mode: pick the right article\n• Sentence mode: fill in the article in a real sentence, in every case\n• Duel a friend with a room code or invite link (Game Center)\n\nTRACK YOUR PROGRESS\n• Words you got right, words you opened, accuracy and daily streak\n• Word of the day and quiz reminders\n\nApp in 13 languages: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nNo account needed, no personal data collected."
+      },
+      "de": {
+        "name": "Der Die Das mit Ali Abi",
+        "genre": "Education",
+        "description": "Nie wieder der, die oder das raten.\n\nDer Die Das mit Ali Abi ist ein schnelles Artikel-Wörterbuch vom Macher von Deutsch mit Ali Abi. Gib ein Nomen ein und sieh sofort Artikel, Plural und Bedeutung in deiner Sprache.\n\nWÖRTERBUCH\n• Über 89.000 deutsche Nomen mit Artikel und Plural\n• Schnelle Suche, auch ohne Umlaute (a statt ä, ss statt ß)\n• Bedeutung in deiner Sprache per Übersetzung auf dem Gerät\n• Favoriten und letzte Suchen\n\nREGELN LERNEN\n• Endungen, die den Artikel verraten, mit echten Trefferquoten aus dem Wörterbuch\n• Bedeutungsgruppen: Tage, Wetter, Automarken, Farben und mehr\n• Komposita: Das letzte Wort entscheidet\n\nSPIELEN\n• Wortmodus: Wähle den richtigen Artikel\n• Satzmodus: Ergänze den Artikel in einem echten Satz, in allen Fällen\n• Duell mit Freunden per Raumcode oder Einladungslink (Game Center)\n\nFORTSCHRITT\n• Richtig beantwortete Wörter, geöffnete Wörter, Trefferquote und Tagesserie\n• Wort des Tages und Quiz-Erinnerungen\n\nApp in 13 Sprachen: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nKein Konto nötig, keine persönlichen Daten."
+      },
+      "rating": null,
+      "ratingCount": 0
     },
     {
       "id": 6762889649,
@@ -268,32 +268,6 @@
       "ratingCount": 2
     },
     {
-      "id": 6831680597,
-      "url": "https://apps.apple.com/app/id6831680597",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/83/17/41831796-308b-3860-63e9-185c351a6cf5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-11-06T08:00:00Z",
-      "updated": "2026-12-04T14:29:38Z",
-      "version": "1.3",
-      "price": 0,
-      "tr": {
-        "name": "Schichtfrei – Shift Calendar",
-        "genre": "Productivity",
-        "description": "Schichtfrei is the shift calendar for everyone who works shifts – in healthcare, industry, logistics, hospitality, the police or the fire service.\n\n• Fill in a month in seconds: pick a shift and swipe across the days.\n• Scan your roster: Schichtfrei reads the printed plan right on your iPhone – the photo is never stored.\n• Just say it: “Monday to Friday early, weekend off”.\n• Set up a rotation, e.g. E E L L N N – –.\n• Night, Sunday and holiday hours, overtime balance and remaining vacation days. Public holidays for more than 200 countries and their regions are built in – fully offline.\n• Widgets for the Home and Lock Screen, reminders before your shift starts, export to your calendar.\n• PDF and CSV export for payroll.\n\nNo ads. No tracking. No account. Everything stays on your iPhone."
-      },
-      "en": {
-        "name": "Schichtfrei – Shift Calendar",
-        "genre": "Productivity",
-        "description": "Schichtfrei is the shift calendar for everyone who works shifts – in healthcare, industry, logistics, hospitality, the police or the fire service.\n\n• Fill in a month in seconds: pick a shift and swipe across the days.\n• Scan your roster: Schichtfrei reads the printed plan right on your iPhone – the photo is never stored.\n• Just say it: “Monday to Friday early, weekend off”.\n• Set up a rotation, e.g. E E L L N N – –.\n• Night, Sunday and holiday hours, overtime balance and remaining vacation days. Public holidays for more than 200 countries and their regions are built in – fully offline.\n• Widgets for the Home and Lock Screen, reminders before your shift starts, export to your calendar.\n• PDF and CSV export for payroll.\n\nNo ads. No tracking. No account. Everything stays on your iPhone."
-      },
-      "de": {
-        "name": "Schichtfrei – Dienstplan",
-        "genre": "Productivity",
-        "description": "Schichtfrei ist der Schichtkalender für alle, die im Schichtdienst arbeiten – in Pflege, Industrie, Logistik, Gastronomie oder bei Polizei und Feuerwehr.\n\n• Monat in Sekunden eintragen: Schicht wählen, über die Tage wischen.\n• Dienstplan scannen: Schichtfrei liest den Plan direkt auf deinem iPhone – das Foto wird nicht gespeichert.\n• Einfach sagen: „Montag bis Freitag Früh, Wochenende frei“.\n• Rotation einrichten, z. B. F F S S N N – –.\n• Nacht-, Sonntags- und Feiertagsstunden, Überstunden und Resturlaub. Feiertage aller 16 Bundesländer – und von über 200 weiteren Ländern und ihren Regionen, komplett offline.\n• Widgets für Home- und Sperrbildschirm, Wecker vor Schichtbeginn, Export in deinen Kalender.\n• PDF- und CSV-Export für die Abrechnung.\n\nKeine Werbung. Kein Tracking. Kein Konto. Alles bleibt auf deinem iPhone."
-      },
-      "rating": 5,
-      "ratingCount": 1
-    },
-    {
       "id": 6470124663,
       "url": "https://apps.apple.com/app/id6470124663",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/22/81/a6/2281a609-d3c0-38cd-b62b-6fad32b0125c/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/256x256bb.webp",
@@ -318,6 +292,32 @@
       },
       "rating": 5,
       "ratingCount": 4
+    },
+    {
+      "id": 6831680597,
+      "url": "https://apps.apple.com/app/id6831680597",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/83/17/41831796-308b-3860-63e9-185c351a6cf5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-11-06T08:00:00Z",
+      "updated": "2026-12-04T14:29:38Z",
+      "version": "1.3",
+      "price": 0,
+      "tr": {
+        "name": "Schichtfrei – Shift Calendar",
+        "genre": "Productivity",
+        "description": "Schichtfrei is the shift calendar for everyone who works shifts – in healthcare, industry, logistics, hospitality, the police or the fire service.\n\n• Fill in a month in seconds: pick a shift and swipe across the days.\n• Scan your roster: Schichtfrei reads the printed plan right on your iPhone – the photo is never stored.\n• Just say it: “Monday to Friday early, weekend off”.\n• Set up a rotation, e.g. E E L L N N – –.\n• Night, Sunday and holiday hours, overtime balance and remaining vacation days. Public holidays for more than 200 countries and their regions are built in – fully offline.\n• Widgets for the Home and Lock Screen, reminders before your shift starts, export to your calendar.\n• PDF and CSV export for payroll.\n\nNo ads. No tracking. No account. Everything stays on your iPhone."
+      },
+      "en": {
+        "name": "Schichtfrei – Shift Calendar",
+        "genre": "Productivity",
+        "description": "Schichtfrei is the shift calendar for everyone who works shifts – in healthcare, industry, logistics, hospitality, the police or the fire service.\n\n• Fill in a month in seconds: pick a shift and swipe across the days.\n• Scan your roster: Schichtfrei reads the printed plan right on your iPhone – the photo is never stored.\n• Just say it: “Monday to Friday early, weekend off”.\n• Set up a rotation, e.g. E E L L N N – –.\n• Night, Sunday and holiday hours, overtime balance and remaining vacation days. Public holidays for more than 200 countries and their regions are built in – fully offline.\n• Widgets for the Home and Lock Screen, reminders before your shift starts, export to your calendar.\n• PDF and CSV export for payroll.\n\nNo ads. No tracking. No account. Everything stays on your iPhone."
+      },
+      "de": {
+        "name": "Schichtfrei – Dienstplan",
+        "genre": "Productivity",
+        "description": "Schichtfrei ist der Schichtkalender für alle, die im Schichtdienst arbeiten – in Pflege, Industrie, Logistik, Gastronomie oder bei Polizei und Feuerwehr.\n\n• Monat in Sekunden eintragen: Schicht wählen, über die Tage wischen.\n• Dienstplan scannen: Schichtfrei liest den Plan direkt auf deinem iPhone – das Foto wird nicht gespeichert.\n• Einfach sagen: „Montag bis Freitag Früh, Wochenende frei“.\n• Rotation einrichten, z. B. F F S S N N – –.\n• Nacht-, Sonntags- und Feiertagsstunden, Überstunden und Resturlaub. Feiertage aller 16 Bundesländer – und von über 200 weiteren Ländern und ihren Regionen, komplett offline.\n• Widgets für Home- und Sperrbildschirm, Wecker vor Schichtbeginn, Export in deinen Kalender.\n• PDF- und CSV-Export für die Abrechnung.\n\nKeine Werbung. Kein Tracking. Kein Konto. Alles bleibt auf deinem iPhone."
+      },
+      "rating": 5,
+      "ratingCount": 1
     },
     {
       "id": 6761754756,
@@ -450,32 +450,6 @@
       "ratingCount": 0
     },
     {
-      "id": 6819028699,
-      "url": "https://apps.apple.com/app/id6819028699",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/ba/99/73ba9924-706c-c70c-e25d-cc1f6ff795f4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-10-21T07:00:00Z",
-      "updated": "2026-10-21T09:44:28Z",
-      "version": "1.0",
-      "price": 0,
-      "tr": {
-        "name": "Leben in Deutschland mitAliAbi",
-        "genre": "Education",
-        "description": "Pass the \"Leben in Deutschland\" (LiD) test and the German citizenship test – relaxed and well prepared.\n\nLiDmitAliAbi contains every question of the official catalogue: 300 general questions plus the 10 questions for your federal state – including the new questions on Jewish life.\n\n• All questions in order – always continue where you stopped, or jump to any question\n• Learn by topic: basic rights, elections, history, Europe, everyday life and more\n• Questions stay in German, as in the real test – translation with one tap into English, Turkish, Arabic, Ukrainian, Russian, Polish, Romanian, Italian, Persian/Dari and Croatian\n• A short explanation for every question in your language\n• Wrong answers come back until you know them; your readiness shows how likely you would pass today\n• Exam simulation: 33 questions, 60 minutes, pass mark 17 – timed or untimed\n• Daily goal, streak, test-date countdown, a friendly daily reminder and short knowledge bites – a question with its answer right on your lock screen\n\nNo account, no tracking, no ads. Your progress stays on your device.\n\nLiDmitAliAbi is not an official app of the Federal Office for Migration and Refugees (BAMF). Only the current BAMF question catalogue is authoritative."
-      },
-      "en": {
-        "name": "Leben in Deutschland mitAliAbi",
-        "genre": "Education",
-        "description": "Pass the \"Leben in Deutschland\" (LiD) test and the German citizenship test – relaxed and well prepared.\n\nLiDmitAliAbi contains every question of the official catalogue: 300 general questions plus the 10 questions for your federal state – including the new questions on Jewish life.\n\n• All questions in order – always continue where you stopped, or jump to any question\n• Learn by topic: basic rights, elections, history, Europe, everyday life and more\n• Questions stay in German, as in the real test – translation with one tap into English, Turkish, Arabic, Ukrainian, Russian, Polish, Romanian, Italian, Persian/Dari and Croatian\n• A short explanation for every question in your language\n• Wrong answers come back until you know them; your readiness shows how likely you would pass today\n• Exam simulation: 33 questions, 60 minutes, pass mark 17 – timed or untimed\n• Daily goal, streak, test-date countdown, a friendly daily reminder and short knowledge bites – a question with its answer right on your lock screen\n\nNo account, no tracking, no ads. Your progress stays on your device.\n\nLiDmitAliAbi is not an official app of the Federal Office for Migration and Refugees (BAMF). Only the current BAMF question catalogue is authoritative."
-      },
-      "de": {
-        "name": "Leben in Deutschland mitAliAbi",
-        "genre": "Education",
-        "description": "Bestehe den Test „Leben in Deutschland“ (LiD) und den Einbürgerungstest – entspannt und gut vorbereitet.\n\nLiDmitAliAbi enthält alle Fragen des offiziellen Fragenkatalogs: 300 allgemeine Fragen und die 10 Fragen deines Bundeslandes – inklusive der neuen Fragen zum jüdischen Leben.\n\nSCHRITT FÜR SCHRITT\n• Alle Fragen der Reihe nach – du machst immer dort weiter, wo du aufgehört hast\n• Springe zu jeder beliebigen Frage, z. B. direkt zu Frage 100\n• Nach Themen lernen: Grundrechte, Wahlen, Geschichte, Europa, Alltag und mehr\n\nIN DEINER SPRACHE\n• Die Fragen bleiben auf Deutsch – wie im echten Test\n• Mit einem Tipp: Übersetzung in Englisch, Türkisch, Arabisch, Ukrainisch, Russisch, Polnisch, Rumänisch, Italienisch, Persisch/Dari und Kroatisch\n• Zu jeder Frage eine kurze Erklärung („Hintergrund“) in deiner Sprache\n• App-Oberfläche auf Deutsch oder in deiner Sprache\n\nLERNT MIT DIR\n• Falsch beantwortete Fragen kommen gezielt wieder, bis sie sitzen\n• Deine Prüfungsreife zeigt, wie wahrscheinlich du heute bestehen würdest\n• Tagesziel, Lernserie und Countdown bis zu deinem Testtermin\n• Freundliche tägliche Erinnerung und kurze Wissens-Häppchen: eine Frage mit Antwort direkt auf dem Sperrbildschirm\n\nPRÜFUNG WIE IM ECHTEN TEST\n• 33 Fragen, 60 Minuten, bestanden ab 17 richtigen Antworten\n• Mit Zeitlimit (Countdown) oder ohne\n• Auswertung mit allen Lösungen\n\nDATENSCHUTZ\nKein Konto, kein Tracking, keine Werbung. Dein Lernfortschritt bleibt auf deinem Gerät.\n\nHinweis: LiDmitAliAbi ist keine offizielle App des Bundesamts für Migration und Flüchtlinge (BAMF). Maßgeblich ist allein der aktuelle Fragenkatalog des BAMF."
-      },
-      "rating": 5,
-      "ratingCount": 1
-    },
-    {
       "id": 6837052865,
       "url": "https://apps.apple.com/app/id6837052865",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/fd/7a/0afd7ac7-e6a9-a03f-2e16-9acbc1e42700/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
@@ -502,10 +476,36 @@
       "ratingCount": 0
     },
     {
+      "id": 6819028699,
+      "url": "https://apps.apple.com/app/id6819028699",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/ba/99/73ba9924-706c-c70c-e25d-cc1f6ff795f4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-10-21T07:00:00Z",
+      "updated": "2026-10-21T09:44:28Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Leben in Deutschland mitAliAbi",
+        "genre": "Education",
+        "description": "Pass the \"Leben in Deutschland\" (LiD) test and the German citizenship test – relaxed and well prepared.\n\nLiDmitAliAbi contains every question of the official catalogue: 300 general questions plus the 10 questions for your federal state – including the new questions on Jewish life.\n\n• All questions in order – always continue where you stopped, or jump to any question\n• Learn by topic: basic rights, elections, history, Europe, everyday life and more\n• Questions stay in German, as in the real test – translation with one tap into English, Turkish, Arabic, Ukrainian, Russian, Polish, Romanian, Italian, Persian/Dari and Croatian\n• A short explanation for every question in your language\n• Wrong answers come back until you know them; your readiness shows how likely you would pass today\n• Exam simulation: 33 questions, 60 minutes, pass mark 17 – timed or untimed\n• Daily goal, streak, test-date countdown, a friendly daily reminder and short knowledge bites – a question with its answer right on your lock screen\n\nNo account, no tracking, no ads. Your progress stays on your device.\n\nLiDmitAliAbi is not an official app of the Federal Office for Migration and Refugees (BAMF). Only the current BAMF question catalogue is authoritative."
+      },
+      "en": {
+        "name": "Leben in Deutschland mitAliAbi",
+        "genre": "Education",
+        "description": "Pass the \"Leben in Deutschland\" (LiD) test and the German citizenship test – relaxed and well prepared.\n\nLiDmitAliAbi contains every question of the official catalogue: 300 general questions plus the 10 questions for your federal state – including the new questions on Jewish life.\n\n• All questions in order – always continue where you stopped, or jump to any question\n• Learn by topic: basic rights, elections, history, Europe, everyday life and more\n• Questions stay in German, as in the real test – translation with one tap into English, Turkish, Arabic, Ukrainian, Russian, Polish, Romanian, Italian, Persian/Dari and Croatian\n• A short explanation for every question in your language\n• Wrong answers come back until you know them; your readiness shows how likely you would pass today\n• Exam simulation: 33 questions, 60 minutes, pass mark 17 – timed or untimed\n• Daily goal, streak, test-date countdown, a friendly daily reminder and short knowledge bites – a question with its answer right on your lock screen\n\nNo account, no tracking, no ads. Your progress stays on your device.\n\nLiDmitAliAbi is not an official app of the Federal Office for Migration and Refugees (BAMF). Only the current BAMF question catalogue is authoritative."
+      },
+      "de": {
+        "name": "Leben in Deutschland mitAliAbi",
+        "genre": "Education",
+        "description": "Bestehe den Test „Leben in Deutschland“ (LiD) und den Einbürgerungstest – entspannt und gut vorbereitet.\n\nLiDmitAliAbi enthält alle Fragen des offiziellen Fragenkatalogs: 300 allgemeine Fragen und die 10 Fragen deines Bundeslandes – inklusive der neuen Fragen zum jüdischen Leben.\n\nSCHRITT FÜR SCHRITT\n• Alle Fragen der Reihe nach – du machst immer dort weiter, wo du aufgehört hast\n• Springe zu jeder beliebigen Frage, z. B. direkt zu Frage 100\n• Nach Themen lernen: Grundrechte, Wahlen, Geschichte, Europa, Alltag und mehr\n\nIN DEINER SPRACHE\n• Die Fragen bleiben auf Deutsch – wie im echten Test\n• Mit einem Tipp: Übersetzung in Englisch, Türkisch, Arabisch, Ukrainisch, Russisch, Polnisch, Rumänisch, Italienisch, Persisch/Dari und Kroatisch\n• Zu jeder Frage eine kurze Erklärung („Hintergrund“) in deiner Sprache\n• App-Oberfläche auf Deutsch oder in deiner Sprache\n\nLERNT MIT DIR\n• Falsch beantwortete Fragen kommen gezielt wieder, bis sie sitzen\n• Deine Prüfungsreife zeigt, wie wahrscheinlich du heute bestehen würdest\n• Tagesziel, Lernserie und Countdown bis zu deinem Testtermin\n• Freundliche tägliche Erinnerung und kurze Wissens-Häppchen: eine Frage mit Antwort direkt auf dem Sperrbildschirm\n\nPRÜFUNG WIE IM ECHTEN TEST\n• 33 Fragen, 60 Minuten, bestanden ab 17 richtigen Antworten\n• Mit Zeitlimit (Countdown) oder ohne\n• Auswertung mit allen Lösungen\n\nDATENSCHUTZ\nKein Konto, kein Tracking, keine Werbung. Dein Lernfortschritt bleibt auf deinem Gerät.\n\nHinweis: LiDmitAliAbi ist keine offizielle App des Bundesamts für Migration und Flüchtlinge (BAMF). Maßgeblich ist allein der aktuelle Fragenkatalog des BAMF."
+      },
+      "rating": 5,
+      "ratingCount": 1
+    },
+    {
       "id": 6842317784,
       "url": "https://apps.apple.com/app/id6842317784",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/7b/c3/7d7bc3b2-bc77-6047-e3f0-d7a5f57d6def/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-12-03T17:09:08Z",
+      "released": "2026-12-03T08:00:00Z",
       "updated": "2026-12-03T17:09:08Z",
       "version": "1.0",
       "price": 0,
