@@ -1,6 +1,6 @@
 {
   "$comment": "OTOMATİK ÜRETİLİR — elle düzenlemeyin. scripts/build.mjs --sync tarafından App Store'dan çekilir. Kısa açıklama/isim değişiklikleri için data/appstore.json içindeki overrides alanını kullanın.",
-  "syncedAt": "2026-12-08T15:30:00.963Z",
+  "syncedAt": "2026-12-09T17:55:29.682Z",
   "developer": {
     "id": 1672967762,
     "name": "Ali Akgun",
@@ -216,32 +216,6 @@
       "ratingCount": 0
     },
     {
-      "id": 6762889649,
-      "url": "https://apps.apple.com/app/id6762889649",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/f6/c7/07f6c797-a3fc-2f93-d95a-04a4be9d6e87/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-04-25T07:00:00Z",
-      "updated": "2026-04-26T06:16:44Z",
-      "version": "1.0",
-      "price": 0,
-      "tr": {
-        "name": "Magic PDF Pro: Offline Editor",
-        "genre": "Productivity",
-        "description": "Magic PDF Pro is the ultimate, privacy-focused PDF solution designed for professionals who demand security, speed, and powerful tools without compromising their data. Everything happens directly on your device-100% offline. No cloud, no servers, no internet required. Your documents never leave your pocket.\n\nPRIVACY FIRST\nRest easy knowing your sensitive documents are processed only on your iPhone. Magic PDF Pro utilizes Apple’s most advanced local frameworks to ensure your data stays private and secure, away from third-party clouds.\n\nLOCAL AI POWER\nExperience the future of document management with built-in AI that works entirely offline:\n- **AI Summary**: Get instant summaries of long documents without sending a single byte to a server.\n- **AI Chat with PDF**: Ask questions and get answers based on the document’s content using local RAG technology.\n- **Local Translation**: Translate text within your PDF across multiple languages privately.\n\nPROFESSIONAL EDITOR\nComprehensive annotation tools with a live preview:\n- **Draw & Highlight**: Mark up documents with natural drawing tools and professional highlighters.\n- **Add Text**: Place text anywhere with customizable fonts, sizes, and colors.\n- **Live Preview**: See your edits in real-time before committing changes.\n\nALL-IN-ONE TOOLBOX\n- **High-Quality Scanner**: Transform paper documents into professional PDFs using VisionKit.\n- **Smart Redaction**: Effortlessly \"black-out\" sensitive information with local OCR-powered text detection.\n- **Digital Signature**: Sign documents naturally with full PencilKit support.\n- **Merge & Split**: Combine multiple PDFs or extract specific pages into a new file.\n- **Image to PDF**: Convert your photos and gallery images into clean, formatted PDFs.\n- **Advanced Encryption**: Protect files with industrial-strength passwords and strip away hidden metadata.\n\nWHY MAGIC PDF PRO?\n- **Speed**: Instant processing without waiting for uploads or downloads.\n- **Reliability**: Works anywhere-on planes, in remote locations, or in high-security environments.\n- **Simplicity**: A sleek, premium interface designed for a seamless user experience.\n\nStop uploading your private documents to unknown servers. Download Magic PDF Pro today and experience professional PDF management with ultimate privacy."
-      },
-      "en": {
-        "name": "Magic PDF Pro: Offline Editor",
-        "genre": "Productivity",
-        "description": "Magic PDF Pro is the ultimate, privacy-focused PDF solution designed for professionals who demand security, speed, and powerful tools without compromising their data. Everything happens directly on your device-100% offline. No cloud, no servers, no internet required. Your documents never leave your pocket.\n\nPRIVACY FIRST\nRest easy knowing your sensitive documents are processed only on your iPhone. Magic PDF Pro utilizes Apple’s most advanced local frameworks to ensure your data stays private and secure, away from third-party clouds.\n\nLOCAL AI POWER\nExperience the future of document management with built-in AI that works entirely offline:\n- **AI Summary**: Get instant summaries of long documents without sending a single byte to a server.\n- **AI Chat with PDF**: Ask questions and get answers based on the document’s content using local RAG technology.\n- **Local Translation**: Translate text within your PDF across multiple languages privately.\n\nPROFESSIONAL EDITOR\nComprehensive annotation tools with a live preview:\n- **Draw & Highlight**: Mark up documents with natural drawing tools and professional highlighters.\n- **Add Text**: Place text anywhere with customizable fonts, sizes, and colors.\n- **Live Preview**: See your edits in real-time before committing changes.\n\nALL-IN-ONE TOOLBOX\n- **High-Quality Scanner**: Transform paper documents into professional PDFs using VisionKit.\n- **Smart Redaction**: Effortlessly \"black-out\" sensitive information with local OCR-powered text detection.\n- **Digital Signature**: Sign documents naturally with full PencilKit support.\n- **Merge & Split**: Combine multiple PDFs or extract specific pages into a new file.\n- **Image to PDF**: Convert your photos and gallery images into clean, formatted PDFs.\n- **Advanced Encryption**: Protect files with industrial-strength passwords and strip away hidden metadata.\n\nWHY MAGIC PDF PRO?\n- **Speed**: Instant processing without waiting for uploads or downloads.\n- **Reliability**: Works anywhere-on planes, in remote locations, or in high-security environments.\n- **Simplicity**: A sleek, premium interface designed for a seamless user experience.\n\nStop uploading your private documents to unknown servers. Download Magic PDF Pro today and experience professional PDF management with ultimate privacy."
-      },
-      "de": {
-        "name": "Magic PDF Pro: Offline-Editor",
-        "genre": "Productivity",
-        "description": "Magic PDF Pro ist die ultimative, datenschutzorientierte PDF-Lösung für Profis, die Sicherheit, Geschwindigkeit und leistungsstarke Tools verlangen, ohne ihre Daten zu gefährden. Alles passiert direkt auf Ihrem Gerät - 100 % offline. Keine Cloud, keine Server, kein Internet erforderlich. Ihre Dokumente verlassen nie Ihre Tasche.\n\n### DATENSCHUTZ ZUERST\nSeien Sie beruhigt, da Ihre sensiblen Dokumente nur auf Ihrem iPhone verarbeitet werden. Magic PDF Pro nutzt die fortschrittlichsten lokalen Frameworks von Apple, um sicherzustellen, dass Ihre Daten privat und sicher bleiben, fernab von Clouds von Drittanbietern.\n\n### LOKALE KI-POWER\nErleben Sie die Zukunft des Dokumentenmanagements mit integrierter KI, die vollständig offline arbeitet:\n- **KI-Zusammenfassung**: Erhalten Sie sofortige Zusammenfassungen langer Dokumente, ohne ein einziges Byte an einen Server zu senden.\n- **KI-Chat mit PDF**: Stellen Sie Fragen und erhalten Sie Antworten basierend auf dem Dokumenteninhalt mithilfe lokaler RAG-Technologie.\n- **Lokale Übersetzung**: Übersetzen Sie Text in Ihrem PDF privat in mehrere Sprachen.\n\n### PROFESSIONELLER EDITOR\nUmfassende Anmerkungstools mit Live-Vorschau:\n- **Zeichnen & Hervorheben**: Markieren Sie Dokumente mit natürlichen Zeichenwerkzeugen und professionellen Textmarkern.\n- **Text hinzufügen**: Platzieren Sie Text überall mit anpassbaren Schriftarten, -größen und -farben.\n- **Live-Vorschau**: Sehen Sie Ihre Bearbeitungen in Echtzeit, bevor Sie Änderungen übernehmen.\n\n### ALL-IN-ONE-WERKZEUGKASTEN\n- **Hochwertiger Scanner**: Verwandeln Sie Papierdokumente mit VisionKit in professionelle PDFs.\n- **Intelligente Schwärzung**: \"Schwärzen\" Sie vertrauliche Informationen mühelos mit lokaler OCR-gestützter Texterkennung.\n- **Digitale Signatur**: Signieren Sie Dokumente ganz natürlich mit voller PencilKit-Unterstützung.\n- **Zusammenführen & Teilen**: Kombinieren Sie mehrere PDFs oder extrahieren Sie bestimmte Seiten in eine neue Datei.\n- **Bild zu PDF**: Konvertieren Sie Ihre Fotos und Galeriebilder in saubere, formatierte PDFs.\n- **Erweiterte Verschlüsselung**: Schützen Sie Dateien mit Passwörtern in Industriestärke und entfernen Sie versteckte Metadaten.\n\n### WARUM MAGIC PDF PRO?\n- **Geschwindigkeit**: Sofortige Verarbeitung ohne Warten auf Uploads oder Downloads.\n- **Zuverlässigkeit**: Funktioniert überall - in Flugzeugen, an abgelegenen Orten oder in Hochsicherheitsumgebungen.\n- **Einfachheit**: Eine schlanke, erstklassige Benutzeroberfläche für ein nahtloses Benutzererlebnis.\n\nHören Sie auf, Ihre privaten Dokumente auf unbekannte Server hochzuladen. Laden Sie Magic PDF Pro noch heute herunter und erleben Sie professionelles PDF-Management mit ultimativer Privatsphäre."
-      },
-      "rating": 5,
-      "ratingCount": 1
-    },
-    {
       "id": 6836943130,
       "url": "https://apps.apple.com/app/id6836943130",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/26/b7/ab26b77d-a360-49a7-6599-3079bb905c08/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
@@ -266,6 +240,32 @@
       },
       "rating": 5,
       "ratingCount": 2
+    },
+    {
+      "id": 6762889649,
+      "url": "https://apps.apple.com/app/id6762889649",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/f6/c7/07f6c797-a3fc-2f93-d95a-04a4be9d6e87/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-04-25T07:00:00Z",
+      "updated": "2026-04-26T06:16:44Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Magic PDF Pro: Offline Editor",
+        "genre": "Productivity",
+        "description": "Magic PDF Pro is the ultimate, privacy-focused PDF solution designed for professionals who demand security, speed, and powerful tools without compromising their data. Everything happens directly on your device-100% offline. No cloud, no servers, no internet required. Your documents never leave your pocket.\n\nPRIVACY FIRST\nRest easy knowing your sensitive documents are processed only on your iPhone. Magic PDF Pro utilizes Apple’s most advanced local frameworks to ensure your data stays private and secure, away from third-party clouds.\n\nLOCAL AI POWER\nExperience the future of document management with built-in AI that works entirely offline:\n- **AI Summary**: Get instant summaries of long documents without sending a single byte to a server.\n- **AI Chat with PDF**: Ask questions and get answers based on the document’s content using local RAG technology.\n- **Local Translation**: Translate text within your PDF across multiple languages privately.\n\nPROFESSIONAL EDITOR\nComprehensive annotation tools with a live preview:\n- **Draw & Highlight**: Mark up documents with natural drawing tools and professional highlighters.\n- **Add Text**: Place text anywhere with customizable fonts, sizes, and colors.\n- **Live Preview**: See your edits in real-time before committing changes.\n\nALL-IN-ONE TOOLBOX\n- **High-Quality Scanner**: Transform paper documents into professional PDFs using VisionKit.\n- **Smart Redaction**: Effortlessly \"black-out\" sensitive information with local OCR-powered text detection.\n- **Digital Signature**: Sign documents naturally with full PencilKit support.\n- **Merge & Split**: Combine multiple PDFs or extract specific pages into a new file.\n- **Image to PDF**: Convert your photos and gallery images into clean, formatted PDFs.\n- **Advanced Encryption**: Protect files with industrial-strength passwords and strip away hidden metadata.\n\nWHY MAGIC PDF PRO?\n- **Speed**: Instant processing without waiting for uploads or downloads.\n- **Reliability**: Works anywhere-on planes, in remote locations, or in high-security environments.\n- **Simplicity**: A sleek, premium interface designed for a seamless user experience.\n\nStop uploading your private documents to unknown servers. Download Magic PDF Pro today and experience professional PDF management with ultimate privacy."
+      },
+      "en": {
+        "name": "Magic PDF Pro: Offline Editor",
+        "genre": "Productivity",
+        "description": "Magic PDF Pro is the ultimate, privacy-focused PDF solution designed for professionals who demand security, speed, and powerful tools without compromising their data. Everything happens directly on your device-100% offline. No cloud, no servers, no internet required. Your documents never leave your pocket.\n\nPRIVACY FIRST\nRest easy knowing your sensitive documents are processed only on your iPhone. Magic PDF Pro utilizes Apple’s most advanced local frameworks to ensure your data stays private and secure, away from third-party clouds.\n\nLOCAL AI POWER\nExperience the future of document management with built-in AI that works entirely offline:\n- **AI Summary**: Get instant summaries of long documents without sending a single byte to a server.\n- **AI Chat with PDF**: Ask questions and get answers based on the document’s content using local RAG technology.\n- **Local Translation**: Translate text within your PDF across multiple languages privately.\n\nPROFESSIONAL EDITOR\nComprehensive annotation tools with a live preview:\n- **Draw & Highlight**: Mark up documents with natural drawing tools and professional highlighters.\n- **Add Text**: Place text anywhere with customizable fonts, sizes, and colors.\n- **Live Preview**: See your edits in real-time before committing changes.\n\nALL-IN-ONE TOOLBOX\n- **High-Quality Scanner**: Transform paper documents into professional PDFs using VisionKit.\n- **Smart Redaction**: Effortlessly \"black-out\" sensitive information with local OCR-powered text detection.\n- **Digital Signature**: Sign documents naturally with full PencilKit support.\n- **Merge & Split**: Combine multiple PDFs or extract specific pages into a new file.\n- **Image to PDF**: Convert your photos and gallery images into clean, formatted PDFs.\n- **Advanced Encryption**: Protect files with industrial-strength passwords and strip away hidden metadata.\n\nWHY MAGIC PDF PRO?\n- **Speed**: Instant processing without waiting for uploads or downloads.\n- **Reliability**: Works anywhere-on planes, in remote locations, or in high-security environments.\n- **Simplicity**: A sleek, premium interface designed for a seamless user experience.\n\nStop uploading your private documents to unknown servers. Download Magic PDF Pro today and experience professional PDF management with ultimate privacy."
+      },
+      "de": {
+        "name": "Magic PDF Pro: Offline-Editor",
+        "genre": "Productivity",
+        "description": "Magic PDF Pro ist die ultimative, datenschutzorientierte PDF-Lösung für Profis, die Sicherheit, Geschwindigkeit und leistungsstarke Tools verlangen, ohne ihre Daten zu gefährden. Alles passiert direkt auf Ihrem Gerät - 100 % offline. Keine Cloud, keine Server, kein Internet erforderlich. Ihre Dokumente verlassen nie Ihre Tasche.\n\n### DATENSCHUTZ ZUERST\nSeien Sie beruhigt, da Ihre sensiblen Dokumente nur auf Ihrem iPhone verarbeitet werden. Magic PDF Pro nutzt die fortschrittlichsten lokalen Frameworks von Apple, um sicherzustellen, dass Ihre Daten privat und sicher bleiben, fernab von Clouds von Drittanbietern.\n\n### LOKALE KI-POWER\nErleben Sie die Zukunft des Dokumentenmanagements mit integrierter KI, die vollständig offline arbeitet:\n- **KI-Zusammenfassung**: Erhalten Sie sofortige Zusammenfassungen langer Dokumente, ohne ein einziges Byte an einen Server zu senden.\n- **KI-Chat mit PDF**: Stellen Sie Fragen und erhalten Sie Antworten basierend auf dem Dokumenteninhalt mithilfe lokaler RAG-Technologie.\n- **Lokale Übersetzung**: Übersetzen Sie Text in Ihrem PDF privat in mehrere Sprachen.\n\n### PROFESSIONELLER EDITOR\nUmfassende Anmerkungstools mit Live-Vorschau:\n- **Zeichnen & Hervorheben**: Markieren Sie Dokumente mit natürlichen Zeichenwerkzeugen und professionellen Textmarkern.\n- **Text hinzufügen**: Platzieren Sie Text überall mit anpassbaren Schriftarten, -größen und -farben.\n- **Live-Vorschau**: Sehen Sie Ihre Bearbeitungen in Echtzeit, bevor Sie Änderungen übernehmen.\n\n### ALL-IN-ONE-WERKZEUGKASTEN\n- **Hochwertiger Scanner**: Verwandeln Sie Papierdokumente mit VisionKit in professionelle PDFs.\n- **Intelligente Schwärzung**: \"Schwärzen\" Sie vertrauliche Informationen mühelos mit lokaler OCR-gestützter Texterkennung.\n- **Digitale Signatur**: Signieren Sie Dokumente ganz natürlich mit voller PencilKit-Unterstützung.\n- **Zusammenführen & Teilen**: Kombinieren Sie mehrere PDFs oder extrahieren Sie bestimmte Seiten in eine neue Datei.\n- **Bild zu PDF**: Konvertieren Sie Ihre Fotos und Galeriebilder in saubere, formatierte PDFs.\n- **Erweiterte Verschlüsselung**: Schützen Sie Dateien mit Passwörtern in Industriestärke und entfernen Sie versteckte Metadaten.\n\n### WARUM MAGIC PDF PRO?\n- **Geschwindigkeit**: Sofortige Verarbeitung ohne Warten auf Uploads oder Downloads.\n- **Zuverlässigkeit**: Funktioniert überall - in Flugzeugen, an abgelegenen Orten oder in Hochsicherheitsumgebungen.\n- **Einfachheit**: Eine schlanke, erstklassige Benutzeroberfläche für ein nahtloses Benutzererlebnis.\n\nHören Sie auf, Ihre privaten Dokumente auf unbekannte Server hochzuladen. Laden Sie Magic PDF Pro noch heute herunter und erleben Sie professionelles PDF-Management mit ultimativer Privatsphäre."
+      },
+      "rating": 5,
+      "ratingCount": 1
     },
     {
       "id": 6470124663,
@@ -528,12 +528,38 @@
       "ratingCount": 0
     },
     {
+      "id": 6835537695,
+      "url": "https://apps.apple.com/app/id6835537695",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/f7/13/9df71345-1e63-3215-4b28-3cd7156677ff/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-12-08T08:00:00Z",
+      "updated": "2026-12-08T16:53:04Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Tilt: Gravity Puzzle",
+        "genre": "Games",
+        "description": "Turn the box a quarter turn. Every tile falls. Three touching tiles of one color vanish. Empty the box in the fewest turns you can.\n\nTilt is a calm, one-finger puzzle that is easy to learn and surprisingly deep. Every level is checked by a solver, so the target is always the true minimum. Hit it and earn three stars.\n\n• One finger: swipe the box or tap Turn left / Turn right\n• Every level has a perfect solution, and the target tells you how many turns it takes\n• New tiles as you go: frosted tiles that need two matches, pinned tiles that never fall, and bombs that clear everything around them\n• A daily box, the same for everyone, with a worldwide leaderboard\n• Free hints whenever you are stuck, and undo for every move\n• Plays offline, no account, no sign-up\n• Color-blind friendly: every color also has its own symbol\n• Available in 40 languages"
+      },
+      "en": {
+        "name": "Tilt: Gravity Puzzle",
+        "genre": "Games",
+        "description": "Turn the box a quarter turn. Every tile falls. Three touching tiles of one color vanish. Empty the box in the fewest turns you can.\n\nTilt is a calm, one-finger puzzle that is easy to learn and surprisingly deep. Every level is checked by a solver, so the target is always the true minimum. Hit it and earn three stars.\n\n• One finger: swipe the box or tap Turn left / Turn right\n• Every level has a perfect solution, and the target tells you how many turns it takes\n• New tiles as you go: frosted tiles that need two matches, pinned tiles that never fall, and bombs that clear everything around them\n• A daily box, the same for everyone, with a worldwide leaderboard\n• Free hints whenever you are stuck, and undo for every move\n• Plays offline, no account, no sign-up\n• Color-blind friendly: every color also has its own symbol\n• Available in 40 languages"
+      },
+      "de": {
+        "name": "Tilt: Gravity Puzzle",
+        "genre": "Games",
+        "description": "Turn the box a quarter turn. Every tile falls. Three touching tiles of one color vanish. Empty the box in the fewest turns you can.\n\nTilt is a calm, one-finger puzzle that is easy to learn and surprisingly deep. Every level is checked by a solver, so the target is always the true minimum. Hit it and earn three stars.\n\n• One finger: swipe the box or tap Turn left / Turn right\n• Every level has a perfect solution, and the target tells you how many turns it takes\n• New tiles as you go: frosted tiles that need two matches, pinned tiles that never fall, and bombs that clear everything around them\n• A daily box, the same for everyone, with a worldwide leaderboard\n• Free hints whenever you are stuck, and undo for every move\n• Plays offline, no account, no sign-up\n• Color-blind friendly: every color also has its own symbol\n• Available in 40 languages"
+      },
+      "rating": null,
+      "ratingCount": 0
+    },
+    {
       "id": 6842317784,
       "url": "https://apps.apple.com/app/id6842317784",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/7b/c3/7d7bc3b2-bc77-6047-e3f0-d7a5f57d6def/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/9a/5b/8f9a5ba2-f20f-dd17-a1c7-8dee3700110b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
       "released": "2026-12-03T08:00:00Z",
-      "updated": "2026-12-03T17:09:08Z",
-      "version": "1.0",
+      "updated": "2026-12-08T22:42:28Z",
+      "version": "1.1",
       "price": 0,
       "tr": {
         "name": "Anlat Bul: Party Game",
