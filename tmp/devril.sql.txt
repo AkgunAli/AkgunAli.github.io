@@ -1,0 +1,69 @@
+-- Topple (repo devril-game) leaderboards. All writes go through the `devril` edge function, which replays the submitted
+-- moves on the puzzle with the game's own engine before saving.
+-- The Supabase project is shared with Tilt and other games: everything Devril (Topple) owns lives in its own
+-- `devril` schema; nothing here touches `public`, `tilt` or anything else. Safe to run more than once.
+
+create schema if not exists devril;
+revoke all on schema devril from public, anon, authenticated;
+
+create table if not exists devril.players (
+  id uuid primary key,
+  secret_hash text not null,          -- sha256 of a random secret kept on the device
+  name text not null,                 -- random from word lists, or typed by the player and checked (names.js)
+  created_at timestamptz not null default now()
+);
+
+-- daily puzzle: fewest moves wins
+create table if not exists devril.daily_scores (
+  player_id uuid not null references devril.players(id) on delete cascade,
+  day int not null,                   -- UTC day number (days since 1970-01-01)
+  moves int not null,
+  played_at timestamptz not null default now(),
+  primary key (player_id, day)
+);
+create index if not exists devril_daily_rank on devril.daily_scores (day, moves, played_at);
+
+-- best stars per level; the all-time board is the sum
+create table if not exists devril.level_stars (
+  player_id uuid not null references devril.players(id) on delete cascade,
+  level int not null,
+  stars int not null check (stars between 1 and 3),
+  played_at timestamptz not null default now(),
+  primary key (player_id, level)
+);
+
+-- names reported by players (Guideline 1.2): one report per reporter and name; three reporters reset the name
+create table if not exists devril.reports (
+  reporter uuid not null references devril.players(id) on delete cascade,
+  name text not null,
+  at timestamptz not null default now(),
+  primary key (reporter, name)
+);
+
+alter table devril.players enable row level security;
+alter table devril.reports enable row level security;
+alter table devril.daily_scores enable row level security;
+alter table devril.level_stars enable row level security;
+
+-- Top 50 plus the asking player's own row; ties go to whoever got there first.
+create or replace function devril.daily_board(p_day int, p_me uuid)
+returns table (rank bigint, name text, score int, me boolean)
+language sql stable as $$
+  with r as (
+    select rank() over (order by s.moves, s.played_at) as rank, p.name, s.moves as score, s.player_id = p_me as me
+    from devril.daily_scores s join devril.players p on p.id = s.player_id where s.day = p_day
+  )
+  select * from r where rank <= 50 or me order by rank;
+$$;
+
+create or replace function devril.best_board(p_me uuid)
+returns table (rank bigint, name text, score int, me boolean)
+language sql stable as $$
+  with t as (
+    select player_id, sum(stars)::int as total, max(played_at) as last from devril.level_stars group by player_id
+  ), r as (
+    select rank() over (order by t.total desc, t.last) as rank, p.name, t.total as score, t.player_id = p_me as me
+    from t join devril.players p on p.id = t.player_id
+  )
+  select * from r where rank <= 50 or me order by rank;
+$$;
