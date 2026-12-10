@@ -1,6 +1,6 @@
 {
   "$comment": "OTOMATİK ÜRETİLİR — elle düzenlemeyin. scripts/build.mjs --sync tarafından App Store'dan çekilir. Kısa açıklama/isim değişiklikleri için data/appstore.json içindeki overrides alanını kullanın.",
-  "syncedAt": "2026-12-09T17:55:29.682Z",
+  "syncedAt": "2026-12-10T19:42:36.410Z",
   "developer": {
     "id": 1672967762,
     "name": "Ali Akgun",
@@ -86,32 +86,6 @@
       "ratingCount": 7
     },
     {
-      "id": 6769936058,
-      "url": "https://apps.apple.com/app/id6769936058",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/4a/9f/bc4a9f11-368d-d8af-9f7e-385188396abf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-05-20T07:00:00Z",
-      "updated": "2026-11-13T22:20:00Z",
-      "version": "1.4",
-      "price": 0,
-      "tr": {
-        "name": "Deutsch mit Ali Abi: A1-B2",
-        "genre": "Education",
-        "description": "Deutsch mit Ali Abi: A1-B2 is a simple, fun and practical German learning app designed to help you improve your German step by step.\n\nLearn German words organized by A1, A2, B1 and B2 levels, listen to pronunciations, practice with dialogs and stories, and build your vocabulary through daily exercises.\n\nThe app is more than a vocabulary list. You can practice with word cards, matching games, balloon word games, writing templates and letter examples.\n\nYou can also chat with Ali Abi, your AI German speaking partner, to practice real conversation and use the words you learn in a more natural way.\n\nThe app supports Turkish, English, Spanish, French, Italian, Portuguese, Russian, Japanese and Korean, so you can learn German words with meanings in your own language.\n\nKey features:\n\n• German words organized by A1, A2, B1 and B2 levels\n• Word of the day and daily vocabulary practice\n• Audio pronunciation support\n• Dialog and story listening practice\n• Word cards and meaning reveal system\n• Matching and balloon vocabulary games\n• German writing templates and letter examples\n• AI-powered German conversation with Ali Abi\n• Multilingual word meanings\n• Clean, modern and easy-to-use design\n\nMake German vocabulary, listening, writing and speaking practice easier and more enjoyable with Deutsch mit Ali Abi."
-      },
-      "en": {
-        "name": "Deutsch mit Ali Abi: A1-B2",
-        "genre": "Education",
-        "description": "Deutsch mit Ali Abi: A1-B2 is a simple, fun and practical German learning app designed to help you improve your German step by step.\n\nLearn German words organized by A1, A2, B1 and B2 levels, listen to pronunciations, practice with dialogs and stories, and build your vocabulary through daily exercises.\n\nThe app is more than a vocabulary list. You can practice with word cards, matching games, balloon word games, writing templates and letter examples.\n\nYou can also chat with Ali Abi, your AI German speaking partner, to practice real conversation and use the words you learn in a more natural way.\n\nThe app supports Turkish, English, Spanish, French, Italian, Portuguese, Russian, Japanese and Korean, so you can learn German words with meanings in your own language.\n\nKey features:\n\n• German words organized by A1, A2, B1 and B2 levels\n• Word of the day and daily vocabulary practice\n• Audio pronunciation support\n• Dialog and story listening practice\n• Word cards and meaning reveal system\n• Matching and balloon vocabulary games\n• German writing templates and letter examples\n• AI-powered German conversation with Ali Abi\n• Multilingual word meanings\n• Clean, modern and easy-to-use design\n\nMake German vocabulary, listening, writing and speaking practice easier and more enjoyable with Deutsch mit Ali Abi."
-      },
-      "de": {
-        "name": "Deutsch mit Ali Abi: A1-B2",
-        "genre": "Education",
-        "description": "Deutsch mit Ali Abi: A1-B2 is a simple, fun and practical German learning app designed to help you improve your German step by step.\n\nLearn German words organized by A1, A2, B1 and B2 levels, listen to pronunciations, practice with dialogs and stories, and build your vocabulary through daily exercises.\n\nThe app is more than a vocabulary list. You can practice with word cards, matching games, balloon word games, writing templates and letter examples.\n\nYou can also chat with Ali Abi, your AI German speaking partner, to practice real conversation and use the words you learn in a more natural way.\n\nThe app supports Turkish, English, Spanish, French, Italian, Portuguese, Russian, Japanese and Korean, so you can learn German words with meanings in your own language.\n\nKey features:\n\n• German words organized by A1, A2, B1 and B2 levels\n• Word of the day and daily vocabulary practice\n• Audio pronunciation support\n• Dialog and story listening practice\n• Word cards and meaning reveal system\n• Matching and balloon vocabulary games\n• German writing templates and letter examples\n• AI-powered German conversation with Ali Abi\n• Multilingual word meanings\n• Clean, modern and easy-to-use design\n\nMake German vocabulary, listening, writing and speaking practice easier and more enjoyable with Deutsch mit Ali Abi."
-      },
-      "rating": 5,
-      "ratingCount": 3
-    },
-    {
       "id": 6837383416,
       "url": "https://apps.apple.com/app/id6837383416",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/75/b8/9875b80e-8bd9-6f4b-d4f0-d48747fa056e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
@@ -136,6 +110,32 @@
       },
       "rating": 5,
       "ratingCount": 2
+    },
+    {
+      "id": 6769936058,
+      "url": "https://apps.apple.com/app/id6769936058",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/4a/9f/bc4a9f11-368d-d8af-9f7e-385188396abf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-05-20T07:00:00Z",
+      "updated": "2026-11-13T22:20:00Z",
+      "version": "1.4",
+      "price": 0,
+      "tr": {
+        "name": "Deutsch mit Ali Abi: A1-B2",
+        "genre": "Education",
+        "description": "Deutsch mit Ali Abi: A1-B2 is a simple, fun and practical German learning app designed to help you improve your German step by step.\n\nLearn German words organized by A1, A2, B1 and B2 levels, listen to pronunciations, practice with dialogs and stories, and build your vocabulary through daily exercises.\n\nThe app is more than a vocabulary list. You can practice with word cards, matching games, balloon word games, writing templates and letter examples.\n\nYou can also chat with Ali Abi, your AI German speaking partner, to practice real conversation and use the words you learn in a more natural way.\n\nThe app supports Turkish, English, Spanish, French, Italian, Portuguese, Russian, Japanese and Korean, so you can learn German words with meanings in your own language.\n\nKey features:\n\n• German words organized by A1, A2, B1 and B2 levels\n• Word of the day and daily vocabulary practice\n• Audio pronunciation support\n• Dialog and story listening practice\n• Word cards and meaning reveal system\n• Matching and balloon vocabulary games\n• German writing templates and letter examples\n• AI-powered German conversation with Ali Abi\n• Multilingual word meanings\n• Clean, modern and easy-to-use design\n\nMake German vocabulary, listening, writing and speaking practice easier and more enjoyable with Deutsch mit Ali Abi."
+      },
+      "en": {
+        "name": "Deutsch mit Ali Abi: A1-B2",
+        "genre": "Education",
+        "description": "Deutsch mit Ali Abi: A1-B2 is a simple, fun and practical German learning app designed to help you improve your German step by step.\n\nLearn German words organized by A1, A2, B1 and B2 levels, listen to pronunciations, practice with dialogs and stories, and build your vocabulary through daily exercises.\n\nThe app is more than a vocabulary list. You can practice with word cards, matching games, balloon word games, writing templates and letter examples.\n\nYou can also chat with Ali Abi, your AI German speaking partner, to practice real conversation and use the words you learn in a more natural way.\n\nThe app supports Turkish, English, Spanish, French, Italian, Portuguese, Russian, Japanese and Korean, so you can learn German words with meanings in your own language.\n\nKey features:\n\n• German words organized by A1, A2, B1 and B2 levels\n• Word of the day and daily vocabulary practice\n• Audio pronunciation support\n• Dialog and story listening practice\n• Word cards and meaning reveal system\n• Matching and balloon vocabulary games\n• German writing templates and letter examples\n• AI-powered German conversation with Ali Abi\n• Multilingual word meanings\n• Clean, modern and easy-to-use design\n\nMake German vocabulary, listening, writing and speaking practice easier and more enjoyable with Deutsch mit Ali Abi."
+      },
+      "de": {
+        "name": "Deutsch mit Ali Abi: A1-B2",
+        "genre": "Education",
+        "description": "Deutsch mit Ali Abi: A1-B2 is a simple, fun and practical German learning app designed to help you improve your German step by step.\n\nLearn German words organized by A1, A2, B1 and B2 levels, listen to pronunciations, practice with dialogs and stories, and build your vocabulary through daily exercises.\n\nThe app is more than a vocabulary list. You can practice with word cards, matching games, balloon word games, writing templates and letter examples.\n\nYou can also chat with Ali Abi, your AI German speaking partner, to practice real conversation and use the words you learn in a more natural way.\n\nThe app supports Turkish, English, Spanish, French, Italian, Portuguese, Russian, Japanese and Korean, so you can learn German words with meanings in your own language.\n\nKey features:\n\n• German words organized by A1, A2, B1 and B2 levels\n• Word of the day and daily vocabulary practice\n• Audio pronunciation support\n• Dialog and story listening practice\n• Word cards and meaning reveal system\n• Matching and balloon vocabulary games\n• German writing templates and letter examples\n• AI-powered German conversation with Ali Abi\n• Multilingual word meanings\n• Clean, modern and easy-to-use design\n\nMake German vocabulary, listening, writing and speaking practice easier and more enjoyable with Deutsch mit Ali Abi."
+      },
+      "rating": 5,
+      "ratingCount": 3
     },
     {
       "id": 6446329316,
@@ -190,32 +190,6 @@
       "ratingCount": 2
     },
     {
-      "id": 6834784021,
-      "url": "https://apps.apple.com/app/id6834784021",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/32/87/ae328715-3c5a-a277-d373-499d886f43f7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-11-17T08:00:00Z",
-      "updated": "2026-11-17T12:50:21Z",
-      "version": "1.0",
-      "price": 0,
-      "tr": {
-        "name": "Der Die Das mit Ali Abi",
-        "genre": "Education",
-        "description": "Never guess der, die or das again.\n\nDer Die Das mit Ali Abi is a fast German article dictionary from the creator of Deutsch mit Ali Abi. Type any noun and instantly see its article, plural and meaning in your language.\n\nDICTIONARY\n• 89,000+ German nouns with article and plural\n• Fast search, works without umlauts too (a for ä, ss for ß)\n• Meaning in your language with on-device translation\n• Favorites and recent searches\n\nLEARN THE RULES\n• Endings that tell you the article, with real hit rates from the dictionary\n• Meaning groups: days, weather, cars, colors and more\n• Compound nouns: the last word decides\n\nPLAY\n• Word mode: pick the right article\n• Sentence mode: fill in the article in a real sentence, in every case\n• Duel a friend with a room code or invite link (Game Center)\n\nTRACK YOUR PROGRESS\n• Words you got right, words you opened, accuracy and daily streak\n• Word of the day and quiz reminders\n\nApp in 13 languages: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nNo account needed, no personal data collected."
-      },
-      "en": {
-        "name": "Der Die Das mit Ali Abi",
-        "genre": "Education",
-        "description": "Never guess der, die or das again.\n\nDer Die Das mit Ali Abi is a fast German article dictionary from the creator of Deutsch mit Ali Abi. Type any noun and instantly see its article, plural and meaning in your language.\n\nDICTIONARY\n• 89,000+ German nouns with article and plural\n• Fast search, works without umlauts too (a for ä, ss for ß)\n• Meaning in your language with on-device translation\n• Favorites and recent searches\n\nLEARN THE RULES\n• Endings that tell you the article, with real hit rates from the dictionary\n• Meaning groups: days, weather, cars, colors and more\n• Compound nouns: the last word decides\n\nPLAY\n• Word mode: pick the right article\n• Sentence mode: fill in the article in a real sentence, in every case\n• Duel a friend with a room code or invite link (Game Center)\n\nTRACK YOUR PROGRESS\n• Words you got right, words you opened, accuracy and daily streak\n• Word of the day and quiz reminders\n\nApp in 13 languages: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nNo account needed, no personal data collected."
-      },
-      "de": {
-        "name": "Der Die Das mit Ali Abi",
-        "genre": "Education",
-        "description": "Nie wieder der, die oder das raten.\n\nDer Die Das mit Ali Abi ist ein schnelles Artikel-Wörterbuch vom Macher von Deutsch mit Ali Abi. Gib ein Nomen ein und sieh sofort Artikel, Plural und Bedeutung in deiner Sprache.\n\nWÖRTERBUCH\n• Über 89.000 deutsche Nomen mit Artikel und Plural\n• Schnelle Suche, auch ohne Umlaute (a statt ä, ss statt ß)\n• Bedeutung in deiner Sprache per Übersetzung auf dem Gerät\n• Favoriten und letzte Suchen\n\nREGELN LERNEN\n• Endungen, die den Artikel verraten, mit echten Trefferquoten aus dem Wörterbuch\n• Bedeutungsgruppen: Tage, Wetter, Automarken, Farben und mehr\n• Komposita: Das letzte Wort entscheidet\n\nSPIELEN\n• Wortmodus: Wähle den richtigen Artikel\n• Satzmodus: Ergänze den Artikel in einem echten Satz, in allen Fällen\n• Duell mit Freunden per Raumcode oder Einladungslink (Game Center)\n\nFORTSCHRITT\n• Richtig beantwortete Wörter, geöffnete Wörter, Trefferquote und Tagesserie\n• Wort des Tages und Quiz-Erinnerungen\n\nApp in 13 Sprachen: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nKein Konto nötig, keine persönlichen Daten."
-      },
-      "rating": null,
-      "ratingCount": 0
-    },
-    {
       "id": 6836943130,
       "url": "https://apps.apple.com/app/id6836943130",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/26/b7/ab26b77d-a360-49a7-6599-3079bb905c08/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
@@ -240,6 +214,32 @@
       },
       "rating": 5,
       "ratingCount": 2
+    },
+    {
+      "id": 6834784021,
+      "url": "https://apps.apple.com/app/id6834784021",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/32/87/ae328715-3c5a-a277-d373-499d886f43f7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-11-17T08:00:00Z",
+      "updated": "2026-11-17T12:50:21Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Der Die Das mit Ali Abi",
+        "genre": "Education",
+        "description": "Never guess der, die or das again.\n\nDer Die Das mit Ali Abi is a fast German article dictionary from the creator of Deutsch mit Ali Abi. Type any noun and instantly see its article, plural and meaning in your language.\n\nDICTIONARY\n• 89,000+ German nouns with article and plural\n• Fast search, works without umlauts too (a for ä, ss for ß)\n• Meaning in your language with on-device translation\n• Favorites and recent searches\n\nLEARN THE RULES\n• Endings that tell you the article, with real hit rates from the dictionary\n• Meaning groups: days, weather, cars, colors and more\n• Compound nouns: the last word decides\n\nPLAY\n• Word mode: pick the right article\n• Sentence mode: fill in the article in a real sentence, in every case\n• Duel a friend with a room code or invite link (Game Center)\n\nTRACK YOUR PROGRESS\n• Words you got right, words you opened, accuracy and daily streak\n• Word of the day and quiz reminders\n\nApp in 13 languages: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nNo account needed, no personal data collected."
+      },
+      "en": {
+        "name": "Der Die Das mit Ali Abi",
+        "genre": "Education",
+        "description": "Never guess der, die or das again.\n\nDer Die Das mit Ali Abi is a fast German article dictionary from the creator of Deutsch mit Ali Abi. Type any noun and instantly see its article, plural and meaning in your language.\n\nDICTIONARY\n• 89,000+ German nouns with article and plural\n• Fast search, works without umlauts too (a for ä, ss for ß)\n• Meaning in your language with on-device translation\n• Favorites and recent searches\n\nLEARN THE RULES\n• Endings that tell you the article, with real hit rates from the dictionary\n• Meaning groups: days, weather, cars, colors and more\n• Compound nouns: the last word decides\n\nPLAY\n• Word mode: pick the right article\n• Sentence mode: fill in the article in a real sentence, in every case\n• Duel a friend with a room code or invite link (Game Center)\n\nTRACK YOUR PROGRESS\n• Words you got right, words you opened, accuracy and daily streak\n• Word of the day and quiz reminders\n\nApp in 13 languages: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nNo account needed, no personal data collected."
+      },
+      "de": {
+        "name": "Der Die Das mit Ali Abi",
+        "genre": "Education",
+        "description": "Nie wieder der, die oder das raten.\n\nDer Die Das mit Ali Abi ist ein schnelles Artikel-Wörterbuch vom Macher von Deutsch mit Ali Abi. Gib ein Nomen ein und sieh sofort Artikel, Plural und Bedeutung in deiner Sprache.\n\nWÖRTERBUCH\n• Über 89.000 deutsche Nomen mit Artikel und Plural\n• Schnelle Suche, auch ohne Umlaute (a statt ä, ss statt ß)\n• Bedeutung in deiner Sprache per Übersetzung auf dem Gerät\n• Favoriten und letzte Suchen\n\nREGELN LERNEN\n• Endungen, die den Artikel verraten, mit echten Trefferquoten aus dem Wörterbuch\n• Bedeutungsgruppen: Tage, Wetter, Automarken, Farben und mehr\n• Komposita: Das letzte Wort entscheidet\n\nSPIELEN\n• Wortmodus: Wähle den richtigen Artikel\n• Satzmodus: Ergänze den Artikel in einem echten Satz, in allen Fällen\n• Duell mit Freunden per Raumcode oder Einladungslink (Game Center)\n\nFORTSCHRITT\n• Richtig beantwortete Wörter, geöffnete Wörter, Trefferquote und Tagesserie\n• Wort des Tages und Quiz-Erinnerungen\n\nApp in 13 Sprachen: English, Türkçe, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Українська, العربية, فارسی, Shqip.\n\nKein Konto nötig, keine persönlichen Daten."
+      },
+      "rating": null,
+      "ratingCount": 0
     },
     {
       "id": 6762889649,
@@ -523,6 +523,32 @@
         "name": "Cogwork: Gear Puzzle",
         "genre": "Games",
         "description": "Jedes Level ist eine kleine Maschine auf einer Messingplatte: ein Kupfermotor, goldene Anzeigen und eine Handvoll Zahnräder. Tippe auf eine Fassung, um ein Zahnrad einzusetzen. Nebeneinander drehen sie gegenläufig, ein Riemen trägt die Drehung über die Platte, ein gekreuzter kehrt sie um, und ein rotes Schloss darf sich nie drehen.\n\nNutze jedes Zahnrad, dreh jede Anzeige in Pfeilrichtung, und die Maschine läuft. Jede Maschine hat genau eine Lösung: reine Logik, kein Glück. Setz jedes Zahnrad nur einmal für drei Sterne, hol dir einen Tipp, wenn du hängst, und komm jeden Tag für eine neue Maschine wieder, die alle spielen.\n\n• Tippen, Zahnrad setzen: in einer Minute gelernt\n• Riemen, gekreuzte Riemen, Pfeile und Schlösser\n• 120 Maschinen mit je einer Lösung\n• Eine Tagesmaschine, für alle gleich\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Rückgängig, Tipps, keine Werbung, 70 Sprachen"
+      },
+      "rating": null,
+      "ratingCount": 0
+    },
+    {
+      "id": 6845233960,
+      "url": "https://apps.apple.com/app/id6845233960",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/9c/54/a19c541f-ba3e-f618-266c-514f940a5025/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-12-09T23:42:01Z",
+      "updated": "2026-12-09T23:42:01Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Topple: Roll the Block",
+        "genre": "Games",
+        "description": "Topple is a calm logic puzzle about one tall block. Swipe and it tips over its edge: standing, lying, standing again. Roll it across floating tiles and drop it into the hole, but only standing up. Roll over the edge and it falls; the level simply starts again.\n\nCracked tiles break under a standing block, round switches bring in bridges and cross switches work only when you stand on them. Every level has a shortest way: find it for three stars, ask for a hint when you are stuck, and come back every day for a new puzzle that everyone plays.\n\n• Swipe to roll: learn it in a minute\n• Cracked tiles, switches and bridges\n• 120 levels and a daily puzzle for everyone\n• Eight looks: temple, ice, neon, toy, zen, space, candy, lava\n• Leaderboards for today and all time, no account\n• Undo, hints, no ads, 70 languages"
+      },
+      "en": {
+        "name": "Topple: Roll the Block",
+        "genre": "Games",
+        "description": "Topple is a calm logic puzzle about one tall block. Swipe and it tips over its edge: standing, lying, standing again. Roll it across floating tiles and drop it into the hole, but only standing up. Roll over the edge and it falls; the level simply starts again.\n\nCracked tiles break under a standing block, round switches bring in bridges and cross switches work only when you stand on them. Every level has a shortest way: find it for three stars, ask for a hint when you are stuck, and come back every day for a new puzzle that everyone plays.\n\n• Swipe to roll: learn it in a minute\n• Cracked tiles, switches and bridges\n• 120 levels and a daily puzzle for everyone\n• Eight looks: temple, ice, neon, toy, zen, space, candy, lava\n• Leaderboards for today and all time, no account\n• Undo, hints, no ads, 70 languages"
+      },
+      "de": {
+        "name": "Topple: Roll the Block",
+        "genre": "Games",
+        "description": "Topple ist ein ruhiges Logikrätsel um einen hohen Block. Wische, und er kippt über seine Kante: stehend, liegend, wieder stehend. Roll ihn über schwebende Platten und lass ihn ins Loch fallen, aber nur stehend. Rollt er über den Rand, fällt er; das Level beginnt einfach neu.\n\nRissige Platten brechen unter einem stehenden Block, runde Schalter holen Brücken herbei und Kreuzschalter wirken nur, wenn du darauf stehst. Jedes Level hat einen kürzesten Weg: Finde ihn für drei Sterne, hol dir einen Tipp, wenn du feststeckst, und komm jeden Tag für ein neues Rätsel wieder, das alle spielen.\n\n• Wischen zum Rollen: in einer Minute gelernt\n• Rissige Platten, Schalter und Brücken\n• 120 Level und ein Tagesrätsel für alle\n• Acht Looks: Tempel, Eis, Neon, Spielzeug, Zen, Weltall, Süßes, Lava\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Rückgängig, Tipps, keine Werbung, 70 Sprachen"
       },
       "rating": null,
       "ratingCount": 0
