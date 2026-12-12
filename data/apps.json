@@ -1,6 +1,6 @@
 {
   "$comment": "OTOMATİK ÜRETİLİR — elle düzenlemeyin. scripts/build.mjs --sync tarafından App Store'dan çekilir. Kısa açıklama/isim değişiklikleri için data/appstore.json içindeki overrides alanını kullanın.",
-  "syncedAt": "2026-12-11T20:53:15.477Z",
+  "syncedAt": "2026-12-12T19:39:37.194Z",
   "developer": {
     "id": 1672967762,
     "name": "Ali Akgun",
@@ -34,32 +34,6 @@
       "ratingCount": 4
     },
     {
-      "id": 6759639265,
-      "url": "https://apps.apple.com/app/id6759639265",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/34/fe/2534fe19-2759-b813-1fd1-ebc71098b4d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-02-26T08:00:00Z",
-      "updated": "2026-04-25T08:51:43Z",
-      "version": "1.5",
-      "price": 0,
-      "tr": {
-        "name": "Quran Qibla Prayer Times Pro",
-        "genre": "Reference",
-        "description": "With its modern and user-friendly design, Quran Mubin will be your closest companion in your daily religious life. Whether you read the Holy Quran, follow prayer times, or find your Qibla in seconds.\n\nKey Features:\n\nHoly Quran: The Quran is with you at any time with different translations and impressive recitations.\n\nPrecise Prayer Times: The most accurate times and adhan reminders based on your location.\n\nQibla Finder: Accurate direction all over the world with advanced compass technology.\n\nDaily Hadith and Dhikr: Start each day with a hadith, track your tasbihat with the dhikr counter feature.\n\nMulti-Language Support: Available in 10 different languages.\n\nQuran Mubin is designed with an ad-free and simple structure to focus entirely on your worship. Download now and start your spiritual journey."
-      },
-      "en": {
-        "name": "Quran Qibla Prayer Times Pro",
-        "genre": "Reference",
-        "description": "With its modern and user-friendly design, Quran Mubin will be your closest companion in your daily religious life. Whether you read the Holy Quran, follow prayer times, or find your Qibla in seconds.\n\nKey Features:\n\nHoly Quran: The Quran is with you at any time with different translations and impressive recitations.\n\nPrecise Prayer Times: The most accurate times and adhan reminders based on your location.\n\nQibla Finder: Accurate direction all over the world with advanced compass technology.\n\nDaily Hadith and Dhikr: Start each day with a hadith, track your tasbihat with the dhikr counter feature.\n\nMulti-Language Support: Available in 10 different languages.\n\nQuran Mubin is designed with an ad-free and simple structure to focus entirely on your worship. Download now and start your spiritual journey."
-      },
-      "de": {
-        "name": "Koran Qibla Gebetszeiten Pro",
-        "genre": "Reference",
-        "description": "Mit seinem modernen und benutzerfreundlichen Design wird Quran Mubin Ihr engster Begleiter in Ihrem täglichen religiösen Leben sein. Lesen Sie den Heiligen Koran, verfolgen Sie die Gebetszeiten or find your Qibla in seconds.\n\nHauptmerkmale:\n\nHeiliger Koran: Der Koran ist jederzeit bei Ihnen mit verschiedenen Übersetzungen und beeindruckenden Rezitationen.\n\nPräzise Gebetszeiten: Die genauesten Zeiten und Adhan-Erinnerungen basierend auf Ihrem Standort.\n\nQibla-Finder: Genaue Richtung auf der ganzen Welt mit fortschrittlicher Kompasstechnologie.\n\nTäglich Hadith und Dhikr: Beginnen Sie jeden Tag mit einem Hadith, verfolgen Sie Ihre Tasbihat mit der Dhikr-Zähler-Funktion.\n\nMehrsprachige Unterstützung: Verfügbar in 10 verschiedenen Sprachen.\n\nQuran Mubin ist mit einer werbefreien und einfachen Struktur konzipiert, damit Sie sich ganz auf Ihren Gottesdienst konzentrieren können. Laden Sie es jetzt herunter und beginnen Sie Ihre spirituelle Reise."
-      },
-      "rating": 5,
-      "ratingCount": 4
-    },
-    {
       "id": 6768466757,
       "url": "https://apps.apple.com/app/id6768466757",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/32/fb/ba32fb13-6d00-802b-bcbd-920f3319f961/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
@@ -84,6 +58,32 @@
       },
       "rating": 5,
       "ratingCount": 7
+    },
+    {
+      "id": 6759639265,
+      "url": "https://apps.apple.com/app/id6759639265",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/34/fe/2534fe19-2759-b813-1fd1-ebc71098b4d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-02-26T08:00:00Z",
+      "updated": "2026-04-25T08:51:43Z",
+      "version": "1.5",
+      "price": 0,
+      "tr": {
+        "name": "Quran Qibla Prayer Times Pro",
+        "genre": "Reference",
+        "description": "With its modern and user-friendly design, Quran Mubin will be your closest companion in your daily religious life. Whether you read the Holy Quran, follow prayer times, or find your Qibla in seconds.\n\nKey Features:\n\nHoly Quran: The Quran is with you at any time with different translations and impressive recitations.\n\nPrecise Prayer Times: The most accurate times and adhan reminders based on your location.\n\nQibla Finder: Accurate direction all over the world with advanced compass technology.\n\nDaily Hadith and Dhikr: Start each day with a hadith, track your tasbihat with the dhikr counter feature.\n\nMulti-Language Support: Available in 10 different languages.\n\nQuran Mubin is designed with an ad-free and simple structure to focus entirely on your worship. Download now and start your spiritual journey."
+      },
+      "en": {
+        "name": "Quran Qibla Prayer Times Pro",
+        "genre": "Reference",
+        "description": "With its modern and user-friendly design, Quran Mubin will be your closest companion in your daily religious life. Whether you read the Holy Quran, follow prayer times, or find your Qibla in seconds.\n\nKey Features:\n\nHoly Quran: The Quran is with you at any time with different translations and impressive recitations.\n\nPrecise Prayer Times: The most accurate times and adhan reminders based on your location.\n\nQibla Finder: Accurate direction all over the world with advanced compass technology.\n\nDaily Hadith and Dhikr: Start each day with a hadith, track your tasbihat with the dhikr counter feature.\n\nMulti-Language Support: Available in 10 different languages.\n\nQuran Mubin is designed with an ad-free and simple structure to focus entirely on your worship. Download now and start your spiritual journey."
+      },
+      "de": {
+        "name": "Koran Qibla Gebetszeiten Pro",
+        "genre": "Reference",
+        "description": "Mit seinem modernen und benutzerfreundlichen Design wird Quran Mubin Ihr engster Begleiter in Ihrem täglichen religiösen Leben sein. Lesen Sie den Heiligen Koran, verfolgen Sie die Gebetszeiten or find your Qibla in seconds.\n\nHauptmerkmale:\n\nHeiliger Koran: Der Koran ist jederzeit bei Ihnen mit verschiedenen Übersetzungen und beeindruckenden Rezitationen.\n\nPräzise Gebetszeiten: Die genauesten Zeiten und Adhan-Erinnerungen basierend auf Ihrem Standort.\n\nQibla-Finder: Genaue Richtung auf der ganzen Welt mit fortschrittlicher Kompasstechnologie.\n\nTäglich Hadith und Dhikr: Beginnen Sie jeden Tag mit einem Hadith, verfolgen Sie Ihre Tasbihat mit der Dhikr-Zähler-Funktion.\n\nMehrsprachige Unterstützung: Verfügbar in 10 verschiedenen Sprachen.\n\nQuran Mubin ist mit einer werbefreien und einfachen Struktur konzipiert, damit Sie sich ganz auf Ihren Gottesdienst konzentrieren können. Laden Sie es jetzt herunter und beginnen Sie Ihre spirituelle Reise."
+      },
+      "rating": 5,
+      "ratingCount": 4
     },
     {
       "id": 6769936058,
@@ -502,32 +502,6 @@
       "ratingCount": 1
     },
     {
-      "id": 6844047742,
-      "url": "https://apps.apple.com/app/id6844047742",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/bc/d0/a9bcd0f0-1c60-4a42-9245-5e157c85029c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-12-07T08:00:00Z",
-      "updated": "2026-12-07T22:55:16Z",
-      "version": "1.0",
-      "price": 0,
-      "tr": {
-        "name": "Cogwork: Gear Puzzle",
-        "genre": "Games",
-        "description": "Every level is a little machine on a brass plate: a copper motor, golden gauges and a handful of gears. Tap a socket to fit a gear. Gears side by side turn opposite ways, a belt carries the turn across the plate, a crossed belt flips it, and a red lock must never turn.\n\nUse every gear, turn every gauge the way its arrow points, and the machine runs. Each machine has exactly one solution, so it is pure logic, never luck. Fit each gear once for three stars, ask for a hint when you are stuck, and come back every day for a new machine that everyone plays.\n\n• Tap to fit gears: learn it in a minute\n• Belts, crossed belts, arrows and locks\n• 120 machines, each with one solution\n• A daily machine, the same for everyone\n• Leaderboards for today and all time, no account\n• Undo, hints, no ads, 70 languages"
-      },
-      "en": {
-        "name": "Cogwork: Gear Puzzle",
-        "genre": "Games",
-        "description": "Every level is a little machine on a brass plate: a copper motor, golden gauges and a handful of gears. Tap a socket to fit a gear. Gears side by side turn opposite ways, a belt carries the turn across the plate, a crossed belt flips it, and a red lock must never turn.\n\nUse every gear, turn every gauge the way its arrow points, and the machine runs. Each machine has exactly one solution, so it is pure logic, never luck. Fit each gear once for three stars, ask for a hint when you are stuck, and come back every day for a new machine that everyone plays.\n\n• Tap to fit gears: learn it in a minute\n• Belts, crossed belts, arrows and locks\n• 120 machines, each with one solution\n• A daily machine, the same for everyone\n• Leaderboards for today and all time, no account\n• Undo, hints, no ads, 70 languages"
-      },
-      "de": {
-        "name": "Cogwork: Gear Puzzle",
-        "genre": "Games",
-        "description": "Jedes Level ist eine kleine Maschine auf einer Messingplatte: ein Kupfermotor, goldene Anzeigen und eine Handvoll Zahnräder. Tippe auf eine Fassung, um ein Zahnrad einzusetzen. Nebeneinander drehen sie gegenläufig, ein Riemen trägt die Drehung über die Platte, ein gekreuzter kehrt sie um, und ein rotes Schloss darf sich nie drehen.\n\nNutze jedes Zahnrad, dreh jede Anzeige in Pfeilrichtung, und die Maschine läuft. Jede Maschine hat genau eine Lösung: reine Logik, kein Glück. Setz jedes Zahnrad nur einmal für drei Sterne, hol dir einen Tipp, wenn du hängst, und komm jeden Tag für eine neue Maschine wieder, die alle spielen.\n\n• Tippen, Zahnrad setzen: in einer Minute gelernt\n• Riemen, gekreuzte Riemen, Pfeile und Schlösser\n• 120 Maschinen mit je einer Lösung\n• Eine Tagesmaschine, für alle gleich\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Rückgängig, Tipps, keine Werbung, 70 Sprachen"
-      },
-      "rating": null,
-      "ratingCount": 0
-    },
-    {
       "id": 6845233960,
       "url": "https://apps.apple.com/app/id6845233960",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/9c/54/a19c541f-ba3e-f618-266c-514f940a5025/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
@@ -549,6 +523,32 @@
         "name": "Topple: Roll the Block",
         "genre": "Games",
         "description": "Topple ist ein ruhiges Logikrätsel um einen hohen Block. Wische, und er kippt über seine Kante: stehend, liegend, wieder stehend. Roll ihn über schwebende Platten und lass ihn ins Loch fallen, aber nur stehend. Rollt er über den Rand, fällt er; das Level beginnt einfach neu.\n\nRissige Platten brechen unter einem stehenden Block, runde Schalter holen Brücken herbei und Kreuzschalter wirken nur, wenn du darauf stehst. Jedes Level hat einen kürzesten Weg: Finde ihn für drei Sterne, hol dir einen Tipp, wenn du feststeckst, und komm jeden Tag für ein neues Rätsel wieder, das alle spielen.\n\n• Wischen zum Rollen: in einer Minute gelernt\n• Rissige Platten, Schalter und Brücken\n• 120 Level und ein Tagesrätsel für alle\n• Acht Looks: Tempel, Eis, Neon, Spielzeug, Zen, Weltall, Süßes, Lava\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Rückgängig, Tipps, keine Werbung, 70 Sprachen"
+      },
+      "rating": null,
+      "ratingCount": 0
+    },
+    {
+      "id": 6844047742,
+      "url": "https://apps.apple.com/app/id6844047742",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/bc/d0/a9bcd0f0-1c60-4a42-9245-5e157c85029c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-12-07T08:00:00Z",
+      "updated": "2026-12-07T22:55:16Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Cogwork: Gear Puzzle",
+        "genre": "Games",
+        "description": "Every level is a little machine on a brass plate: a copper motor, golden gauges and a handful of gears. Tap a socket to fit a gear. Gears side by side turn opposite ways, a belt carries the turn across the plate, a crossed belt flips it, and a red lock must never turn.\n\nUse every gear, turn every gauge the way its arrow points, and the machine runs. Each machine has exactly one solution, so it is pure logic, never luck. Fit each gear once for three stars, ask for a hint when you are stuck, and come back every day for a new machine that everyone plays.\n\n• Tap to fit gears: learn it in a minute\n• Belts, crossed belts, arrows and locks\n• 120 machines, each with one solution\n• A daily machine, the same for everyone\n• Leaderboards for today and all time, no account\n• Undo, hints, no ads, 70 languages"
+      },
+      "en": {
+        "name": "Cogwork: Gear Puzzle",
+        "genre": "Games",
+        "description": "Every level is a little machine on a brass plate: a copper motor, golden gauges and a handful of gears. Tap a socket to fit a gear. Gears side by side turn opposite ways, a belt carries the turn across the plate, a crossed belt flips it, and a red lock must never turn.\n\nUse every gear, turn every gauge the way its arrow points, and the machine runs. Each machine has exactly one solution, so it is pure logic, never luck. Fit each gear once for three stars, ask for a hint when you are stuck, and come back every day for a new machine that everyone plays.\n\n• Tap to fit gears: learn it in a minute\n• Belts, crossed belts, arrows and locks\n• 120 machines, each with one solution\n• A daily machine, the same for everyone\n• Leaderboards for today and all time, no account\n• Undo, hints, no ads, 70 languages"
+      },
+      "de": {
+        "name": "Cogwork: Gear Puzzle",
+        "genre": "Games",
+        "description": "Jedes Level ist eine kleine Maschine auf einer Messingplatte: ein Kupfermotor, goldene Anzeigen und eine Handvoll Zahnräder. Tippe auf eine Fassung, um ein Zahnrad einzusetzen. Nebeneinander drehen sie gegenläufig, ein Riemen trägt die Drehung über die Platte, ein gekreuzter kehrt sie um, und ein rotes Schloss darf sich nie drehen.\n\nNutze jedes Zahnrad, dreh jede Anzeige in Pfeilrichtung, und die Maschine läuft. Jede Maschine hat genau eine Lösung: reine Logik, kein Glück. Setz jedes Zahnrad nur einmal für drei Sterne, hol dir einen Tipp, wenn du hängst, und komm jeden Tag für eine neue Maschine wieder, die alle spielen.\n\n• Tippen, Zahnrad setzen: in einer Minute gelernt\n• Riemen, gekreuzte Riemen, Pfeile und Schlösser\n• 120 Maschinen mit je einer Lösung\n• Eine Tagesmaschine, für alle gleich\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Rückgängig, Tipps, keine Werbung, 70 Sprachen"
       },
       "rating": null,
       "ratingCount": 0
@@ -601,6 +601,32 @@
         "name": "Anlat Bul: Party Game",
         "genre": "Games",
         "description": "Anlat Bul ist das Spiel für deine nächste Party: Einer erklärt, spielt vor oder summt das Wort auf der Karte, die anderen raten, bevor die Zeit abläuft.\n\nDie Karten sind für dein Land geschrieben: Sänger, Rapper, Promis, Vereine, Serien, Memes und Essen, die alle kennen. Land wählen, Kategorien wählen, Teams bilden, los.\n\n• Erklären: Beschreib das Wort ohne die vier verbotenen. Das Mikrofon hört mit und summt, wenn dir eins rausrutscht.\n• Stirn: Halt das Handy an die Stirn. Nach rechts kippen = richtig, nach links = passen.\n• Sag laut „Tipp“ und das Handy gibt einen Hinweis, nie die Lösung: ein Lied zum Sänger, ein Spieler zum Verein.\n• Pantomime und Summen: vorspielen oder summen, ohne Worte.\n• Länderpakete mit aktuellen Karten in 8 Kategorien, je 30 Karten.\n• Die optionale 18+ Kategorie Partynacht bleibt verborgen, bis du sie in den Einstellungen einschaltest."
+      },
+      "rating": null,
+      "ratingCount": 0
+    },
+    {
+      "id": 6846258119,
+      "url": "https://apps.apple.com/app/id6846258119",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/b0/b1/46b0b19c-afe5-d710-a5ba-7e64eef52891/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-12-12T08:00:00Z",
+      "updated": "2026-12-12T17:19:54Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Trio: Tile Match",
+        "genre": "Games",
+        "description": "Trio is a calm tile matching puzzle. Tiles lie in layers; tap one that is not covered and it slides into your tray, next to any tile of the same kind. Three alike vanish. Seven tiles in the tray without a match, and the level is lost, so look ahead and pick wisely.\n\nClear the whole board to win. Undo, Shuffle and Hint help when you are stuck, but a clear without helpers earns three stars. Every day brings a new board that everyone plays, with a leaderboard for the fastest clear.\n\n• Tap and match three: learn it in a minute\n• 120 levels, from gentle to tricky\n• A daily board, the same for everyone\n• Four looks: fruit garden, treasure, forest friends, sweet bakery\n• Leaderboards for today and all time, no account\n• Undo, Shuffle, Hint, no ads, 70 languages"
+      },
+      "en": {
+        "name": "Trio: Tile Match",
+        "genre": "Games",
+        "description": "Trio is a calm tile matching puzzle. Tiles lie in layers; tap one that is not covered and it slides into your tray, next to any tile of the same kind. Three alike vanish. Seven tiles in the tray without a match, and the level is lost, so look ahead and pick wisely.\n\nClear the whole board to win. Undo, Shuffle and Hint help when you are stuck, but a clear without helpers earns three stars. Every day brings a new board that everyone plays, with a leaderboard for the fastest clear.\n\n• Tap and match three: learn it in a minute\n• 120 levels, from gentle to tricky\n• A daily board, the same for everyone\n• Four looks: fruit garden, treasure, forest friends, sweet bakery\n• Leaderboards for today and all time, no account\n• Undo, Shuffle, Hint, no ads, 70 languages"
+      },
+      "de": {
+        "name": "Trio: Tile Match",
+        "genre": "Games",
+        "description": "Trio ist ein ruhiges Steine-Puzzle. Die Steine liegen in Schichten; tippe auf einen, der nicht verdeckt ist, und er rutscht in deine Ablage, neben Steine derselben Art. Drei gleiche verschwinden. Sieben Steine ohne Treffer in der Ablage, und das Level ist verloren.\n\nLeere das ganze Brett, um zu gewinnen. Zurück, Mischen und Tipp helfen, wenn du feststeckst, doch ohne Helfer gibt es drei Sterne. Jeden Tag wartet ein neues Brett für alle, mit Bestenliste für die Schnellsten.\n\n• Tippen und drei sammeln: in einer Minute gelernt\n• 120 Level, von sanft bis knifflig\n• Ein Tagesbrett, für alle gleich\n• Vier Looks: Obstgarten, Schatztruhe, Waldfreunde, Bäckerei\n• Bestenlisten für heute und alle Zeit, ohne Konto\n• Zurück, Mischen, Tipp, keine Werbung, 70 Sprachen"
       },
       "rating": null,
       "ratingCount": 0
