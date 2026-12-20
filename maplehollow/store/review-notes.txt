@@ -4,17 +4,11 @@ How it works: each case shows a small town's residents. Honest people always tel
 
 No account, no login and no demo account needed. Open the app, tap "Start today's case". A short "How to play" appears before the first case (also in Settings > How to play).
 
-Modes: Daily case (9 suspects), Hard and Expert (16 suspects), Practice (any difficulty), and True Cases: 17 famous real historical mysteries (art thefts and hoaxes), re-enacted by the game's fictional characters, each followed by a short factual note "What really happened". All content is bundled in the app and fully playable offline. Everything is free except the optional True Cases Volume 2 (see In-App Purchase below).
+Modes: Daily case (9 suspects), Hard and Expert (16 suspects), Practice (any difficulty), and True Cases: 17 famous real historical mysteries (art thefts and hoaxes), re-enacted by the game's fictional characters, each followed by a short factual note "What really happened". All content is bundled in the app and fully playable offline. Everything is free.
 
-External services: none. The app makes no network requests of its own, has no ads and no analytics, and collects no data. The only purchase goes through Apple's StoreKit. Progress is stored only on the device. The only links open our support and privacy pages in the browser. Apple's own rating prompt (SKStoreReviewController) may appear after several solved cases.
+External services: none. The app makes no network requests of its own, has no ads and no analytics, and collects no data. There are no in-app purchases. Progress is stored only on the device. The only links open our support and privacy pages in the browser. Apple's own rating prompt (SKStoreReviewController) may appear after several solved cases.
 
 Regional differences: none; the content is identical in every country (see Languages below).
-
-IN-APP PURCHASE
-- One non-consumable product: com.akgunali.maplehollow.vol2 ("True Cases Volume 2: Swindles & Hoaxes", 8 extra True Cases).
-- Where: Cases tab > "True Cases" > Volume 2 > "Unlock". Volume 1 (17 cases), the daily case and practice cases are free.
-- "Restore purchases" is in Settings. Purchases use StoreKit 2; there is no account and no server.
-- The 8 Volume 2 cases are bundled in the app and are listed (with a lock) for everyone. Nothing is downloaded or hidden.
 
 NOTIFICATIONS
 - Optional "Daily reminder" in Settings (off by default): one local notification at 9:00 when the new daily case is ready. Permission is asked only when the player turns it on. No push server.
