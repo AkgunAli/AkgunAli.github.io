@@ -1,0 +1,447 @@
+{
+ "en": {
+  "name": "Trailmark: National Parks",
+  "subtitle": "One-line trail puzzles",
+  "promo": "Draw one trail through every square, pass the signs in order and reach the flag. 16 national parks, 80 trails and a new daily trail every day.",
+  "keywords": "hiking,path,line,logic,brain,puzzle,daily,offline,maze,route,nature,travel,camping,relaxing,map",
+  "description": "Draw a single trail through every open square of the map. Pass the numbered signs in order and finish at the flag. Rocks, trees and lakes block the way, and later trails add fences and one-way bridges.\n\nTrailmark takes you across 16 American national parks, from Yellowstone to Hawaii Volcanoes. Every trail has exactly one solution, and Ranger June shares a park fact as you go.\n\n• 80 trails, from easy loops to summit routes\n• A new daily trail every day, the same for everyone\n• Up to three stars: finish, no hints, beat the time\n• A passport stamp for every park you complete\n• Yellowstone, Grand Canyon and Yosemite are free; one purchase unlocks the rest\n• Game Center leaderboards, plays offline, no ads, no account\n• Available in 70 languages",
+  "locales": [
+   "en-US",
+   "en-GB",
+   "en-AU",
+   "en-CA"
+  ]
+ },
+ "tr": {
+  "name": "Trailmark: Milli Parklar",
+  "subtitle": "Tek çizgi patika bulmacası",
+  "promo": "Her kareden geçen tek bir patika çiz, tabelaları sırayla geç ve bayrağa ulaş. 16 milli park, 80 patika ve her gün yeni bir günlük patika.",
+  "keywords": "yürüyüş,yol,çizgi,mantık,zeka,bulmaca,günlük,çevrimdışı,labirent,rota,doğa,seyahat,kamp,harita",
+  "description": "Haritadaki her boş kareden geçen tek bir patika çiz. Numaralı tabelaları sırayla geç ve bayrakta bitir. Kayalar, ağaçlar ve göller yolu kapatır; ileriki patikalarda çitler ve tek yönlü köprüler gelir.\n\nTrailmark seni Yellowstone'dan Hawaii Volkanları'na kadar 16 Amerikan milli parkında gezdirir. Her patikanın tek bir çözümü vardır ve Korucu June yol boyunca park bilgileri anlatır.\n\n• Kolay turlardan zirve rotalarına 80 patika\n• Her gün herkes için aynı yeni bir günlük patika\n• Üç yıldıza kadar: bitir, ipucusuz, süreyi geç\n• Bitirdiğin her park için pasaport damgası\n• Yellowstone, Büyük Kanyon ve Yosemite ücretsiz; tek satın alma gerisini açar\n• Game Center sıralamaları, internetsiz çalışır, reklam yok, hesap yok\n• 70 dilde",
+  "locales": [
+   "tr"
+  ]
+ },
+ "de": {
+  "name": "Trailmark: Nationalparks",
+  "subtitle": "Ein-Linien-Wanderrätsel",
+  "promo": "Zeichne einen Weg durch jedes Feld, passiere die Schilder der Reihe nach und erreiche die Flagge. 16 Nationalparks, 80 Wege und jeden Tag ein neuer Tagesweg.",
+  "keywords": "wandern,pfad,linie,logik,denken,rätsel,täglich,offline,labyrinth,route,natur,reise,camping,karte",
+  "description": "Zeichne einen einzigen Weg durch jedes freie Feld der Karte. Passiere die nummerierten Schilder der Reihe nach und ende an der Flagge. Felsen, Bäume und Seen versperren den Weg, später kommen Zäune und Einbahnbrücken dazu.\n\nTrailmark führt dich durch 16 amerikanische Nationalparks, von Yellowstone bis Hawaii Volcanoes. Jeder Weg hat genau eine Lösung, und Rangerin June erzählt unterwegs Wissenswertes über den Park.\n\n• 80 Wege, von leichten Runden bis zu Gipfelrouten\n• Jeden Tag ein neuer Tagesweg, für alle gleich\n• Bis zu drei Sterne: schaffen, ohne Tipps, unter der Zeit\n• Ein Passstempel für jeden abgeschlossenen Park\n• Yellowstone, Grand Canyon und Yosemite gratis; ein Kauf schaltet den Rest frei\n• Game-Center-Ranglisten, offline spielbar, keine Werbung, kein Konto\n• In 70 Sprachen",
+  "locales": [
+   "de-DE"
+  ]
+ },
+ "fr": {
+  "name": "Trailmark : Parcs nationaux",
+  "subtitle": "Puzzles de sentier en un trait",
+  "promo": "Tracez un seul sentier par chaque case, passez les panneaux dans l'ordre et atteignez le drapeau. 16 parcs nationaux, 80 sentiers et un nouveau sentier chaque jour.",
+  "keywords": "randonnée,chemin,ligne,logique,cerveau,casse-tête,quotidien,hors ligne,labyrinthe,nature,carte",
+  "description": "Tracez un seul sentier qui passe par chaque case libre de la carte. Passez les panneaux numérotés dans l'ordre et finissez au drapeau. Rochers, arbres et lacs barrent la route ; plus loin arrivent clôtures et ponts à sens unique.\n\nTrailmark vous emmène dans 16 parcs nationaux américains, de Yellowstone à Hawaii Volcanoes. Chaque sentier a une seule solution, et la garde June vous raconte le parc en chemin.\n\n• 80 sentiers, des boucles faciles aux routes de sommet\n• Un nouveau sentier quotidien, le même pour tous\n• Jusqu'à trois étoiles : finir, sans indice, sous le temps\n• Un tampon de passeport pour chaque parc terminé\n• Yellowstone, Grand Canyon et Yosemite gratuits ; un achat débloque le reste\n• Classements Game Center, hors ligne, sans pub, sans compte\n• Disponible en 70 langues",
+  "locales": [
+   "fr-FR",
+   "fr-CA"
+  ]
+ },
+ "es": {
+  "name": "Trailmark: Parques Nacionales",
+  "subtitle": "Puzles de sendero de un trazo",
+  "promo": "Dibuja un solo sendero por cada casilla, pasa las señales en orden y llega a la bandera. 16 parques nacionales, 80 senderos y uno nuevo cada día.",
+  "keywords": "senderismo,camino,línea,lógica,mente,rompecabezas,diario,sin conexión,laberinto,ruta,naturaleza,mapa",
+  "description": "Dibuja un único sendero que pase por cada casilla libre del mapa. Pasa las señales numeradas en orden y termina en la bandera. Rocas, árboles y lagos cortan el paso, y luego llegan vallas y puentes de un solo sentido.\n\nTrailmark te lleva por 16 parques nacionales de EE. UU., de Yellowstone a Hawaii Volcanoes. Cada sendero tiene una sola solución y la guardabosques June te cuenta datos del parque.\n\n• 80 senderos, de vueltas fáciles a rutas de cumbre\n• Un sendero diario nuevo, igual para todos\n• Hasta tres estrellas: terminar, sin pistas, bajo el tiempo\n• Un sello de pasaporte por cada parque completado\n• Yellowstone, Gran Cañón y Yosemite gratis; una compra desbloquea el resto\n• Clasificaciones de Game Center, sin conexión, sin anuncios, sin cuenta\n• Disponible en 70 idiomas",
+  "locales": [
+   "es-ES",
+   "es-MX"
+  ]
+ },
+ "it": {
+  "name": "Trailmark: Parchi Nazionali",
+  "subtitle": "Puzzle di sentieri a un tratto",
+  "promo": "Traccia un solo sentiero in ogni casella, passa i cartelli in ordine e raggiungi la bandiera. 16 parchi nazionali, 80 sentieri e uno nuovo ogni giorno.",
+  "keywords": "escursioni,percorso,linea,logica,mente,rompicapo,giornaliero,offline,labirinto,natura,viaggio,mappa",
+  "description": "Traccia un unico sentiero che passi da ogni casella libera della mappa. Passa i cartelli numerati in ordine e finisci alla bandiera. Rocce, alberi e laghi bloccano la strada, poi arrivano recinti e ponti a senso unico.\n\nTrailmark ti porta in 16 parchi nazionali americani, da Yellowstone a Hawaii Volcanoes. Ogni sentiero ha una sola soluzione e la ranger June racconta il parco lungo la via.\n\n• 80 sentieri, da giri facili a percorsi di vetta\n• Un nuovo sentiero ogni giorno, uguale per tutti\n• Fino a tre stelle: finisci, senza aiuti, sotto il tempo\n• Un timbro sul passaporto per ogni parco completato\n• Yellowstone, Grand Canyon e Yosemite gratis; un acquisto sblocca il resto\n• Classifiche Game Center, offline, senza pubblicità, senza account\n• Disponibile in 70 lingue",
+  "locales": [
+   "it"
+  ]
+ },
+ "pt-BR": {
+  "name": "Trailmark: Parques Nacionais",
+  "subtitle": "Quebra-cabeças de trilha",
+  "promo": "Desenhe uma única trilha por todas as casas, passe pelas placas em ordem e chegue à bandeira. 16 parques nacionais, 80 trilhas e uma nova trilha todo dia.",
+  "keywords": "caminhada,caminho,linha,lógica,mente,quebra-cabeça,diário,offline,labirinto,rota,natureza,mapa",
+  "description": "Desenhe uma única trilha que passe por todas as casas livres do mapa. Passe pelas placas numeradas em ordem e termine na bandeira. Rochas, árvores e lagos bloqueiam o caminho, e depois vêm cercas e pontes de mão única.\n\nTrailmark leva você a 16 parques nacionais dos EUA, de Yellowstone a Hawaii Volcanoes. Cada trilha tem uma só solução, e a guarda June conta curiosidades do parque pelo caminho.\n\n• 80 trilhas, de voltas fáceis a rotas de cume\n• Uma nova trilha diária, igual para todos\n• Até três estrelas: terminar, sem dicas, abaixo do tempo\n• Um carimbo de passaporte para cada parque concluído\n• Yellowstone, Grand Canyon e Yosemite grátis; uma compra libera o resto\n• Rankings do Game Center, offline, sem anúncios, sem conta\n• Disponível em 70 idiomas",
+  "locales": [
+   "pt-BR"
+  ]
+ },
+ "pt-PT": {
+  "name": "Trailmark: Parques Nacionais",
+  "subtitle": "Puzzles de trilho num traço",
+  "promo": "Desenhe um único trilho por todas as casas, passe as placas por ordem e chegue à bandeira. 16 parques nacionais, 80 trilhos e um novo trilho todos os dias.",
+  "keywords": "caminhada,caminho,linha,lógica,mente,puzzle,diário,offline,labirinto,rota,natureza,viagem,mapa",
+  "description": "Desenhe um único trilho que passe por todas as casas livres do mapa. Passe as placas numeradas por ordem e termine na bandeira. Rochas, árvores e lagos bloqueiam o caminho, e mais tarde surgem vedações e pontes de sentido único.\n\nTrailmark leva-o a 16 parques nacionais dos EUA, de Yellowstone a Hawaii Volcanoes. Cada trilho tem uma única solução e a guarda June conta curiosidades do parque pelo caminho.\n\n• 80 trilhos, de voltas fáceis a rotas de cume\n• Um novo trilho diário, igual para todos\n• Até três estrelas: terminar, sem ajudas, abaixo do tempo\n• Um carimbo no passaporte por cada parque concluído\n• Yellowstone, Grand Canyon e Yosemite grátis; uma compra desbloqueia o resto\n• Classificações Game Center, offline, sem anúncios, sem conta\n• Disponível em 70 idiomas",
+  "locales": [
+   "pt-PT"
+  ]
+ },
+ "nl": {
+  "name": "Trailmark: Nationale Parken",
+  "subtitle": "Wandelpuzzels in één lijn",
+  "promo": "Teken één route door elk vak, passeer de borden op volgorde en bereik de vlag. 16 nationale parken, 80 routes en elke dag een nieuwe dagroute.",
+  "keywords": "wandelen,pad,lijn,logica,brein,puzzel,dagelijks,offline,doolhof,route,natuur,reizen,kaart",
+  "description": "Teken één route door elk vrij vak van de kaart. Passeer de genummerde borden op volgorde en eindig bij de vlag. Rotsen, bomen en meren versperren de weg, en later komen hekken en eenrichtingsbruggen.\n\nTrailmark neemt je mee door 16 Amerikaanse nationale parken, van Yellowstone tot Hawaii Volcanoes. Elke route heeft precies één oplossing en ranger June vertelt onderweg over het park.\n\n• 80 routes, van makkelijke lussen tot toproutes\n• Elke dag een nieuwe dagroute, voor iedereen gelijk\n• Tot drie sterren: voltooien, zonder hints, binnen de tijd\n• Een paspoortstempel voor elk voltooid park\n• Yellowstone, Grand Canyon en Yosemite gratis; één aankoop ontgrendelt de rest\n• Game Center-ranglijsten, offline, geen advertenties, geen account\n• Beschikbaar in 70 talen",
+  "locales": [
+   "nl-NL"
+  ]
+ },
+ "sv": {
+  "name": "Trailmark: Nationalparker",
+  "subtitle": "Vandringspussel i ett streck",
+  "promo": "Rita en enda led genom varje ruta, passera skyltarna i ordning och nå flaggan. 16 nationalparker, 80 leder och en ny dagsled varje dag.",
+  "keywords": "vandring,stig,linje,logik,hjärna,pussel,daglig,offline,labyrint,rutt,natur,resa,karta",
+  "description": "Rita en enda led genom varje fri ruta på kartan. Passera de numrerade skyltarna i ordning och sluta vid flaggan. Klippor, träd och sjöar står i vägen, och senare tillkommer staket och enkelriktade broar.\n\nTrailmark tar dig genom 16 amerikanska nationalparker, från Yellowstone till Hawaii Volcanoes. Varje led har exakt en lösning, och ranger June berättar om parken längs vägen.\n\n• 80 leder, från lätta slingor till toppleder\n• En ny dagsled varje dag, samma för alla\n• Upp till tre stjärnor: klara, utan tips, under tiden\n• En passtämpel för varje park du klarar\n• Yellowstone, Grand Canyon och Yosemite gratis; ett köp låser upp resten\n• Game Center-topplistor, offline, ingen reklam, inget konto\n• Finns på 70 språk",
+  "locales": [
+   "sv"
+  ]
+ },
+ "da": {
+  "name": "Trailmark: Nationalparker",
+  "subtitle": "Vandrepuslespil i én streg",
+  "promo": "Tegn én sti gennem hvert felt, passér skiltene i rækkefølge og nå flaget. 16 nationalparker, 80 stier og en ny dagssti hver dag.",
+  "keywords": "vandring,sti,linje,logik,hjerne,puslespil,daglig,offline,labyrint,rute,natur,rejse,kort",
+  "description": "Tegn én sti gennem hvert ledigt felt på kortet. Passér de nummererede skilte i rækkefølge og slut ved flaget. Klipper, træer og søer spærrer vejen, og senere kommer hegn og ensrettede broer.\n\nTrailmark tager dig gennem 16 amerikanske nationalparker, fra Yellowstone til Hawaii Volcanoes. Hver sti har præcis én løsning, og ranger June fortæller om parken undervejs.\n\n• 80 stier, fra lette runder til topruter\n• En ny dagssti hver dag, den samme for alle\n• Op til tre stjerner: gennemfør, uden hints, under tiden\n• Et passtempel for hver park, du gennemfører\n• Yellowstone, Grand Canyon og Yosemite gratis; ét køb låser resten op\n• Game Center-ranglister, offline, ingen reklamer, ingen konto\n• Fås på 70 sprog",
+  "locales": [
+   "da"
+  ]
+ },
+ "nb": {
+  "name": "Trailmark: Nasjonalparker",
+  "subtitle": "Turpuslespill i én strek",
+  "promo": "Tegn én sti gjennom hver rute, passer skiltene i rekkefølge og nå flagget. 16 nasjonalparker, 80 stier og en ny dagssti hver dag.",
+  "keywords": "fottur,sti,linje,logikk,hjerne,puslespill,daglig,offline,labyrint,rute,natur,reise,kart",
+  "description": "Tegn én sti gjennom hver ledige rute på kartet. Passer de nummererte skiltene i rekkefølge og avslutt ved flagget. Stein, trær og innsjøer stenger veien, og senere kommer gjerder og enveisbroer.\n\nTrailmark tar deg gjennom 16 amerikanske nasjonalparker, fra Yellowstone til Hawaii Volcanoes. Hver sti har nøyaktig én løsning, og ranger June forteller om parken underveis.\n\n• 80 stier, fra lette runder til toppturer\n• En ny dagssti hver dag, lik for alle\n• Opptil tre stjerner: fullfør, uten hint, under tiden\n• Et passtempel for hver park du fullfører\n• Yellowstone, Grand Canyon og Yosemite gratis; ett kjøp låser opp resten\n• Game Center-ledertavler, offline, ingen reklame, ingen konto\n• Tilgjengelig på 70 språk",
+  "locales": [
+   "no"
+  ]
+ },
+ "fi": {
+  "name": "Trailmark: Kansallispuistot",
+  "subtitle": "Yhden viivan polkupulmat",
+  "promo": "Piirrä yksi polku jokaisen ruudun kautta, ohita kyltit järjestyksessä ja saavu lipulle. 16 kansallispuistoa, 80 polkua ja uusi päivän polku joka päivä.",
+  "keywords": "retkeily,polku,viiva,logiikka,aivot,pulma,päivittäin,offline,labyrintti,reitti,luonto,matka,kartta",
+  "description": "Piirrä yksi polku kartan jokaisen vapaan ruudun kautta. Ohita numeroidut kyltit järjestyksessä ja lopeta lipulle. Kivet, puut ja järvet ovat tiellä, ja myöhemmin tulee aitoja ja yksisuuntaisia siltoja.\n\nTrailmark vie sinut 16 amerikkalaiseen kansallispuistoon Yellowstonesta Hawaii Volcanoesiin. Jokaisella polulla on tasan yksi ratkaisu, ja vartija June kertoo puistosta matkan varrella.\n\n• 80 polkua helpoista lenkeistä huippureitteihin\n• Uusi päivän polku joka päivä, sama kaikille\n• Jopa kolme tähteä: suorita, ilman vihjeitä, alle ajan\n• Passileima jokaisesta suoritetusta puistosta\n• Yellowstone, Grand Canyon ja Yosemite ilmaisia; yksi osto avaa loput\n• Game Center -tulostaulut, offline, ei mainoksia, ei tiliä\n• Saatavilla 70 kielellä",
+  "locales": [
+   "fi"
+  ]
+ },
+ "pl": {
+  "name": "Trailmark: Parki narodowe",
+  "subtitle": "Łamigłówki szlaków jedną linią",
+  "promo": "Narysuj jeden szlak przez każde pole, mijaj znaki po kolei i dotrzyj do flagi. 16 parków narodowych, 80 szlaków i nowy szlak dnia codziennie.",
+  "keywords": "wędrówki,ścieżka,linia,logika,mózg,łamigłówka,codzienne,offline,labirynt,trasa,natura,podróż,mapa",
+  "description": "Narysuj jeden szlak przez każde wolne pole mapy. Mijaj ponumerowane znaki po kolei i zakończ przy fladze. Skały, drzewa i jeziora blokują drogę, a później dochodzą płoty i mosty jednokierunkowe.\n\nTrailmark zabiera cię do 16 amerykańskich parków narodowych, od Yellowstone po Hawaii Volcanoes. Każdy szlak ma dokładnie jedno rozwiązanie, a strażniczka June opowiada o parku po drodze.\n\n• 80 szlaków, od łatwych pętli po trasy na szczyt\n• Nowy szlak dnia codziennie, taki sam dla wszystkich\n• Do trzech gwiazdek: ukończ, bez podpowiedzi, poniżej czasu\n• Pieczątka w paszporcie za każdy ukończony park\n• Yellowstone, Wielki Kanion i Yosemite za darmo; jeden zakup odblokowuje resztę\n• Rankingi Game Center, offline, bez reklam, bez konta\n• Dostępne w 70 językach",
+  "locales": [
+   "pl"
+  ]
+ },
+ "cs": {
+  "name": "Trailmark: Národní parky",
+  "subtitle": "Hlavolamy stezek jedním tahem",
+  "promo": "Nakresli jednu stezku přes každé pole, projdi značky popořadě a dojdi k vlajce. 16 národních parků, 80 stezek a každý den nová denní stezka.",
+  "keywords": "turistika,cesta,čára,logika,mozek,hlavolam,denní,offline,bludiště,trasa,příroda,cestování,mapa",
+  "description": "Nakresli jedinou stezku přes každé volné pole mapy. Projdi očíslované značky popořadě a skonči u vlajky. Skály, stromy a jezera stojí v cestě, později přibudou ploty a jednosměrné mosty.\n\nTrailmark tě provede 16 americkými národními parky, od Yellowstonu po Hawaii Volcanoes. Každá stezka má právě jedno řešení a strážkyně June ti cestou vypráví o parku.\n\n• 80 stezek, od snadných okruhů po výstupy na vrchol\n• Každý den nová denní stezka, pro všechny stejná\n• Až tři hvězdy: dokonči, bez nápověd, pod časem\n• Razítko do pasu za každý dokončený park\n• Yellowstone, Grand Canyon a Yosemite zdarma; jeden nákup odemkne zbytek\n• Žebříčky Game Center, offline, bez reklam, bez účtu\n• Ve 70 jazycích",
+  "locales": [
+   "cs"
+  ]
+ },
+ "sk": {
+  "name": "Trailmark: Národné parky",
+  "subtitle": "Chodníkové hlavolamy na ťah",
+  "promo": "Nakresli jeden chodník cez každé pole, prejdi značky po poradí a dôjdi k vlajke. 16 národných parkov, 80 chodníkov a každý deň nový denný chodník.",
+  "keywords": "turistika,cesta,čiara,logika,mozog,hlavolam,denný,offline,bludisko,trasa,príroda,cestovanie,mapa",
+  "description": "Nakresli jediný chodník cez každé voľné pole mapy. Prejdi očíslované značky po poradí a skonči pri vlajke. Skaly, stromy a jazerá stoja v ceste, neskôr pribudnú ploty a jednosmerné mosty.\n\nTrailmark ťa prevedie 16 americkými národnými parkami, od Yellowstonu po Hawaii Volcanoes. Každý chodník má práve jedno riešenie a strážkyňa June ti cestou rozpráva o parku.\n\n• 80 chodníkov, od ľahkých okruhov po výstupy na vrchol\n• Každý deň nový denný chodník, pre všetkých rovnaký\n• Až tri hviezdy: dokonči, bez rád, pod časom\n• Pečiatka do pasu za každý dokončený park\n• Yellowstone, Grand Canyon a Yosemite zadarmo; jeden nákup odomkne zvyšok\n• Rebríčky Game Center, offline, bez reklám, bez účtu\n• V 70 jazykoch",
+  "locales": [
+   "sk"
+  ]
+ },
+ "sl": {
+  "name": "Trailmark: Narodni parki",
+  "subtitle": "Uganke poti v eni potezi",
+  "promo": "Nariši eno pot skozi vsako polje, pojdi mimo oznak po vrsti in pridi do zastave. 16 narodnih parkov, 80 poti in vsak dan nova dnevna pot.",
+  "keywords": "pohodništvo,pot,črta,logika,možgani,uganka,dnevno,offline,labirint,smer,narava,potovanje,zemljevid",
+  "description": "Nariši eno samo pot skozi vsako prosto polje zemljevida. Pojdi mimo oštevilčenih oznak po vrsti in končaj pri zastavi. Skale, drevesa in jezera so na poti, pozneje pridejo ograje in enosmerni mostovi.\n\nTrailmark te popelje skozi 16 ameriških narodnih parkov, od Yellowstona do Hawaii Volcanoes. Vsaka pot ima natanko eno rešitev, nadzornica June pa ti med potjo pripoveduje o parku.\n\n• 80 poti, od lahkih krogov do poti na vrh\n• Vsak dan nova dnevna pot, enaka za vse\n• Do tri zvezdice: dokončaj, brez namigov, pod časom\n• Žig v potni list za vsak dokončan park\n• Yellowstone, Grand Canyon in Yosemite brezplačno; en nakup odklene preostalo\n• Lestvice Game Center, brez povezave, brez oglasov, brez računa\n• Na voljo v 70 jezikih",
+  "locales": [
+   "sl-SI"
+  ]
+ },
+ "hr": {
+  "name": "Trailmark: Nacionalni parkovi",
+  "subtitle": "Zagonetke staza jednim potezom",
+  "promo": "Nacrtaj jednu stazu kroz svako polje, prođi oznake redom i stigni do zastave. 16 nacionalnih parkova, 80 staza i svaki dan nova dnevna staza.",
+  "keywords": "planinarenje,staza,linija,logika,mozak,zagonetka,dnevno,offline,labirint,ruta,priroda,karta",
+  "description": "Nacrtaj jednu jedinu stazu kroz svako slobodno polje karte. Prođi numerirane oznake redom i završi kod zastave. Stijene, drveće i jezera stoje na putu, a kasnije dolaze ograde i jednosmjerni mostovi.\n\nTrailmark te vodi kroz 16 američkih nacionalnih parkova, od Yellowstonea do Hawaii Volcanoesa. Svaka staza ima točno jedno rješenje, a rendžerica June usput priča o parku.\n\n• 80 staza, od laganih krugova do ruta na vrh\n• Svaki dan nova dnevna staza, ista za sve\n• Do tri zvjezdice: završi, bez savjeta, ispod vremena\n• Pečat u putovnici za svaki završeni park\n• Yellowstone, Grand Canyon i Yosemite besplatno; jedna kupnja otključava ostalo\n• Ljestvice Game Centera, izvan mreže, bez oglasa, bez računa\n• Dostupno na 70 jezika",
+  "locales": [
+   "hr"
+  ]
+ },
+ "hu": {
+  "name": "Trailmark: Nemzeti parkok",
+  "subtitle": "Egyvonalas ösvényrejtvények",
+  "promo": "Rajzolj egy ösvényt minden mezőn át, haladj el a táblák mellett sorban, és érj a zászlóhoz. 16 nemzeti park, 80 ösvény és minden nap új napi ösvény.",
+  "keywords": "túrázás,ösvény,vonal,logika,agy,rejtvény,napi,offline,labirintus,útvonal,természet,utazás,térkép",
+  "description": "Rajzolj egyetlen ösvényt a térkép minden szabad mezőjén át. Haladj el a számozott táblák mellett sorban, és a zászlónál érj célba. Sziklák, fák és tavak állják utadat, később kerítések és egyirányú hidak is jönnek.\n\nA Trailmark 16 amerikai nemzeti parkba visz el, Yellowstone-tól Hawaii Volcanoesig. Minden ösvénynek pontosan egy megoldása van, és June vadőr útközben mesél a parkról.\n\n• 80 ösvény, könnyű köröktől a csúcsútvonalakig\n• Minden nap új napi ösvény, mindenkinek ugyanaz\n• Akár három csillag: teljesítés, tipp nélkül, időn belül\n• Útlevélpecsét minden teljesített parkért\n• Yellowstone, Grand Canyon és Yosemite ingyenes; egy vásárlás feloldja a többit\n• Game Center-ranglisták, offline, reklám nélkül, fiók nélkül\n• 70 nyelven",
+  "locales": [
+   "hu"
+  ]
+ },
+ "ro": {
+  "name": "Trailmark: Parcuri naționale",
+  "subtitle": "Puzzle-uri cu trasee",
+  "promo": "Desenează un singur traseu prin fiecare pătrat, treci pe lângă indicatoare în ordine și ajungi la steag. 16 parcuri naționale, 80 de trasee și unul nou zilnic.",
+  "keywords": "drumeție,potecă,linie,logică,minte,puzzle,zilnic,offline,labirint,rută,natură,călătorie,hartă",
+  "description": "Desenează un singur traseu prin fiecare pătrat liber al hărții. Treci pe lângă indicatoarele numerotate în ordine și termină la steag. Stâncile, copacii și lacurile blochează drumul, iar mai târziu apar garduri și poduri cu sens unic.\n\nTrailmark te poartă prin 16 parcuri naționale americane, de la Yellowstone la Hawaii Volcanoes. Fiecare traseu are o singură soluție, iar rangerița June îți povestește despre parc pe drum.\n\n• 80 de trasee, de la bucle ușoare la rute spre vârf\n• Un traseu zilnic nou, același pentru toți\n• Până la trei stele: termină, fără indicii, sub timp\n• O ștampilă în pașaport pentru fiecare parc terminat\n• Yellowstone, Grand Canyon și Yosemite gratuite; o achiziție le deblochează pe celelalte\n• Clasamente Game Center, offline, fără reclame, fără cont\n• Disponibil în 70 de limbi",
+  "locales": [
+   "ro"
+  ]
+ },
+ "el": {
+  "name": "Trailmark: Εθνικά Πάρκα",
+  "subtitle": "Γρίφοι μονοπατιών μιας γραμμής",
+  "promo": "Σχεδίασε ένα μονοπάτι από κάθε τετράγωνο, πέρνα τις πινακίδες με τη σειρά και φτάσε στη σημαία. 16 εθνικά πάρκα, 80 μονοπάτια και ένα νέο κάθε μέρα.",
+  "keywords": "πεζοπορία,μονοπάτι,γραμμή,λογική,μυαλό,γρίφος,καθημερινό,offline,λαβύρινθος,διαδρομή,φύση,χάρτης",
+  "description": "Σχεδίασε ένα μόνο μονοπάτι που περνά από κάθε ελεύθερο τετράγωνο του χάρτη. Πέρνα τις αριθμημένες πινακίδες με τη σειρά και τελείωσε στη σημαία. Βράχοι, δέντρα και λίμνες κλείνουν τον δρόμο, και αργότερα έρχονται φράχτες και γέφυρες μονής κατεύθυνσης.\n\nΤο Trailmark σε ταξιδεύει σε 16 αμερικανικά εθνικά πάρκα, από το Γέλοουστοουν ως το Hawaii Volcanoes. Κάθε μονοπάτι έχει μία μόνο λύση και η δασοφύλακας Τζουν σου μιλά για το πάρκο στη διαδρομή.\n\n• 80 μονοπάτια, από εύκολους γύρους ως διαδρομές κορυφής\n• Ένα νέο καθημερινό μονοπάτι, ίδιο για όλους\n• Έως τρία αστέρια: ολοκλήρωση, χωρίς βοήθεια, κάτω από τον χρόνο\n• Μια σφραγίδα διαβατηρίου για κάθε πάρκο που τελειώνεις\n• Γέλοουστοουν, Γκραντ Κάνιον και Γιοσέμιτι δωρεάν· μία αγορά ξεκλειδώνει τα υπόλοιπα\n• Κατατάξεις Game Center, χωρίς σύνδεση, χωρίς διαφημίσεις, χωρίς λογαριασμό\n• Σε 70 γλώσσες",
+  "locales": [
+   "el"
+  ]
+ },
+ "ru": {
+  "name": "Trailmark: Нацпарки",
+  "subtitle": "Головоломки троп в одну линию",
+  "promo": "Проведите одну тропу через каждую клетку, пройдите знаки по порядку и дойдите до флага. 16 национальных парков, 80 троп и новая тропа каждый день.",
+  "keywords": "поход,тропа,линия,логика,мозг,головоломка,ежедневно,офлайн,лабиринт,маршрут,природа,карта",
+  "description": "Проведите одну тропу через каждую свободную клетку карты. Проходите пронумерованные знаки по порядку и закончите у флага. Скалы, деревья и озёра преграждают путь, а дальше появляются заборы и односторонние мосты.\n\nTrailmark проведёт вас по 16 национальным паркам США, от Йеллоустона до Гавайских вулканов. У каждой тропы ровно одно решение, а рейнджер Джун рассказывает о парке по пути.\n\n• 80 троп, от лёгких петель до маршрутов к вершине\n• Новая тропа дня каждый день, одна для всех\n• До трёх звёзд: пройти, без подсказок, быстрее времени\n• Штамп в паспорт за каждый пройденный парк\n• Йеллоустон, Гранд-Каньон и Йосемити бесплатно; одна покупка открывает остальное\n• Таблицы Game Center, офлайн, без рекламы, без аккаунта\n• На 70 языках",
+  "locales": [
+   "ru"
+  ]
+ },
+ "uk": {
+  "name": "Trailmark: Нацпарки",
+  "subtitle": "Головоломки стежок",
+  "promo": "Проведи одну стежку через кожну клітинку, пройди знаки по черзі й дійди до прапора. 16 національних парків, 80 стежок і нова стежка щодня.",
+  "keywords": "похід,стежка,лінія,логіка,мозок,головоломка,щодня,офлайн,лабіринт,маршрут,природа,подорож,мапа",
+  "description": "Проведи одну стежку через кожну вільну клітинку мапи. Проходь пронумеровані знаки по черзі й закінчи біля прапора. Скелі, дерева й озера заступають шлях, а далі з'являються паркани та односторонні мости.\n\nTrailmark проведе тебе 16 національними парками США, від Єллоустоуна до Гавайських вулканів. Кожна стежка має рівно один розв'язок, а рейнджерка Джун розповідає про парк дорогою.\n\n• 80 стежок, від легких петель до маршрутів на вершину\n• Нова стежка дня щодня, одна для всіх\n• До трьох зірок: пройти, без підказок, швидше за час\n• Печатка в паспорт за кожен пройдений парк\n• Єллоустоун, Гранд-Каньйон і Йосеміті безкоштовно; одна покупка відкриває решту\n• Таблиці Game Center, офлайн, без реклами, без акаунта\n• 70 мовами",
+  "locales": [
+   "uk"
+  ]
+ },
+ "ca": {
+  "name": "Trailmark: Parcs Nacionals",
+  "subtitle": "Trencaclosques de corriols",
+  "promo": "Dibuixa un sol corriol per cada casella, passa els senyals en ordre i arriba a la bandera. 16 parcs nacionals, 80 corriols i un de nou cada dia.",
+  "keywords": "excursionisme,camí,línia,lògica,ment,trencaclosques,diari,fora de línia,laberint,ruta,natura,mapa",
+  "description": "Dibuixa un únic corriol que passi per cada casella lliure del mapa. Passa els senyals numerats en ordre i acaba a la bandera. Roques, arbres i llacs barren el pas, i després arriben tanques i ponts d'un sol sentit.\n\nTrailmark et porta per 16 parcs nacionals dels EUA, de Yellowstone a Hawaii Volcanoes. Cada corriol té una sola solució i la guarda June t'explica coses del parc pel camí.\n\n• 80 corriols, de voltes fàcils a rutes de cim\n• Un corriol diari nou, igual per a tothom\n• Fins a tres estrelles: acabar, sense pistes, sota el temps\n• Un segell al passaport per cada parc completat\n• Yellowstone, Grand Canyon i Yosemite gratis; una compra desbloqueja la resta\n• Classificacions de Game Center, fora de línia, sense anuncis, sense compte\n• Disponible en 70 idiomes",
+  "locales": [
+   "ca"
+  ]
+ },
+ "ar": {
+  "name": "Trailmark: حدائق وطنية",
+  "subtitle": "ألغاز مسارات بخط واحد",
+  "promo": "ارسم مسارًا واحدًا يمر بكل مربع، واعبر اللافتات بالترتيب وصولًا إلى العلم. ‏16 حديقة وطنية و80 مسارًا ومسار يومي جديد كل يوم.",
+  "keywords": "مشي,مسار,خط,منطق,ذكاء,لغز,يومي,بدون إنترنت,متاهة,طريق,طبيعة,سفر,تخييم,خريطة",
+  "description": "ارسم مسارًا واحدًا يمر بكل مربع فارغ في الخريطة. اعبر اللافتات المرقمة بالترتيب وانتهِ عند العلم. الصخور والأشجار والبحيرات تسد الطريق، ولاحقًا تظهر أسوار وجسور باتجاه واحد.\n\nيأخذك Trailmark في جولة عبر 16 حديقة وطنية أمريكية، من يلوستون إلى براكين هاواي. لكل مسار حل واحد فقط، وتحكي لك الحارسة جون معلومات عن الحديقة في الطريق.\n\n• ‏80 مسارًا، من جولات سهلة إلى طرق القمم\n• مسار يومي جديد كل يوم، نفسه للجميع\n• حتى ثلاث نجوم: أكمل، بلا تلميحات، قبل الوقت\n• ختم جواز لكل حديقة تكملها\n• يلوستون والوادي الكبير ويوسمايت مجانية؛ شراء واحد يفتح الباقي\n• لوحات صدارة Game Center، بدون إنترنت، بلا إعلانات، بلا حساب\n• متوفر بـ70 لغة",
+  "locales": [
+   "ar-SA"
+  ]
+ },
+ "he": {
+  "name": "Trailmark: פארקים לאומיים",
+  "subtitle": "חידות שבילים בקו אחד",
+  "promo": "ציירו שביל אחד שעובר בכל משבצת, עברו בשלטים לפי הסדר והגיעו לדגל. 16 פארקים לאומיים, 80 שבילים ושביל יומי חדש בכל יום.",
+  "keywords": "טיול,שביל,קו,היגיון,מוח,חידה,יומי,אופליין,מבוך,מסלול,טבע,נסיעות,קמפינג,מפה",
+  "description": "ציירו שביל אחד שעובר בכל משבצת פנויה במפה. עברו בשלטים הממוספרים לפי הסדר וסיימו בדגל. סלעים, עצים ואגמים חוסמים את הדרך, ובהמשך מגיעות גדרות וגשרים חד-כיווניים.\n\nTrailmark לוקח אתכם ל-16 פארקים לאומיים בארצות הברית, מילוסטון ועד הרי הגעש של הוואי. לכל שביל יש פתרון אחד בלבד, והסיירת ג׳ון מספרת על הפארק בדרך.\n\n• 80 שבילים, מלולאות קלות ועד מסלולי פסגה\n• שביל יומי חדש בכל יום, זהה לכולם\n• עד שלושה כוכבים: לסיים, בלי רמזים, מתחת לזמן\n• חותמת בדרכון על כל פארק שהושלם\n• ילוסטון, הגרנד קניון ויוסמיטי בחינם; רכישה אחת פותחת את השאר\n• טבלאות Game Center, אופליין, בלי פרסומות, בלי חשבון\n• זמין ב-70 שפות",
+  "locales": [
+   "he"
+  ]
+ },
+ "ja": {
+  "name": "Trailmark: 国立公園",
+  "subtitle": "一筆書きトレイルパズル",
+  "promo": "すべてのマスを通る一本の道を描き、標識を順番に通って旗へ。16の国立公園、80のトレイル、毎日新しい今日のトレイル。",
+  "keywords": "ハイキング,一筆書き,道,ロジック,脳トレ,パズル,毎日,オフライン,迷路,ルート,自然,旅行,キャンプ,地図",
+  "description": "マップの空いているマスをすべて通る一本の道を描きましょう。番号の標識を順番に通り、旗でゴール。岩や木、湖が行く手をふさぎ、先へ進むと柵や一方通行の橋も登場します。\n\nTrailmarkはイエローストーンからハワイ火山まで、アメリカの16の国立公園を旅します。どのトレイルも答えはひとつ。レンジャーのジューンが公園の豆知識を教えてくれます。\n\n• かんたん周回から山頂ルートまで80トレイル\n• 毎日新しい今日のトレイル、全員共通\n• 最大3つ星：クリア、ヒントなし、タイム内\n• 公園をクリアするとパスポートにスタンプ\n• イエローストーン、グランドキャニオン、ヨセミテは無料。1回の購入で残りを解放\n• Game Centerランキング、オフライン、広告なし、アカウント不要\n• 70言語に対応",
+  "locales": [
+   "ja"
+  ]
+ },
+ "ko": {
+  "name": "Trailmark: 국립공원",
+  "subtitle": "한붓그리기 트레일 퍼즐",
+  "promo": "모든 칸을 지나는 길 하나를 그리고, 표지판을 순서대로 지나 깃발에 도착하세요. 국립공원 16곳, 트레일 80개, 매일 새로운 오늘의 트레일.",
+  "keywords": "하이킹,한붓그리기,길,논리,두뇌,퍼즐,매일,오프라인,미로,경로,자연,여행,캠핑,지도",
+  "description": "지도의 빈칸을 모두 지나는 길 하나를 그리세요. 번호 표지판을 순서대로 지나 깃발에서 끝내면 됩니다. 바위, 나무, 호수가 길을 막고, 뒤로 갈수록 울타리와 일방통행 다리가 나옵니다.\n\nTrailmark는 옐로스톤부터 하와이 화산까지 미국 국립공원 16곳을 여행합니다. 모든 트레일의 답은 하나뿐이고, 레인저 준이 공원 이야기를 들려줍니다.\n\n• 쉬운 순환로부터 정상 코스까지 트레일 80개\n• 매일 새로운 오늘의 트레일, 모두에게 같은 문제\n• 최대 별 3개: 완주, 힌트 없이, 시간 안에\n• 공원을 완주할 때마다 여권 도장\n• 옐로스톤, 그랜드캐니언, 요세미티 무료, 한 번 구매로 나머지 열기\n• Game Center 순위표, 오프라인, 광고 없음, 계정 없음\n• 70개 언어 지원",
+  "locales": [
+   "ko"
+  ]
+ },
+ "zh-Hans": {
+  "name": "Trailmark：国家公园",
+  "subtitle": "一笔画步道解谜",
+  "promo": "画出一条经过每个格子的步道，按顺序经过路标，抵达旗帜。16个国家公园、80条步道，每天都有新的每日步道。",
+  "keywords": "徒步,一笔画,路线,逻辑,烧脑,益智,每日,离线,迷宫,自然,旅行,露营,地图,休闲",
+  "description": "画出一条经过地图上每个空格的步道。按顺序经过数字路标，在旗帜处结束。岩石、树木和湖泊会挡路，后面还会出现栅栏和单向桥。\n\nTrailmark带你走遍美国16个国家公园，从黄石到夏威夷火山。每条步道只有唯一解，护林员琼会在路上给你讲公园的趣闻。\n\n• 80条步道，从轻松环线到登顶路线\n• 每天一条新的每日步道，所有人相同\n• 最多三颗星：完成、不用提示、在时间内\n• 每完成一个公园就获得护照印章\n• 黄石、大峡谷和优胜美地免费；一次购买解锁其余公园\n• Game Center排行榜，离线可玩，无广告，无需账号\n• 支持70种语言",
+  "locales": [
+   "zh-Hans"
+  ]
+ },
+ "zh-Hant": {
+  "name": "Trailmark：國家公園",
+  "subtitle": "一筆畫步道解謎",
+  "promo": "畫出一條經過每個格子的步道，依序經過路標，抵達旗幟。16座國家公園、80條步道，每天都有新的每日步道。",
+  "keywords": "健行,一筆畫,路線,邏輯,燒腦,益智,每日,離線,迷宮,自然,旅行,露營,地圖,休閒",
+  "description": "畫出一條經過地圖上每個空格的步道。依序經過數字路標，在旗幟處結束。岩石、樹木和湖泊會擋路，後面還會出現柵欄和單向橋。\n\nTrailmark帶你走遍美國16座國家公園，從黃石到夏威夷火山。每條步道只有唯一解，巡山員瓊會在路上告訴你公園的小知識。\n\n• 80條步道，從輕鬆環線到登頂路線\n• 每天一條新的每日步道，所有人相同\n• 最多三顆星：完成、不用提示、在時間內\n• 每完成一座公園就獲得護照印章\n• 黃石、大峽谷和優勝美地免費；一次購買解鎖其餘公園\n• Game Center排行榜，離線可玩，無廣告，無需帳號\n• 支援70種語言",
+  "locales": [
+   "zh-Hant"
+  ]
+ },
+ "th": {
+  "name": "Trailmark: อุทยานแห่งชาติ",
+  "subtitle": "ปริศนาเส้นทางลากเส้นเดียว",
+  "promo": "ลากเส้นทางเดียวผ่านทุกช่อง ผ่านป้ายตามลำดับแล้วไปถึงธง 16 อุทยานแห่งชาติ 80 เส้นทาง และเส้นทางใหม่ทุกวัน",
+  "keywords": "เดินป่า,เส้นทาง,ลากเส้น,ตรรกะ,ฝึกสมอง,ปริศนา,รายวัน,ออฟไลน์,เขาวงกต,ธรรมชาติ,ท่องเที่ยว,แผนที่",
+  "description": "ลากเส้นทางเดียวให้ผ่านทุกช่องว่างบนแผนที่ ผ่านป้ายตัวเลขตามลำดับแล้วจบที่ธง หิน ต้นไม้ และทะเลสาบขวางทาง และด่านหลังๆ จะมีรั้วและสะพานทางเดียว\n\nTrailmark พาคุณเที่ยว 16 อุทยานแห่งชาติของสหรัฐฯ ตั้งแต่เยลโลว์สโตนถึงภูเขาไฟฮาวาย ทุกเส้นทางมีคำตอบเดียว และเรนเจอร์จูนจะเล่าเรื่องอุทยานให้ฟังระหว่างทาง\n\n• 80 เส้นทาง ตั้งแต่วงง่ายถึงทางขึ้นยอด\n• เส้นทางประจำวันใหม่ทุกวัน เหมือนกันทุกคน\n• สูงสุดสามดาว: ผ่าน ไม่ใช้คำใบ้ ทันเวลา\n• ตราประทับพาสปอร์ตทุกอุทยานที่ผ่านครบ\n• เยลโลว์สโตน แกรนด์แคนยอน และโยเซมิตีฟรี ซื้อครั้งเดียวปลดล็อกที่เหลือ\n• กระดานผู้นำ Game Center เล่นออฟไลน์ ไม่มีโฆษณา ไม่ต้องมีบัญชี\n• รองรับ 70 ภาษา",
+  "locales": [
+   "th"
+  ]
+ },
+ "vi": {
+  "name": "Trailmark: Vườn Quốc gia",
+  "subtitle": "Giải đố đường mòn một nét",
+  "promo": "Vẽ một đường đi qua mọi ô, qua các biển báo theo thứ tự và đến lá cờ. 16 vườn quốc gia, 80 cung đường và một cung mới mỗi ngày.",
+  "keywords": "leo núi,đường mòn,một nét,logic,trí tuệ,giải đố,hằng ngày,ngoại tuyến,mê cung,thiên nhiên,bản đồ",
+  "description": "Vẽ một đường duy nhất đi qua mọi ô trống trên bản đồ. Đi qua các biển số theo thứ tự và kết thúc ở lá cờ. Đá, cây và hồ chặn lối, về sau còn có hàng rào và cầu một chiều.\n\nTrailmark đưa bạn qua 16 vườn quốc gia của Mỹ, từ Yellowstone đến núi lửa Hawaii. Mỗi cung đường chỉ có một lời giải, và kiểm lâm June kể chuyện về vườn trên đường đi.\n\n• 80 cung đường, từ vòng dễ đến lối lên đỉnh\n• Cung đường hằng ngày mới, giống nhau cho mọi người\n• Tối đa ba sao: hoàn thành, không gợi ý, kịp giờ\n• Con dấu hộ chiếu cho mỗi vườn hoàn thành\n• Yellowstone, Grand Canyon và Yosemite miễn phí; một lần mua mở khóa phần còn lại\n• Bảng xếp hạng Game Center, ngoại tuyến, không quảng cáo, không cần tài khoản\n• Có 70 ngôn ngữ",
+  "locales": [
+   "vi"
+  ]
+ },
+ "id": {
+  "name": "Trailmark: Taman Nasional",
+  "subtitle": "Teka-teki jalur satu garis",
+  "promo": "Gambar satu jalur melewati setiap kotak, lewati rambu secara berurutan, dan capai bendera. 16 taman nasional, 80 jalur, dan jalur baru setiap hari.",
+  "keywords": "mendaki,jalur,garis,logika,otak,teka-teki,harian,offline,labirin,rute,alam,wisata,peta",
+  "description": "Gambar satu jalur yang melewati setiap kotak kosong di peta. Lewati rambu bernomor secara berurutan dan selesai di bendera. Batu, pohon, dan danau menghalangi, lalu muncul pagar dan jembatan satu arah.\n\nTrailmark mengajakmu menjelajah 16 taman nasional Amerika, dari Yellowstone hingga Hawaii Volcanoes. Setiap jalur punya tepat satu solusi, dan Jagawana June bercerita tentang taman sepanjang jalan.\n\n• 80 jalur, dari putaran mudah hingga rute puncak\n• Jalur harian baru setiap hari, sama untuk semua\n• Hingga tiga bintang: selesai, tanpa petunjuk, di bawah waktu\n• Cap paspor untuk setiap taman yang selesai\n• Yellowstone, Grand Canyon, dan Yosemite gratis; satu pembelian membuka sisanya\n• Papan peringkat Game Center, offline, tanpa iklan, tanpa akun\n• Tersedia dalam 70 bahasa",
+  "locales": [
+   "id"
+  ]
+ },
+ "ms": {
+  "name": "Trailmark: Taman Negara",
+  "subtitle": "Teka-teki laluan satu garisan",
+  "promo": "Lukis satu laluan melalui setiap petak, lalui papan tanda mengikut tertib dan sampai ke bendera. 16 taman negara, 80 laluan dan laluan baharu setiap hari.",
+  "keywords": "mendaki,laluan,garisan,logik,minda,teka-teki,harian,luar talian,labirin,alam,pelancongan,peta",
+  "description": "Lukis satu laluan yang melalui setiap petak kosong pada peta. Lalui papan tanda bernombor mengikut tertib dan tamat di bendera. Batu, pokok dan tasik menghalang, kemudian datang pagar dan jambatan sehala.\n\nTrailmark membawa anda ke 16 taman negara Amerika, dari Yellowstone hingga Hawaii Volcanoes. Setiap laluan ada satu penyelesaian sahaja, dan Renjer June bercerita tentang taman sepanjang jalan.\n\n• 80 laluan, dari pusingan mudah hingga laluan puncak\n• Laluan harian baharu setiap hari, sama untuk semua\n• Sehingga tiga bintang: tamat, tanpa petunjuk, dalam masa\n• Cop pasport untuk setiap taman yang ditamatkan\n• Yellowstone, Grand Canyon dan Yosemite percuma; satu pembelian membuka selebihnya\n• Papan pendahulu Game Center, luar talian, tiada iklan, tiada akaun\n• Tersedia dalam 70 bahasa",
+  "locales": [
+   "ms"
+  ]
+ },
+ "hi": {
+  "name": "Trailmark: राष्ट्रीय उद्यान",
+  "subtitle": "एक लकीर वाली राह पहेलियाँ",
+  "promo": "हर खाने से गुज़रता एक रास्ता बनाओ, निशानों को क्रम से पार करो और झंडे तक पहुँचो। 16 राष्ट्रीय उद्यान, 80 रास्ते और हर दिन नया रास्ता।",
+  "keywords": "हाइकिंग,रास्ता,लकीर,तर्क,दिमाग,पहेली,रोज़ाना,ऑफ़लाइन,भूलभुलैया,प्रकृति,यात्रा,नक्शा",
+  "description": "नक्शे के हर खाली खाने से गुज़रता एक ही रास्ता बनाओ। अंक वाले निशानों को क्रम से पार करो और झंडे पर ख़त्म करो। चट्टानें, पेड़ और झीलें रास्ता रोकती हैं, और आगे बाड़ और एकतरफ़ा पुल आते हैं।\n\nTrailmark तुम्हें अमेरिका के 16 राष्ट्रीय उद्यानों में ले जाता है, येलोस्टोन से हवाई ज्वालामुखी तक। हर रास्ते का एक ही हल है, और रेंजर जून रास्ते में उद्यान की बातें बताती हैं।\n\n• आसान चक्कर से शिखर मार्ग तक 80 रास्ते\n• हर दिन नया दैनिक रास्ता, सबके लिए एक जैसा\n• तीन सितारे तक: पूरा करो, बिना संकेत, समय से पहले\n• हर पूरे उद्यान पर पासपोर्ट मुहर\n• येलोस्टोन, ग्रैंड कैन्यन और योसेमाइट मुफ़्त; एक ख़रीद से बाक़ी खुलते हैं\n• Game Center लीडरबोर्ड, ऑफ़लाइन, विज्ञापन नहीं, खाता नहीं\n• 70 भाषाओं में",
+  "locales": [
+   "hi"
+  ]
+ },
+ "bn": {
+  "name": "Trailmark: জাতীয় উদ্যান",
+  "subtitle": "এক রেখার পথ ধাঁধা",
+  "promo": "প্রতিটি ঘর দিয়ে একটি পথ আঁকো, চিহ্নগুলো ক্রমে পার হও আর পতাকায় পৌঁছাও। ১৬টি জাতীয় উদ্যান, ৮০টি পথ আর প্রতিদিন নতুন পথ।",
+  "keywords": "হাইকিং,পথ,রেখা,যুক্তি,মস্তিষ্ক,ধাঁধা,দৈনিক,অফলাইন,গোলকধাঁধা,প্রকৃতি,ভ্রমণ,মানচিত্র",
+  "description": "মানচিত্রের প্রতিটি খালি ঘর দিয়ে একটিমাত্র পথ আঁকো। নম্বর দেওয়া চিহ্নগুলো ক্রমে পার হয়ে পতাকায় শেষ করো। পাথর, গাছ আর হ্রদ পথ আটকায়, পরে আসে বেড়া আর একমুখী সেতু।\n\nTrailmark তোমাকে ইয়েলোস্টোন থেকে হাওয়াই আগ্নেয়গিরি পর্যন্ত আমেরিকার ১৬টি জাতীয় উদ্যানে নিয়ে যায়। প্রতিটি পথের সমাধান একটাই, আর রেঞ্জার জুন পথে উদ্যানের গল্প শোনায়।\n\n• সহজ চক্কর থেকে চূড়ার পথ পর্যন্ত ৮০টি পথ\n• প্রতিদিন নতুন দৈনিক পথ, সবার জন্য একই\n• তিন তারা পর্যন্ত: শেষ করো, সংকেত ছাড়া, সময়ের মধ্যে\n• প্রতিটি শেষ করা উদ্যানের পাসপোর্ট সিল\n• ইয়েলোস্টোন, গ্র্যান্ড ক্যানিয়ন ও ইয়োসেমিটি বিনামূল্যে; একবার কিনলেই বাকিগুলো খোলে\n• Game Center লিডারবোর্ড, অফলাইন, বিজ্ঞাপন নেই, অ্যাকাউন্ট নেই\n• ৭০টি ভাষায়",
+  "locales": [
+   "bn-BD"
+  ]
+ },
+ "mr": {
+  "name": "Trailmark: राष्ट्रीय उद्याने",
+  "subtitle": "एका रेषेची वाट कोडी",
+  "promo": "प्रत्येक चौकोनातून जाणारी एक वाट काढा, खुणा क्रमाने पार करा आणि झेंड्यापर्यंत पोहोचा. 16 राष्ट्रीय उद्याने, 80 मार्ग आणि रोज नवा मार्ग.",
+  "keywords": "भटकंती,वाट,रेषा,तर्क,मेंदू,कोडे,दैनिक,ऑफलाइन,भूलभुलैया,निसर्ग,प्रवास,नकाशा",
+  "description": "नकाशातील प्रत्येक मोकळ्या चौकोनातून जाणारी एकच वाट काढा. क्रमांकाच्या खुणा क्रमाने पार करा आणि झेंड्यापाशी संपवा. खडक, झाडे आणि तलाव वाट अडवतात, पुढे कुंपणे आणि एकदिशा पूलही येतात.\n\nTrailmark तुम्हाला यलोस्टोनपासून हवाई ज्वालामुखीपर्यंत अमेरिकेच्या 16 राष्ट्रीय उद्यानांत नेते. प्रत्येक मार्गाचे उत्तर एकच, आणि रेंजर जून वाटेत उद्यानाच्या गोष्टी सांगतात.\n\n• सोप्या फेरीपासून शिखर मार्गापर्यंत 80 मार्ग\n• रोज नवा दैनिक मार्ग, सर्वांसाठी सारखा\n• तीन तारे पर्यंत: पूर्ण करा, सूचनांशिवाय, वेळेत\n• प्रत्येक पूर्ण उद्यानासाठी पासपोर्ट शिक्का\n• यलोस्टोन, ग्रँड कॅन्यन आणि योसेमिटी मोफत; एक खरेदी बाकी उघडते\n• Game Center लीडरबोर्ड, ऑफलाइन, जाहिराती नाहीत, खाते नाही\n• 70 भाषांमध्ये",
+  "locales": [
+   "mr-IN"
+  ]
+ },
+ "ta": {
+  "name": "Trailmark: தேசியப் பூங்காக்கள்",
+  "subtitle": "ஒரு கோடு பாதைப் புதிர்கள்",
+  "promo": "ஒவ்வொரு கட்டத்தையும் கடக்கும் ஒரே பாதையை வரையுங்கள், குறிகளை வரிசையாகக் கடந்து கொடியை அடையுங்கள். 16 பூங்காக்கள், 80 பாதைகள், தினம் புதிய பாதை.",
+  "keywords": "மலையேற்றம்,பாதை,கோடு,தர்க்கம்,மூளை,புதிர்,தினசரி,ஆஃப்லைன்,பிரமை,இயற்கை,பயணம்,வரைபடம்",
+  "description": "வரைபடத்தின் ஒவ்வொரு காலி கட்டத்தையும் கடக்கும் ஒரே பாதையை வரையுங்கள். எண் குறிகளை வரிசையாகக் கடந்து கொடியில் முடியுங்கள். பாறைகள், மரங்கள், ஏரிகள் வழியை மறைக்கும்; பின்னர் வேலிகளும் ஒருவழிப் பாலங்களும் வரும்.\n\nTrailmark உங்களை யெல்லோஸ்டோன் முதல் ஹவாய் எரிமலைகள் வரை அமெரிக்காவின் 16 தேசியப் பூங்காக்களுக்கு அழைத்துச் செல்கிறது. ஒவ்வொரு பாதைக்கும் ஒரே தீர்வு; ரேஞ்சர் ஜூன் வழியில் பூங்கா பற்றிச் சொல்வார்.\n\n• எளிய சுற்று முதல் சிகரப் பாதை வரை 80 பாதைகள்\n• தினமும் புதிய பாதை, அனைவருக்கும் ஒன்றே\n• மூன்று நட்சத்திரம் வரை: முடி, குறிப்பின்றி, நேரத்துக்குள்\n• முடித்த ஒவ்வொரு பூங்காவுக்கும் கடவுச்சீட்டு முத்திரை\n• யெல்லோஸ்டோன், கிராண்ட் கேன்யன், யோசெமிட்டி இலவசம்; ஒருமுறை வாங்கினால் மீதி திறக்கும்\n• Game Center தரவரிசை, ஆஃப்லைன், விளம்பரமில்லை, கணக்கில்லை\n• 70 மொழிகளில்",
+  "locales": [
+   "ta-IN"
+  ]
+ },
+ "te": {
+  "name": "Trailmark: జాతీయ ఉద్యానవనాలు",
+  "subtitle": "ఒక గీత దారి పజిల్స్",
+  "promo": "ప్రతి గడి గుండా ఒకే దారి గీయండి, గుర్తులను వరుసగా దాటి జెండా చేరండి. 16 జాతీయ ఉద్యానవనాలు, 80 దారులు, రోజూ కొత్త దారి.",
+  "keywords": "ట్రెక్కింగ్,దారి,గీత,తర్కం,మెదడు,పజిల్,రోజువారీ,ఆఫ్‌లైన్,చిక్కుదారి,ప్రకృతి,ప్రయాణం,పటం",
+  "description": "పటంలోని ప్రతి ఖాళీ గడి గుండా ఒకే దారి గీయండి. సంఖ్యల గుర్తులను వరుసగా దాటి జెండా వద్ద ముగించండి. రాళ్ళు, చెట్లు, సరస్సులు దారి అడ్డుకుంటాయి; తర్వాత కంచెలు, ఒకవైపు వంతెనలు వస్తాయి.\n\nTrailmark మిమ్మల్ని ఎల్లోస్టోన్ నుంచి హవాయి అగ్నిపర్వతాల వరకు అమెరికాలోని 16 జాతీయ ఉద్యానవనాలకు తీసుకెళ్తుంది. ప్రతి దారికి ఒకే జవాబు; రేంజర్ జూన్ దారిలో ఉద్యానవన విశేషాలు చెబుతారు.\n\n• సులభ చుట్టు నుంచి శిఖర మార్గం వరకు 80 దారులు\n• రోజూ కొత్త దారి, అందరికీ ఒకటే\n• మూడు నక్షత్రాల వరకు: పూర్తి చేయి, సూచన లేకుండా, సమయంలో\n• పూర్తి చేసిన ప్రతి ఉద్యానవనానికి పాస్‌పోర్ట్ ముద్ర\n• ఎల్లోస్టోన్, గ్రాండ్ కాన్యన్, యోసెమిటీ ఉచితం; ఒక్క కొనుగోలుతో మిగతావి\n• Game Center లీడర్‌బోర్డ్‌లు, ఆఫ్‌లైన్, ప్రకటనలు లేవు, ఖాతా లేదు\n• 70 భాషల్లో",
+  "locales": [
+   "te-IN"
+  ]
+ },
+ "gu": {
+  "name": "Trailmark: રાષ્ટ્રીય ઉદ્યાનો",
+  "subtitle": "એક લીટીના માર્ગ કોયડા",
+  "promo": "દરેક ખાનામાંથી પસાર થતો એક માર્ગ દોરો, ચિહ્નો ક્રમમાં પાર કરો અને ધ્વજ સુધી પહોંચો. 16 રાષ્ટ્રીય ઉદ્યાનો, 80 માર્ગ અને રોજ નવો માર્ગ.",
+  "keywords": "હાઇકિંગ,માર્ગ,લીટી,તર્ક,મગજ,કોયડો,દૈનિક,ઑફલાઇન,ભુલભુલામણી,પ્રકૃતિ,પ્રવાસ,નકશો",
+  "description": "નકશાના દરેક ખાલી ખાનામાંથી પસાર થતો એક જ માર્ગ દોરો. નંબરવાળા ચિહ્નો ક્રમમાં પાર કરો અને ધ્વજ પર પૂરું કરો. ખડકો, વૃક્ષો અને તળાવો રસ્તો રોકે છે; પછી વાડ અને એકતરફી પુલ આવે છે.\n\nTrailmark તમને યેલોસ્ટોનથી હવાઈ જ્વાળામુખી સુધી અમેરિકાના 16 રાષ્ટ્રીય ઉદ્યાનોમાં લઈ જાય છે. દરેક માર્ગનો એક જ ઉકેલ છે, અને રેન્જર જૂન રસ્તામાં ઉદ્યાનની વાતો કહે છે.\n\n• સરળ ચક્કરથી શિખર માર્ગ સુધી 80 માર્ગ\n• રોજ નવો દૈનિક માર્ગ, સૌ માટે સરખો\n• ત્રણ તારા સુધી: પૂરું કરો, સંકેત વિના, સમયમાં\n• દરેક પૂરા ઉદ્યાન માટે પાસપોર્ટ મહોર\n• યેલોસ્ટોન, ગ્રાન્ડ કેન્યન અને યોસેમાઇટ મફત; એક ખરીદીથી બાકીના ખુલે\n• Game Center લીડરબોર્ડ, ઑફલાઇન, જાહેરાત નહીં, ખાતું નહીં\n• 70 ભાષાઓમાં",
+  "locales": [
+   "gu-IN"
+  ]
+ },
+ "kn": {
+  "name": "Trailmark: ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನಗಳು",
+  "subtitle": "ಒಂದು ಗೆರೆಯ ಹಾದಿ ಒಗಟುಗಳು",
+  "promo": "ಪ್ರತಿ ಚೌಕದ ಮೂಲಕ ಒಂದೇ ಹಾದಿ ಬರೆಯಿರಿ, ಫಲಕಗಳನ್ನು ಕ್ರಮವಾಗಿ ದಾಟಿ ಧ್ವಜ ತಲುಪಿ. 16 ಉದ್ಯಾನಗಳು, 80 ಹಾದಿಗಳು, ಪ್ರತಿದಿನ ಹೊಸ ಹಾದಿ.",
+  "keywords": "ಚಾರಣ,ಹಾದಿ,ಗೆರೆ,ತರ್ಕ,ಮೆದುಳು,ಒಗಟು,ದೈನಂದಿನ,ಆಫ್‌ಲೈನ್,ಜಟಿಲ,ಪ್ರಕೃತಿ,ಪ್ರವಾಸ,ನಕ್ಷೆ",
+  "description": "ನಕ್ಷೆಯ ಪ್ರತಿ ಖಾಲಿ ಚೌಕದ ಮೂಲಕ ಒಂದೇ ಹಾದಿ ಬರೆಯಿರಿ. ಸಂಖ್ಯೆಯ ಫಲಕಗಳನ್ನು ಕ್ರಮವಾಗಿ ದಾಟಿ ಧ್ವಜದಲ್ಲಿ ಮುಗಿಸಿ. ಬಂಡೆ, ಮರ, ಸರೋವರಗಳು ದಾರಿ ತಡೆಯುತ್ತವೆ; ನಂತರ ಬೇಲಿಗಳು ಮತ್ತು ಏಕಮುಖ ಸೇತುವೆಗಳು ಬರುತ್ತವೆ.\n\nTrailmark ನಿಮ್ಮನ್ನು ಯೆಲ್ಲೋಸ್ಟೋನ್‌ನಿಂದ ಹವಾಯಿ ಜ್ವಾಲಾಮುಖಿಗಳವರೆಗೆ ಅಮೆರಿಕದ 16 ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನಗಳಿಗೆ ಕರೆದೊಯ್ಯುತ್ತದೆ. ಪ್ರತಿ ಹಾದಿಗೆ ಒಂದೇ ಉತ್ತರ; ರೇಂಜರ್ ಜೂನ್ ದಾರಿಯಲ್ಲಿ ಉದ್ಯಾನದ ವಿಷಯ ಹೇಳುತ್ತಾರೆ.\n\n• ಸುಲಭ ಸುತ್ತಿನಿಂದ ಶಿಖರ ಮಾರ್ಗದವರೆಗೆ 80 ಹಾದಿಗಳು\n• ಪ್ರತಿದಿನ ಹೊಸ ದೈನಂದಿನ ಹಾದಿ, ಎಲ್ಲರಿಗೂ ಒಂದೇ\n• ಮೂರು ನಕ್ಷತ್ರಗಳವರೆಗೆ: ಮುಗಿಸಿ, ಸುಳಿವಿಲ್ಲದೆ, ಸಮಯದೊಳಗೆ\n• ಮುಗಿಸಿದ ಪ್ರತಿ ಉದ್ಯಾನಕ್ಕೆ ಪಾಸ್‌ಪೋರ್ಟ್ ಮುದ್ರೆ\n• ಯೆಲ್ಲೋಸ್ಟೋನ್, ಗ್ರ್ಯಾಂಡ್ ಕ್ಯಾನ್ಯನ್, ಯೊಸೆಮಿಟಿ ಉಚಿತ; ಒಂದು ಖರೀದಿಯಿಂದ ಉಳಿದವು\n• Game Center ಲೀಡರ್‌ಬೋರ್ಡ್, ಆಫ್‌ಲೈನ್, ಜಾಹೀರಾತಿಲ್ಲ, ಖಾತೆಯಿಲ್ಲ\n• 70 ಭಾಷೆಗಳಲ್ಲಿ",
+  "locales": [
+   "kn-IN"
+  ]
+ },
+ "ml": {
+  "name": "Trailmark: ദേശീയോദ്യാനങ്ങൾ",
+  "subtitle": "ഒറ്റവര പാത പസിലുകൾ",
+  "promo": "ഓരോ കളത്തിലൂടെയും ഒരേ പാത വരയ്ക്കൂ, അടയാളങ്ങൾ ക്രമത്തിൽ കടന്ന് കൊടിയിലെത്തൂ. 16 ഉദ്യാനങ്ങൾ, 80 പാതകൾ, ദിവസവും പുതിയ പാത.",
+  "keywords": "ട്രെക്കിംഗ്,പാത,വര,യുക്തി,ബുദ്ധി,പസിൽ,ദിവസേന,ഓഫ്‌ലൈൻ,മേസ്,പ്രകൃതി,യാത്ര,ഭൂപടം",
+  "description": "ഭൂപടത്തിലെ ഓരോ ഒഴിഞ്ഞ കളത്തിലൂടെയും ഒരേയൊരു പാത വരയ്ക്കൂ. നമ്പർ അടയാളങ്ങൾ ക്രമത്തിൽ കടന്ന് കൊടിയിൽ അവസാനിപ്പിക്കൂ. പാറ, മരം, തടാകം വഴി തടയും; പിന്നീട് വേലികളും ഒരുവഴി പാലങ്ങളും വരും.\n\nTrailmark നിങ്ങളെ യെല്ലോസ്റ്റോൺ മുതൽ ഹവായ് അഗ്നിപർവതങ്ങൾ വരെ അമേരിക്കയിലെ 16 ദേശീയോദ്യാനങ്ങളിലേക്ക് കൊണ്ടുപോകുന്നു. ഓരോ പാതയ്ക്കും ഒരേ ഉത്തരം; റേഞ്ചർ ജൂൺ വഴിയിൽ ഉദ്യാന വിശേഷങ്ങൾ പറയും.\n\n• എളുപ്പ ചുറ്റ് മുതൽ കൊടുമുടി വഴി വരെ 80 പാതകൾ\n• ദിവസവും പുതിയ പാത, എല്ലാവർക്കും ഒന്ന്\n• മൂന്ന് നക്ഷത്രം വരെ: പൂർത്തിയാക്കൂ, സൂചനയില്ലാതെ, സമയത്തിനുള്ളിൽ\n• പൂർത്തിയാക്കിയ ഓരോ ഉദ്യാനത്തിനും പാസ്‌പോർട്ട് മുദ്ര\n• യെല്ലോസ്റ്റോൺ, ഗ്രാൻഡ് കാന്യൻ, യോസെമിറ്റി സൗജന്യം; ഒറ്റ വാങ്ങലിൽ ബാക്കി\n• Game Center ലീഡർബോർഡ്, ഓഫ്‌ലൈൻ, പരസ്യമില്ല, അക്കൗണ്ടില്ല\n• 70 ഭാഷകളിൽ",
+  "locales": [
+   "ml-IN"
+  ]
+ },
+ "pa": {
+  "name": "Trailmark: ਰਾਸ਼ਟਰੀ ਪਾਰਕ",
+  "subtitle": "ਇੱਕ ਲਕੀਰ ਵਾਲੀਆਂ ਰਾਹ ਬੁਝਾਰਤਾਂ",
+  "promo": "ਹਰ ਖਾਨੇ ਵਿੱਚੋਂ ਲੰਘਦਾ ਇੱਕ ਰਾਹ ਬਣਾਓ, ਨਿਸ਼ਾਨ ਕ੍ਰਮ ਨਾਲ ਪਾਰ ਕਰੋ ਅਤੇ ਝੰਡੇ ਤੱਕ ਪਹੁੰਚੋ। 16 ਰਾਸ਼ਟਰੀ ਪਾਰਕ, 80 ਰਾਹ ਅਤੇ ਹਰ ਦਿਨ ਨਵਾਂ ਰਾਹ।",
+  "keywords": "ਹਾਈਕਿੰਗ,ਰਾਹ,ਲਕੀਰ,ਤਰਕ,ਦਿਮਾਗ,ਬੁਝਾਰਤ,ਰੋਜ਼ਾਨਾ,ਆਫ਼ਲਾਈਨ,ਭੁਲੇਖਾ,ਕੁਦਰਤ,ਯਾਤਰਾ,ਨਕਸ਼ਾ",
+  "description": "ਨਕਸ਼ੇ ਦੇ ਹਰ ਖਾਲੀ ਖਾਨੇ ਵਿੱਚੋਂ ਲੰਘਦਾ ਇੱਕੋ ਰਾਹ ਬਣਾਓ। ਅੰਕਾਂ ਵਾਲੇ ਨਿਸ਼ਾਨ ਕ੍ਰਮ ਨਾਲ ਪਾਰ ਕਰੋ ਅਤੇ ਝੰਡੇ 'ਤੇ ਖਤਮ ਕਰੋ। ਚੱਟਾਨਾਂ, ਰੁੱਖ ਅਤੇ ਝੀਲਾਂ ਰਾਹ ਰੋਕਦੀਆਂ ਹਨ; ਅੱਗੇ ਵਾੜਾਂ ਅਤੇ ਇੱਕ-ਪਾਸੜ ਪੁਲ ਆਉਂਦੇ ਹਨ।\n\nTrailmark ਤੁਹਾਨੂੰ ਯੈਲੋਸਟੋਨ ਤੋਂ ਹਵਾਈ ਜਵਾਲਾਮੁਖੀ ਤੱਕ ਅਮਰੀਕਾ ਦੇ 16 ਰਾਸ਼ਟਰੀ ਪਾਰਕਾਂ ਵਿੱਚ ਲੈ ਜਾਂਦਾ ਹੈ। ਹਰ ਰਾਹ ਦਾ ਇੱਕੋ ਹੱਲ ਹੈ, ਅਤੇ ਰੇਂਜਰ ਜੂਨ ਰਾਹ ਵਿੱਚ ਪਾਰਕ ਦੀਆਂ ਗੱਲਾਂ ਦੱਸਦੀ ਹੈ।\n\n• ਸੌਖੇ ਚੱਕਰ ਤੋਂ ਚੋਟੀ ਦੇ ਰਾਹ ਤੱਕ 80 ਰਾਹ\n• ਹਰ ਦਿਨ ਨਵਾਂ ਰੋਜ਼ਾਨਾ ਰਾਹ, ਸਭ ਲਈ ਇੱਕੋ\n• ਤਿੰਨ ਤਾਰਿਆਂ ਤੱਕ: ਪੂਰਾ ਕਰੋ, ਸੰਕੇਤ ਬਿਨਾਂ, ਸਮੇਂ ਵਿੱਚ\n• ਹਰ ਪੂਰੇ ਪਾਰਕ ਲਈ ਪਾਸਪੋਰਟ ਮੋਹਰ\n• ਯੈਲੋਸਟੋਨ, ਗ੍ਰੈਂਡ ਕੈਨਿਯਨ ਅਤੇ ਯੋਸੇਮਾਈਟ ਮੁਫ਼ਤ; ਇੱਕ ਖਰੀਦ ਨਾਲ ਬਾਕੀ ਖੁੱਲ੍ਹਦੇ\n• Game Center ਲੀਡਰਬੋਰਡ, ਆਫ਼ਲਾਈਨ, ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ, ਖਾਤਾ ਨਹੀਂ\n• 70 ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ",
+  "locales": [
+   "pa-IN"
+  ]
+ },
+ "ur": {
+  "name": "Trailmark: قومی پارک",
+  "subtitle": "ایک لکیر والی راہ پہیلیاں",
+  "promo": "ہر خانے سے گزرتا ایک راستہ بنائیں، نشانات ترتیب سے پار کریں اور جھنڈے تک پہنچیں۔ 16 قومی پارک، 80 راستے اور ہر دن نیا راستہ۔",
+  "keywords": "ہائیکنگ,راستہ,لکیر,منطق,دماغ,پہیلی,روزانہ,آف لائن,بھول بھلیاں,فطرت,سفر,نقشہ",
+  "description": "نقشے کے ہر خالی خانے سے گزرتا ایک ہی راستہ بنائیں۔ نمبر والے نشانات ترتیب سے پار کریں اور جھنڈے پر ختم کریں۔ چٹانیں، درخت اور جھیلیں راستہ روکتی ہیں، آگے باڑیں اور یک طرفہ پل آتے ہیں۔\n\nTrailmark آپ کو ییلو اسٹون سے ہوائی کے آتش فشاں تک امریکہ کے 16 قومی پارکوں میں لے جاتا ہے۔ ہر راستے کا ایک ہی حل ہے، اور رینجر جون راستے میں پارک کی باتیں بتاتی ہیں۔\n\n• آسان چکر سے چوٹی کی راہ تک 80 راستے\n• ہر دن نیا روزانہ راستہ، سب کے لیے ایک\n• تین ستاروں تک: مکمل کریں، بغیر اشارے، وقت کے اندر\n• ہر مکمل پارک پر پاسپورٹ مہر\n• ییلو اسٹون، گرینڈ کینین اور یوسمائٹ مفت؛ ایک خریداری سے باقی کھلتے ہیں\n• Game Center لیڈر بورڈ، آف لائن، اشتہارات نہیں، اکاؤنٹ نہیں\n• 70 زبانوں میں",
+  "locales": [
+   "ur-PK"
+  ]
+ }
+}
