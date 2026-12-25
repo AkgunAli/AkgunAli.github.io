@@ -1,6 +1,6 @@
 {
   "$comment": "OTOMATİK ÜRETİLİR — elle düzenlemeyin. scripts/build.mjs --sync tarafından App Store'dan çekilir. Kısa açıklama/isim değişiklikleri için data/appstore.json içindeki overrides alanını kullanın.",
-  "syncedAt": "2026-12-24T11:28:53.668Z",
+  "syncedAt": "2026-12-25T11:31:22.468Z",
   "developer": {
     "id": 1672967762,
     "name": "Ali Akgun",
@@ -30,8 +30,8 @@
         "genre": "Games",
         "description": "CodingTech ‘Anlat Bul- Çocuklar İçin Tabu’ uygulaması, eğlenceli ve eğitici oyunlarıyla çocuklara kelimeleri öğrenme. ve keşfetme fırsatı sunuyor .\n \nCodingTech Bilişim’den çocukların çok seveceği, anne babaların çok faydalı bulacağı bir oyun daha: Anlat Bul- Çocuklar İçin Tabu!"
       },
-      "rating": 5,
-      "ratingCount": 4
+      "rating": 4.4,
+      "ratingCount": 5
     },
     {
       "id": 6769936058,
@@ -138,32 +138,6 @@
       "ratingCount": 7
     },
     {
-      "id": 6845233960,
-      "url": "https://apps.apple.com/app/id6845233960",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/9c/54/a19c541f-ba3e-f618-266c-514f940a5025/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-12-09T23:42:01Z",
-      "updated": "2026-12-09T23:42:01Z",
-      "version": "1.0",
-      "price": 0,
-      "tr": {
-        "name": "Topple: Roll the Block",
-        "genre": "Games",
-        "description": "Topple is a calm logic puzzle about one tall block. Swipe and it tips over its edge: standing, lying, standing again. Roll it across floating tiles and drop it into the hole, but only standing up. Roll over the edge and it falls; the level simply starts again.\n\nCracked tiles break under a standing block, round switches bring in bridges and cross switches work only when you stand on them. Every level has a shortest way: find it for three stars, ask for a hint when you are stuck, and come back every day for a new puzzle that everyone plays.\n\n• Swipe to roll: learn it in a minute\n• Cracked tiles, switches and bridges\n• 120 levels and a daily puzzle for everyone\n• Eight looks: temple, ice, neon, toy, zen, space, candy, lava\n• Leaderboards for today and all time, no account\n• Undo, hints, no ads, 70 languages"
-      },
-      "en": {
-        "name": "Topple: Roll the Block",
-        "genre": "Games",
-        "description": "Topple is a calm logic puzzle about one tall block. Swipe and it tips over its edge: standing, lying, standing again. Roll it across floating tiles and drop it into the hole, but only standing up. Roll over the edge and it falls; the level simply starts again.\n\nCracked tiles break under a standing block, round switches bring in bridges and cross switches work only when you stand on them. Every level has a shortest way: find it for three stars, ask for a hint when you are stuck, and come back every day for a new puzzle that everyone plays.\n\n• Swipe to roll: learn it in a minute\n• Cracked tiles, switches and bridges\n• 120 levels and a daily puzzle for everyone\n• Eight looks: temple, ice, neon, toy, zen, space, candy, lava\n• Leaderboards for today and all time, no account\n• Undo, hints, no ads, 70 languages"
-      },
-      "de": {
-        "name": "Topple: Roll the Block",
-        "genre": "Games",
-        "description": "Topple ist ein ruhiges Logikrätsel um einen hohen Block. Wische, und er kippt über seine Kante: stehend, liegend, wieder stehend. Roll ihn über schwebende Platten und lass ihn ins Loch fallen, aber nur stehend. Rollt er über den Rand, fällt er; das Level beginnt einfach neu.\n\nRissige Platten brechen unter einem stehenden Block, runde Schalter holen Brücken herbei und Kreuzschalter wirken nur, wenn du darauf stehst. Jedes Level hat einen kürzesten Weg: Finde ihn für drei Sterne, hol dir einen Tipp, wenn du feststeckst, und komm jeden Tag für ein neues Rätsel wieder, das alle spielen.\n\n• Wischen zum Rollen: in einer Minute gelernt\n• Rissige Platten, Schalter und Brücken\n• 120 Level und ein Tagesrätsel für alle\n• Acht Looks: Tempel, Eis, Neon, Spielzeug, Zen, Weltall, Süßes, Lava\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Rückgängig, Tipps, keine Werbung, 70 Sprachen"
-      },
-      "rating": null,
-      "ratingCount": 0
-    },
-    {
       "id": 6759307332,
       "url": "https://apps.apple.com/app/id6759307332",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/c1/8d/b2c18df2-24d5-0092-64db-354718108b0e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
@@ -188,6 +162,32 @@
       },
       "rating": 5,
       "ratingCount": 2
+    },
+    {
+      "id": 6845233960,
+      "url": "https://apps.apple.com/app/id6845233960",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/9c/54/a19c541f-ba3e-f618-266c-514f940a5025/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-12-09T23:42:01Z",
+      "updated": "2026-12-09T23:42:01Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Topple: Roll the Block",
+        "genre": "Games",
+        "description": "Topple is a calm logic puzzle about one tall block. Swipe and it tips over its edge: standing, lying, standing again. Roll it across floating tiles and drop it into the hole, but only standing up. Roll over the edge and it falls; the level simply starts again.\n\nCracked tiles break under a standing block, round switches bring in bridges and cross switches work only when you stand on them. Every level has a shortest way: find it for three stars, ask for a hint when you are stuck, and come back every day for a new puzzle that everyone plays.\n\n• Swipe to roll: learn it in a minute\n• Cracked tiles, switches and bridges\n• 120 levels and a daily puzzle for everyone\n• Eight looks: temple, ice, neon, toy, zen, space, candy, lava\n• Leaderboards for today and all time, no account\n• Undo, hints, no ads, 70 languages"
+      },
+      "en": {
+        "name": "Topple: Roll the Block",
+        "genre": "Games",
+        "description": "Topple is a calm logic puzzle about one tall block. Swipe and it tips over its edge: standing, lying, standing again. Roll it across floating tiles and drop it into the hole, but only standing up. Roll over the edge and it falls; the level simply starts again.\n\nCracked tiles break under a standing block, round switches bring in bridges and cross switches work only when you stand on them. Every level has a shortest way: find it for three stars, ask for a hint when you are stuck, and come back every day for a new puzzle that everyone plays.\n\n• Swipe to roll: learn it in a minute\n• Cracked tiles, switches and bridges\n• 120 levels and a daily puzzle for everyone\n• Eight looks: temple, ice, neon, toy, zen, space, candy, lava\n• Leaderboards for today and all time, no account\n• Undo, hints, no ads, 70 languages"
+      },
+      "de": {
+        "name": "Topple: Roll the Block",
+        "genre": "Games",
+        "description": "Topple ist ein ruhiges Logikrätsel um einen hohen Block. Wische, und er kippt über seine Kante: stehend, liegend, wieder stehend. Roll ihn über schwebende Platten und lass ihn ins Loch fallen, aber nur stehend. Rollt er über den Rand, fällt er; das Level beginnt einfach neu.\n\nRissige Platten brechen unter einem stehenden Block, runde Schalter holen Brücken herbei und Kreuzschalter wirken nur, wenn du darauf stehst. Jedes Level hat einen kürzesten Weg: Finde ihn für drei Sterne, hol dir einen Tipp, wenn du feststeckst, und komm jeden Tag für ein neues Rätsel wieder, das alle spielen.\n\n• Wischen zum Rollen: in einer Minute gelernt\n• Rissige Platten, Schalter und Brücken\n• 120 Level und ein Tagesrätsel für alle\n• Acht Looks: Tempel, Eis, Neon, Spielzeug, Zen, Weltall, Süßes, Lava\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Rückgängig, Tipps, keine Werbung, 70 Sprachen"
+      },
+      "rating": null,
+      "ratingCount": 0
     },
     {
       "id": 6836943130,
@@ -426,20 +426,20 @@
     {
       "id": 6849704280,
       "url": "https://apps.apple.com/app/id6849704280",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/86/88/108688f8-7448-1c78-a42a-d3ece325b604/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/48/a6/9c48a6bc-beae-6e9b-8c8a-2623ce7fe039/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
       "released": "2026-12-21T08:00:00Z",
       "updated": "2026-12-23T18:01:41Z",
-      "version": "1.0",
+      "version": "1.1",
       "price": 0,
       "tr": {
         "name": "Maple Hollow: Cozy Mystery",
         "genre": "Games",
-        "description": "Something has gone missing in Maple Hollow again.\n\nThe blue-ribbon pie vanished from the county fair. The diner's tip jar is empty. Somebody painted Gus's prize cow with purple polka dots. Everyone who was there has a story: where they were at three o'clock, what they saw in the rain, who they'd vouch for. Not all of them are telling the truth.\n\nMaple Hollow is a cozy logic mystery. Honest folks always tell the truth. The thief always lies, and a couple of friends lie too, to cover for someone. Your job: work out who is honest, who is lying, and who did it.\n\nHOW IT WORKS\n• You start with one honest witness and their statement.\n• Stamp a townsperson HONEST or LIAR once the testimony proves it, and their own statement opens up.\n• Catch a liar and flip their words: the opposite of what they said is true.\n• Every face is evidence. Hats, glasses, beards and aprons all count, and each row of the board is a place in town.\n• When the testimony proves who did it, accuse the thief and close the case.\n\nNO GUESSING\nEvery case is built by the game and checked to have exactly one answer that you can reach by logic alone. Guessing is blocked, so every stamp is a small \"aha!\".\n\nA NEW MYSTERY EVERY DAY\n• Daily case: the same case for everyone, with 9 suspects. Keep your streak going.\n• Hard case: 16 suspects and cagier testimony.\n• Expert case: 16 suspects, 6 liars and no easy clues.\n• Practice: endless new cases at the difficulty you choose.\n\nTRUE CASES\nOnce a year the Maple Hollow Historical Society stages Mystery Night: 17 famous real mysteries, played out by the townsfolk. A stolen masterpiece, a trophy found by a dog, a monster photograph, a chess machine that beat everyone, men on the moon... Solve each case, then read what really happened.\n\nA TOWN FULL OF CHARACTERS\nMartha the baker, Hank the mechanic, Lyle the deputy and the rest of Maple Hollow blink, talk, smile and sweat as you question them. Every stamp lands with a satisfying thud, and every case ends with a confession.\n\nCozy and calm: no ads, no accounts, no data collected, and it works fully offline. Your detective record keeps your cases closed, your streak and your times.\n\nDAILY REMINDER\nTurn on a gentle 9:00 nudge when the new case is ready. It's off unless you switch it on."
+        "description": "Something has gone missing in Maple Hollow again.\n\nThe blue-ribbon pie vanished from the county fair. The diner's tip jar is empty. Somebody painted Gus's prize cow with purple polka dots. Everyone who was there has a story: where they were at three o'clock, what they saw in the rain, who they'd vouch for. Not all of them are telling the truth.\n\nMaple Hollow is a cozy logic mystery. Honest folks always tell the truth. The thief always lies, and a couple of friends lie too, to cover for someone. Your job: work out who is honest, who is lying, and who did it.\n\nHOW IT WORKS\n• You start with one honest witness and their statement.\n• Stamp a townsperson HONEST or LIAR once the testimony proves it, and their own statement opens up.\n• Catch a liar and flip their words: the opposite of what they said is true.\n• Every face is evidence. Hats, glasses, beards and aprons all count, and each row of the board is a place in town.\n• When the testimony proves who did it, accuse the thief and close the case.\n\nNO GUESSING\nEvery case is built by the game and checked to have exactly one answer that you can reach by logic alone. Guessing is blocked, so every stamp is a small \"aha!\".\n\nA NEW MYSTERY EVERY DAY\n• Daily case: the same case for everyone, with 9 suspects. Keep your streak going.\n• Hard case: 16 suspects and cagier testimony.\n• Expert case: 16 suspects, 6 liars and no easy clues.\n• Practice: endless new cases at the difficulty you choose.\n\nTRUE CASES\nOnce a year the Maple Hollow Historical Society stages Mystery Night: 48 famous real mysteries from 23 countries, played out by the townsfolk. A stolen masterpiece, a 100-kilo gold coin, a World Cup that vanished, a chimp who fooled the critics... Three cases are free, and one purchase unlocks the rest forever. Solve each case, read what really happened, and collect a stamp for every country in your detective passport.\n\nA TOWN FULL OF CHARACTERS\nMartha the baker, Hank the mechanic, Lyle the deputy and the rest of Maple Hollow blink, talk, smile and sweat as you question them. Every stamp lands with a satisfying thud, and every case ends with a confession.\n\nCozy and calm: no ads, no accounts, no data collected, and it works fully offline. Your detective record keeps your cases closed, your streak and your times.\n\nDAILY REMINDER\nTurn on a gentle 9:00 nudge when the new case is ready. It's off unless you switch it on."
       },
       "en": {
         "name": "Maple Hollow: Cozy Mystery",
         "genre": "Games",
-        "description": "Something has gone missing in Maple Hollow again.\n\nThe blue-ribbon pie vanished from the county fair. The diner's tip jar is empty. Somebody painted Gus's prize cow with purple polka dots. Everyone who was there has a story: where they were at three o'clock, what they saw in the rain, who they'd vouch for. Not all of them are telling the truth.\n\nMaple Hollow is a cozy logic mystery. Honest folks always tell the truth. The thief always lies, and a couple of friends lie too, to cover for someone. Your job: work out who is honest, who is lying, and who did it.\n\nHOW IT WORKS\n• You start with one honest witness and their statement.\n• Stamp a townsperson HONEST or LIAR once the testimony proves it, and their own statement opens up.\n• Catch a liar and flip their words: the opposite of what they said is true.\n• Every face is evidence. Hats, glasses, beards and aprons all count, and each row of the board is a place in town.\n• When the testimony proves who did it, accuse the thief and close the case.\n\nNO GUESSING\nEvery case is built by the game and checked to have exactly one answer that you can reach by logic alone. Guessing is blocked, so every stamp is a small \"aha!\".\n\nA NEW MYSTERY EVERY DAY\n• Daily case: the same case for everyone, with 9 suspects. Keep your streak going.\n• Hard case: 16 suspects and cagier testimony.\n• Expert case: 16 suspects, 6 liars and no easy clues.\n• Practice: endless new cases at the difficulty you choose.\n\nTRUE CASES\nOnce a year the Maple Hollow Historical Society stages Mystery Night: 17 famous real mysteries, played out by the townsfolk. A stolen masterpiece, a trophy found by a dog, a monster photograph, a chess machine that beat everyone, men on the moon... Solve each case, then read what really happened.\n\nA TOWN FULL OF CHARACTERS\nMartha the baker, Hank the mechanic, Lyle the deputy and the rest of Maple Hollow blink, talk, smile and sweat as you question them. Every stamp lands with a satisfying thud, and every case ends with a confession.\n\nCozy and calm: no ads, no accounts, no data collected, and it works fully offline. Your detective record keeps your cases closed, your streak and your times.\n\nDAILY REMINDER\nTurn on a gentle 9:00 nudge when the new case is ready. It's off unless you switch it on."
+        "description": "Something has gone missing in Maple Hollow again.\n\nThe blue-ribbon pie vanished from the county fair. The diner's tip jar is empty. Somebody painted Gus's prize cow with purple polka dots. Everyone who was there has a story: where they were at three o'clock, what they saw in the rain, who they'd vouch for. Not all of them are telling the truth.\n\nMaple Hollow is a cozy logic mystery. Honest folks always tell the truth. The thief always lies, and a couple of friends lie too, to cover for someone. Your job: work out who is honest, who is lying, and who did it.\n\nHOW IT WORKS\n• You start with one honest witness and their statement.\n• Stamp a townsperson HONEST or LIAR once the testimony proves it, and their own statement opens up.\n• Catch a liar and flip their words: the opposite of what they said is true.\n• Every face is evidence. Hats, glasses, beards and aprons all count, and each row of the board is a place in town.\n• When the testimony proves who did it, accuse the thief and close the case.\n\nNO GUESSING\nEvery case is built by the game and checked to have exactly one answer that you can reach by logic alone. Guessing is blocked, so every stamp is a small \"aha!\".\n\nA NEW MYSTERY EVERY DAY\n• Daily case: the same case for everyone, with 9 suspects. Keep your streak going.\n• Hard case: 16 suspects and cagier testimony.\n• Expert case: 16 suspects, 6 liars and no easy clues.\n• Practice: endless new cases at the difficulty you choose.\n\nTRUE CASES\nOnce a year the Maple Hollow Historical Society stages Mystery Night: 48 famous real mysteries from 23 countries, played out by the townsfolk. A stolen masterpiece, a 100-kilo gold coin, a World Cup that vanished, a chimp who fooled the critics... Three cases are free, and one purchase unlocks the rest forever. Solve each case, read what really happened, and collect a stamp for every country in your detective passport.\n\nA TOWN FULL OF CHARACTERS\nMartha the baker, Hank the mechanic, Lyle the deputy and the rest of Maple Hollow blink, talk, smile and sweat as you question them. Every stamp lands with a satisfying thud, and every case ends with a confession.\n\nCozy and calm: no ads, no accounts, no data collected, and it works fully offline. Your detective record keeps your cases closed, your streak and your times.\n\nDAILY REMINDER\nTurn on a gentle 9:00 nudge when the new case is ready. It's off unless you switch it on."
       },
       "de": {
         "name": "Maple Hollow: Krimi-Rätsel",
