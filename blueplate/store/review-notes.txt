@@ -1,0 +1,13 @@
+Blue Plate: Diner Puzzles is a single-player logic puzzle. Three to six customers sit at a diner counter and each says one true thing about the orders. The player drags every plate to the right customer and rings the bell. Each order has exactly one solution. The eight diners are set along US Route 66; characters and diners are fictional.
+
+Setup: none. No account or login. On first launch choose a language, then tap the order of the day or any diner. A short how-to-play sheet appears on the first order.
+
+In-app purchase: one non-consumable, "All Diners" (com.akgunali.blueplate.alldiners). Chicago, St. Louis and Galena (30 orders) and the order of the day are free. To see the purchase: on the home screen scroll down, tap a diner marked "Closed for now" (e.g. Tulsa), then tap any order or "Open all diners". The price comes from StoreKit. "Restore purchases" is on that screen and in Settings (top right on the home screen).
+
+Game Center: two leaderboards (total stars, time for the order of the day). The Game Center sign-in screen is only shown if the player opens Settings > Leaderboards; scores are submitted only when already signed in.
+
+External services: none of our own. The app makes no network requests; fonts, art and all puzzles are bundled. Purchases go through the App Store and leaderboards through Game Center. An optional daily reminder is a local notification scheduled on the device.
+
+Regional differences: none. All content is available in every region; the app is in 70 languages.
+
+Data: Data Not Collected. Progress is stored only on the device.
