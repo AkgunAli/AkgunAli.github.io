@@ -1,6 +1,6 @@
 {
   "$comment": "OTOMATİK ÜRETİLİR — elle düzenlemeyin. scripts/build.mjs --sync tarafından App Store'dan çekilir. Kısa açıklama/isim değişiklikleri için data/appstore.json içindeki overrides alanını kullanın.",
-  "syncedAt": "2026-12-26T10:59:14.499Z",
+  "syncedAt": "2026-12-27T11:10:34.778Z",
   "developer": {
     "id": 1672967762,
     "name": "Ali Akgun",
@@ -426,10 +426,10 @@
     {
       "id": 6849704280,
       "url": "https://apps.apple.com/app/id6849704280",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/48/a6/9c48a6bc-beae-6e9b-8c8a-2623ce7fe039/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/d4/6b/39d46b6a-6ad9-6074-a9c8-57dce22ea644/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
       "released": "2026-12-21T08:00:00Z",
-      "updated": "2026-12-23T18:01:41Z",
-      "version": "1.1",
+      "updated": "2026-12-26T16:20:56Z",
+      "version": "1.1.2",
       "price": 0,
       "tr": {
         "name": "Maple Hollow: Cozy Mystery",
