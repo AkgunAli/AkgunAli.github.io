@@ -1,6 +1,6 @@
 {
   "$comment": "OTOMATİK ÜRETİLİR — elle düzenlemeyin. scripts/build.mjs --sync tarafından App Store'dan çekilir. Kısa açıklama/isim değişiklikleri için data/appstore.json içindeki overrides alanını kullanın.",
-  "syncedAt": "2026-12-28T13:07:29.665Z",
+  "syncedAt": "2026-12-29T12:33:10.946Z",
   "developer": {
     "id": 1672967762,
     "name": "Ali Akgun",
@@ -58,6 +58,32 @@
       },
       "rating": 5,
       "ratingCount": 3
+    },
+    {
+      "id": 6759307332,
+      "url": "https://apps.apple.com/app/id6759307332",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/c1/8d/b2c18df2-24d5-0092-64db-354718108b0e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
+      "released": "2026-02-28T08:00:00Z",
+      "updated": "2026-02-28T09:07:45Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Milu FM: Radyo, MP3 Player, AI",
+        "genre": "Lifestyle",
+        "description": "Milu FM, müzik ve radyo deneyiminizi bir üst seviyeye taşıyan modern bir eğlence platformudur. İster dünyanın dört bir yanından canlı radyoları dinleyin, ister kendi müzik kütüphanenizi yönetin.\n\nÖne Çıkan Özellikler: • Binlerce Radyo İstasyonu: Yerel ve küresel binlerce canlı radyo yayınına anında ulaşın. • Yapay Zeka (AI) Desteği: Müzik asistanınızla sohbet edin, yeni şarkılar keşfedin ve müzik hakkında merak ettiklerinizi sorun. • Gelişmiş MP3 Çalar: Cihazınızdaki yerel müzikleri yüksek ses kalitesi ve şık bir arayüzle dinleyin. • Kişiselleştirilmiş Liste: Favori istasyonlarınızı kaydedin, dinleme kuyruğunuzu kolayca yönetin.\n\nModern tasarımı ve kullanıcı dostu arayüzüyle Milu FM, her anınıza eşlik etmek için tasarlandı. Hemen indirin ve kesintisiz müziğin keyfini çıkarın!"
+      },
+      "en": {
+        "name": "Milu FM: Radyo, MP3 Player, AI",
+        "genre": "Lifestyle",
+        "description": "Milu FM, müzik ve radyo deneyiminizi bir üst seviyeye taşıyan modern bir eğlence platformudur. İster dünyanın dört bir yanından canlı radyoları dinleyin, ister kendi müzik kütüphanenizi yönetin.\n\nÖne Çıkan Özellikler: • Binlerce Radyo İstasyonu: Yerel ve küresel binlerce canlı radyo yayınına anında ulaşın. • Yapay Zeka (AI) Desteği: Müzik asistanınızla sohbet edin, yeni şarkılar keşfedin ve müzik hakkında merak ettiklerinizi sorun. • Gelişmiş MP3 Çalar: Cihazınızdaki yerel müzikleri yüksek ses kalitesi ve şık bir arayüzle dinleyin. • Kişiselleştirilmiş Liste: Favori istasyonlarınızı kaydedin, dinleme kuyruğunuzu kolayca yönetin.\n\nModern tasarımı ve kullanıcı dostu arayüzüyle Milu FM, her anınıza eşlik etmek için tasarlandı. Hemen indirin ve kesintisiz müziğin keyfini çıkarın!"
+      },
+      "de": {
+        "name": "Milu FM: Radyo, MP3 Player, AI",
+        "genre": "Lifestyle",
+        "description": "Milu FM, müzik ve radyo deneyiminizi bir üst seviyeye taşıyan modern bir eğlence platformudur. İster dünyanın dört bir yanından canlı radyoları dinleyin, ister kendi müzik kütüphanenizi yönetin.\n\nÖne Çıkan Özellikler: • Binlerce Radyo İstasyonu: Yerel ve küresel binlerce canlı radyo yayınına anında ulaşın. • Yapay Zeka (AI) Desteği: Müzik asistanınızla sohbet edin, yeni şarkılar keşfedin ve müzik hakkında merak ettiklerinizi sorun. • Gelişmiş MP3 Çalar: Cihazınızdaki yerel müzikleri yüksek ses kalitesi ve şık bir arayüzle dinleyin. • Kişiselleştirilmiş Liste: Favori istasyonlarınızı kaydedin, dinleme kuyruğunuzu kolayca yönetin.\n\nModern tasarımı ve kullanıcı dostu arayüzüyle Milu FM, her anınıza eşlik etmek için tasarlandı. Hemen indirin ve kesintisiz müziğin keyfini çıkarın!"
+      },
+      "rating": 5,
+      "ratingCount": 2
     },
     {
       "id": 6759639265,
@@ -136,32 +162,6 @@
       },
       "rating": 5,
       "ratingCount": 7
-    },
-    {
-      "id": 6759307332,
-      "url": "https://apps.apple.com/app/id6759307332",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/c1/8d/b2c18df2-24d5-0092-64db-354718108b0e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
-      "released": "2026-02-28T08:00:00Z",
-      "updated": "2026-02-28T09:07:45Z",
-      "version": "1.0",
-      "price": 0,
-      "tr": {
-        "name": "Milu FM: Radyo, MP3 Player, AI",
-        "genre": "Lifestyle",
-        "description": "Milu FM, müzik ve radyo deneyiminizi bir üst seviyeye taşıyan modern bir eğlence platformudur. İster dünyanın dört bir yanından canlı radyoları dinleyin, ister kendi müzik kütüphanenizi yönetin.\n\nÖne Çıkan Özellikler: • Binlerce Radyo İstasyonu: Yerel ve küresel binlerce canlı radyo yayınına anında ulaşın. • Yapay Zeka (AI) Desteği: Müzik asistanınızla sohbet edin, yeni şarkılar keşfedin ve müzik hakkında merak ettiklerinizi sorun. • Gelişmiş MP3 Çalar: Cihazınızdaki yerel müzikleri yüksek ses kalitesi ve şık bir arayüzle dinleyin. • Kişiselleştirilmiş Liste: Favori istasyonlarınızı kaydedin, dinleme kuyruğunuzu kolayca yönetin.\n\nModern tasarımı ve kullanıcı dostu arayüzüyle Milu FM, her anınıza eşlik etmek için tasarlandı. Hemen indirin ve kesintisiz müziğin keyfini çıkarın!"
-      },
-      "en": {
-        "name": "Milu FM: Radyo, MP3 Player, AI",
-        "genre": "Lifestyle",
-        "description": "Milu FM, müzik ve radyo deneyiminizi bir üst seviyeye taşıyan modern bir eğlence platformudur. İster dünyanın dört bir yanından canlı radyoları dinleyin, ister kendi müzik kütüphanenizi yönetin.\n\nÖne Çıkan Özellikler: • Binlerce Radyo İstasyonu: Yerel ve küresel binlerce canlı radyo yayınına anında ulaşın. • Yapay Zeka (AI) Desteği: Müzik asistanınızla sohbet edin, yeni şarkılar keşfedin ve müzik hakkında merak ettiklerinizi sorun. • Gelişmiş MP3 Çalar: Cihazınızdaki yerel müzikleri yüksek ses kalitesi ve şık bir arayüzle dinleyin. • Kişiselleştirilmiş Liste: Favori istasyonlarınızı kaydedin, dinleme kuyruğunuzu kolayca yönetin.\n\nModern tasarımı ve kullanıcı dostu arayüzüyle Milu FM, her anınıza eşlik etmek için tasarlandı. Hemen indirin ve kesintisiz müziğin keyfini çıkarın!"
-      },
-      "de": {
-        "name": "Milu FM: Radyo, MP3 Player, AI",
-        "genre": "Lifestyle",
-        "description": "Milu FM, müzik ve radyo deneyiminizi bir üst seviyeye taşıyan modern bir eğlence platformudur. İster dünyanın dört bir yanından canlı radyoları dinleyin, ister kendi müzik kütüphanenizi yönetin.\n\nÖne Çıkan Özellikler: • Binlerce Radyo İstasyonu: Yerel ve küresel binlerce canlı radyo yayınına anında ulaşın. • Yapay Zeka (AI) Desteği: Müzik asistanınızla sohbet edin, yeni şarkılar keşfedin ve müzik hakkında merak ettiklerinizi sorun. • Gelişmiş MP3 Çalar: Cihazınızdaki yerel müzikleri yüksek ses kalitesi ve şık bir arayüzle dinleyin. • Kişiselleştirilmiş Liste: Favori istasyonlarınızı kaydedin, dinleme kuyruğunuzu kolayca yönetin.\n\nModern tasarımı ve kullanıcı dostu arayüzüyle Milu FM, her anınıza eşlik etmek için tasarlandı. Hemen indirin ve kesintisiz müziğin keyfini çıkarın!"
-      },
-      "rating": 5,
-      "ratingCount": 2
     },
     {
       "id": 6836943130,
