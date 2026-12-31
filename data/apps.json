@@ -1,6 +1,6 @@
 {
   "$comment": "OTOMATİK ÜRETİLİR — elle düzenlemeyin. scripts/build.mjs --sync tarafından App Store'dan çekilir. Kısa açıklama/isim değişiklikleri için data/appstore.json içindeki overrides alanını kullanın.",
-  "syncedAt": "2026-12-29T12:33:10.946Z",
+  "syncedAt": "2026-12-31T12:20:56.718Z",
   "developer": {
     "id": 1672967762,
     "name": "Ali Akgun",
@@ -112,32 +112,6 @@
       "ratingCount": 4
     },
     {
-      "id": 6446329316,
-      "url": "https://apps.apple.com/app/id6446329316",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/d8/d6/ee/d8d6eea0-ed2b-d9cf-8fe9-357bcfccdfae/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/256x256bb.webp",
-      "released": "2023-03-18T07:00:00Z",
-      "updated": "2023-11-30T19:26:39Z",
-      "version": "2.1",
-      "price": 29.99,
-      "tr": {
-        "name": "Eşle Öğren:Okul Öncesi Oyunlar",
-        "genre": "Games",
-        "description": "CodingTech Eşle Öğren uygulaması, eğlenceli ve eğitici oyunlarıyla çocuklarda; görsel, bilişsel ve kavramsal beceriler gibi birçok önemli alanı geliştirerek öğrenme süreçlerini destekliyor.\n\nCodingTech Bilişim’den çocukların çok seveceği, anne babaların çok yararlı bulacağı bir oyun daha: Eşle Öğren! Eşle Öğren oyunu hem çok kolay hem de çok öğretici. Çocuklar eğlenerek eşleme yaparken, bir çok kavramı ve o kavramlarla ilgili bilgileri de öğrenmiş olacak. Çocuk psikologları ve öğretmenler ile birlikte geliştirilen oyunumuz hem güvenli içerikli hem de eğlenceli bir öğrenme fırsatı sunmaktadır. Haydi hemen indirin, çocuğunuzla birlikte eğlenirken Hayvanlar, Yiyecekler, Meslekler gibi birçok kategoride oyunlar oynamanın tadını çıkarın! Dijital eğitim oyunlarına büyük önem veren CodingTech Bilişim’nin diğer oyunlarından çocuğunuza uygun olanları indirerek, çocuğunuzun gelişimine destek olabilirsiniz.\n\n4 YAŞ VE ÜZERİ ÇOCUKLAR İÇİN EŞLE ÖĞREN OYUNU\n- Oyun genel olarak kavram öğrenimi ve isimlendirmesiyle çocuğunuzun eşleme becerisini birleştirmektedir.\n- Çocuğunuz kavramları öğrenirken aynı zamanda da eşleme becerisini geliştirmiş olacak.\n- Oyunumuzda çocuğunuzun gelişim sürecinde öğrenmesi gereken altı önemli kavram bulunmaktadır.\n- Bu kavramlar: Hayvanlar, Yicecekler, Giysiler, Renkler, Ev Eşyaları ve Meslekler’dir.\n- Eşle Öğren oyununda çocuğunuzun bu kavramları eğlenerek öğrenmesi hedeflenmiştir.\n- Her oyun, içinde yer alan farklı kategorilerle ayrıntılı bir çeşitlendirmeyle zenginleştirilmiştir. Örneğin: Hayvanlar kavramında: Çiftlik Hayvanları-Uçan Hayvanlar-Denizde Yaşayan Hayvanlar-Vahşi Hayvanlar ve Evcil Hayvanlar kategorileri bulunmaktadır.\n- Oyunumuz, özenle seçilmiş kavramlar ve içeriğinde yer alan ayrıntılı kategoriler ile çocuğunuzun merak duygusunu canlı tutarak; kavramlara ait ayrıntılı bilgiler edinmesine olanak sağlayacaktır.\n- Eşle Öğren kolay oynanabilir ve çocuklara uygun olarak tasarlandı.\n- Oyunumuz çocuk psikologları ve öğretmenler ile birlikte geliştirildi.\n- Çocuklar için güvenli içeriktir.\n- Çocuğunuz için en iyi eğitici oyunlar\n\nAİLELER İÇİN EŞLE ÖĞREN\nÇocukların aileleri ile birlikte kaliteli, eğlenceli ve eğitici zaman geçirebilmeleri için tasarlanmıştır. Bu sebeple çocuğunuzla birlikte oynamanız tavsiye edilir. Bu şekilde çocuğunuzun Eşle Öğren oyunundan azami derecede fayda sağlamasını ve eğlenmesini sağlamış olacaksınız."
-      },
-      "en": {
-        "name": "Eşle Öğren:Okul Öncesi Oyunlar",
-        "genre": "Games",
-        "description": "CodingTech Eşle Öğren uygulaması, eğlenceli ve eğitici oyunlarıyla çocuklarda; görsel, bilişsel ve kavramsal beceriler gibi birçok önemli alanı geliştirerek öğrenme süreçlerini destekliyor.\n\nCodingTech Bilişim’den çocukların çok seveceği, anne babaların çok yararlı bulacağı bir oyun daha: Eşle Öğren! Eşle Öğren oyunu hem çok kolay hem de çok öğretici. Çocuklar eğlenerek eşleme yaparken, bir çok kavramı ve o kavramlarla ilgili bilgileri de öğrenmiş olacak. Çocuk psikologları ve öğretmenler ile birlikte geliştirilen oyunumuz hem güvenli içerikli hem de eğlenceli bir öğrenme fırsatı sunmaktadır. Haydi hemen indirin, çocuğunuzla birlikte eğlenirken Hayvanlar, Yiyecekler, Meslekler gibi birçok kategoride oyunlar oynamanın tadını çıkarın! Dijital eğitim oyunlarına büyük önem veren CodingTech Bilişim’nin diğer oyunlarından çocuğunuza uygun olanları indirerek, çocuğunuzun gelişimine destek olabilirsiniz.\n\n4 YAŞ VE ÜZERİ ÇOCUKLAR İÇİN EŞLE ÖĞREN OYUNU\n- Oyun genel olarak kavram öğrenimi ve isimlendirmesiyle çocuğunuzun eşleme becerisini birleştirmektedir.\n- Çocuğunuz kavramları öğrenirken aynı zamanda da eşleme becerisini geliştirmiş olacak.\n- Oyunumuzda çocuğunuzun gelişim sürecinde öğrenmesi gereken altı önemli kavram bulunmaktadır.\n- Bu kavramlar: Hayvanlar, Yicecekler, Giysiler, Renkler, Ev Eşyaları ve Meslekler’dir.\n- Eşle Öğren oyununda çocuğunuzun bu kavramları eğlenerek öğrenmesi hedeflenmiştir.\n- Her oyun, içinde yer alan farklı kategorilerle ayrıntılı bir çeşitlendirmeyle zenginleştirilmiştir. Örneğin: Hayvanlar kavramında: Çiftlik Hayvanları-Uçan Hayvanlar-Denizde Yaşayan Hayvanlar-Vahşi Hayvanlar ve Evcil Hayvanlar kategorileri bulunmaktadır.\n- Oyunumuz, özenle seçilmiş kavramlar ve içeriğinde yer alan ayrıntılı kategoriler ile çocuğunuzun merak duygusunu canlı tutarak; kavramlara ait ayrıntılı bilgiler edinmesine olanak sağlayacaktır.\n- Eşle Öğren kolay oynanabilir ve çocuklara uygun olarak tasarlandı.\n- Oyunumuz çocuk psikologları ve öğretmenler ile birlikte geliştirildi.\n- Çocuklar için güvenli içeriktir.\n- Çocuğunuz için en iyi eğitici oyunlar\n\nAİLELER İÇİN EŞLE ÖĞREN\nÇocukların aileleri ile birlikte kaliteli, eğlenceli ve eğitici zaman geçirebilmeleri için tasarlanmıştır. Bu sebeple çocuğunuzla birlikte oynamanız tavsiye edilir. Bu şekilde çocuğunuzun Eşle Öğren oyunundan azami derecede fayda sağlamasını ve eğlenmesini sağlamış olacaksınız."
-      },
-      "de": {
-        "name": "Eşle Öğren:Okul Öncesi Oyunlar",
-        "genre": "Games",
-        "description": "CodingTech Eşle Öğren uygulaması, eğlenceli ve eğitici oyunlarıyla çocuklarda; görsel, bilişsel ve kavramsal beceriler gibi birçok önemli alanı geliştirerek öğrenme süreçlerini destekliyor.\n\nCodingTech Bilişim’den çocukların çok seveceği, anne babaların çok yararlı bulacağı bir oyun daha: Eşle Öğren! Eşle Öğren oyunu hem çok kolay hem de çok öğretici. Çocuklar eğlenerek eşleme yaparken, bir çok kavramı ve o kavramlarla ilgili bilgileri de öğrenmiş olacak. Çocuk psikologları ve öğretmenler ile birlikte geliştirilen oyunumuz hem güvenli içerikli hem de eğlenceli bir öğrenme fırsatı sunmaktadır. Haydi hemen indirin, çocuğunuzla birlikte eğlenirken Hayvanlar, Yiyecekler, Meslekler gibi birçok kategoride oyunlar oynamanın tadını çıkarın! Dijital eğitim oyunlarına büyük önem veren CodingTech Bilişim’nin diğer oyunlarından çocuğunuza uygun olanları indirerek, çocuğunuzun gelişimine destek olabilirsiniz.\n\n4 YAŞ VE ÜZERİ ÇOCUKLAR İÇİN EŞLE ÖĞREN OYUNU\n- Oyun genel olarak kavram öğrenimi ve isimlendirmesiyle çocuğunuzun eşleme becerisini birleştirmektedir.\n- Çocuğunuz kavramları öğrenirken aynı zamanda da eşleme becerisini geliştirmiş olacak.\n- Oyunumuzda çocuğunuzun gelişim sürecinde öğrenmesi gereken altı önemli kavram bulunmaktadır.\n- Bu kavramlar: Hayvanlar, Yicecekler, Giysiler, Renkler, Ev Eşyaları ve Meslekler’dir.\n- Eşle Öğren oyununda çocuğunuzun bu kavramları eğlenerek öğrenmesi hedeflenmiştir.\n- Her oyun, içinde yer alan farklı kategorilerle ayrıntılı bir çeşitlendirmeyle zenginleştirilmiştir. Örneğin: Hayvanlar kavramında: Çiftlik Hayvanları-Uçan Hayvanlar-Denizde Yaşayan Hayvanlar-Vahşi Hayvanlar ve Evcil Hayvanlar kategorileri bulunmaktadır.\n- Oyunumuz, özenle seçilmiş kavramlar ve içeriğinde yer alan ayrıntılı kategoriler ile çocuğunuzun merak duygusunu canlı tutarak; kavramlara ait ayrıntılı bilgiler edinmesine olanak sağlayacaktır.\n- Eşle Öğren kolay oynanabilir ve çocuklara uygun olarak tasarlandı.\n- Oyunumuz çocuk psikologları ve öğretmenler ile birlikte geliştirildi.\n- Çocuklar için güvenli içeriktir.\n- Çocuğunuz için en iyi eğitici oyunlar\n\nAİLELER İÇİN EŞLE ÖĞREN\nÇocukların aileleri ile birlikte kaliteli, eğlenceli ve eğitici zaman geçirebilmeleri için tasarlanmıştır. Bu sebeple çocuğunuzla birlikte oynamanız tavsiye edilir. Bu şekilde çocuğunuzun Eşle Öğren oyunundan azami derecede fayda sağlamasını ve eğlenmesini sağlamış olacaksınız."
-      },
-      "rating": 5,
-      "ratingCount": 15
-    },
-    {
       "id": 6768466757,
       "url": "https://apps.apple.com/app/id6768466757",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/32/fb/ba32fb13-6d00-802b-bcbd-920f3319f961/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
@@ -162,6 +136,32 @@
       },
       "rating": 5,
       "ratingCount": 7
+    },
+    {
+      "id": 6446329316,
+      "url": "https://apps.apple.com/app/id6446329316",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/d8/d6/ee/d8d6eea0-ed2b-d9cf-8fe9-357bcfccdfae/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/256x256bb.webp",
+      "released": "2023-03-18T07:00:00Z",
+      "updated": "2023-11-30T19:26:39Z",
+      "version": "2.1",
+      "price": 29.99,
+      "tr": {
+        "name": "Eşle Öğren:Okul Öncesi Oyunlar",
+        "genre": "Games",
+        "description": "CodingTech Eşle Öğren uygulaması, eğlenceli ve eğitici oyunlarıyla çocuklarda; görsel, bilişsel ve kavramsal beceriler gibi birçok önemli alanı geliştirerek öğrenme süreçlerini destekliyor.\n\nCodingTech Bilişim’den çocukların çok seveceği, anne babaların çok yararlı bulacağı bir oyun daha: Eşle Öğren! Eşle Öğren oyunu hem çok kolay hem de çok öğretici. Çocuklar eğlenerek eşleme yaparken, bir çok kavramı ve o kavramlarla ilgili bilgileri de öğrenmiş olacak. Çocuk psikologları ve öğretmenler ile birlikte geliştirilen oyunumuz hem güvenli içerikli hem de eğlenceli bir öğrenme fırsatı sunmaktadır. Haydi hemen indirin, çocuğunuzla birlikte eğlenirken Hayvanlar, Yiyecekler, Meslekler gibi birçok kategoride oyunlar oynamanın tadını çıkarın! Dijital eğitim oyunlarına büyük önem veren CodingTech Bilişim’nin diğer oyunlarından çocuğunuza uygun olanları indirerek, çocuğunuzun gelişimine destek olabilirsiniz.\n\n4 YAŞ VE ÜZERİ ÇOCUKLAR İÇİN EŞLE ÖĞREN OYUNU\n- Oyun genel olarak kavram öğrenimi ve isimlendirmesiyle çocuğunuzun eşleme becerisini birleştirmektedir.\n- Çocuğunuz kavramları öğrenirken aynı zamanda da eşleme becerisini geliştirmiş olacak.\n- Oyunumuzda çocuğunuzun gelişim sürecinde öğrenmesi gereken altı önemli kavram bulunmaktadır.\n- Bu kavramlar: Hayvanlar, Yicecekler, Giysiler, Renkler, Ev Eşyaları ve Meslekler’dir.\n- Eşle Öğren oyununda çocuğunuzun bu kavramları eğlenerek öğrenmesi hedeflenmiştir.\n- Her oyun, içinde yer alan farklı kategorilerle ayrıntılı bir çeşitlendirmeyle zenginleştirilmiştir. Örneğin: Hayvanlar kavramında: Çiftlik Hayvanları-Uçan Hayvanlar-Denizde Yaşayan Hayvanlar-Vahşi Hayvanlar ve Evcil Hayvanlar kategorileri bulunmaktadır.\n- Oyunumuz, özenle seçilmiş kavramlar ve içeriğinde yer alan ayrıntılı kategoriler ile çocuğunuzun merak duygusunu canlı tutarak; kavramlara ait ayrıntılı bilgiler edinmesine olanak sağlayacaktır.\n- Eşle Öğren kolay oynanabilir ve çocuklara uygun olarak tasarlandı.\n- Oyunumuz çocuk psikologları ve öğretmenler ile birlikte geliştirildi.\n- Çocuklar için güvenli içeriktir.\n- Çocuğunuz için en iyi eğitici oyunlar\n\nAİLELER İÇİN EŞLE ÖĞREN\nÇocukların aileleri ile birlikte kaliteli, eğlenceli ve eğitici zaman geçirebilmeleri için tasarlanmıştır. Bu sebeple çocuğunuzla birlikte oynamanız tavsiye edilir. Bu şekilde çocuğunuzun Eşle Öğren oyunundan azami derecede fayda sağlamasını ve eğlenmesini sağlamış olacaksınız."
+      },
+      "en": {
+        "name": "Eşle Öğren:Okul Öncesi Oyunlar",
+        "genre": "Games",
+        "description": "CodingTech Eşle Öğren uygulaması, eğlenceli ve eğitici oyunlarıyla çocuklarda; görsel, bilişsel ve kavramsal beceriler gibi birçok önemli alanı geliştirerek öğrenme süreçlerini destekliyor.\n\nCodingTech Bilişim’den çocukların çok seveceği, anne babaların çok yararlı bulacağı bir oyun daha: Eşle Öğren! Eşle Öğren oyunu hem çok kolay hem de çok öğretici. Çocuklar eğlenerek eşleme yaparken, bir çok kavramı ve o kavramlarla ilgili bilgileri de öğrenmiş olacak. Çocuk psikologları ve öğretmenler ile birlikte geliştirilen oyunumuz hem güvenli içerikli hem de eğlenceli bir öğrenme fırsatı sunmaktadır. Haydi hemen indirin, çocuğunuzla birlikte eğlenirken Hayvanlar, Yiyecekler, Meslekler gibi birçok kategoride oyunlar oynamanın tadını çıkarın! Dijital eğitim oyunlarına büyük önem veren CodingTech Bilişim’nin diğer oyunlarından çocuğunuza uygun olanları indirerek, çocuğunuzun gelişimine destek olabilirsiniz.\n\n4 YAŞ VE ÜZERİ ÇOCUKLAR İÇİN EŞLE ÖĞREN OYUNU\n- Oyun genel olarak kavram öğrenimi ve isimlendirmesiyle çocuğunuzun eşleme becerisini birleştirmektedir.\n- Çocuğunuz kavramları öğrenirken aynı zamanda da eşleme becerisini geliştirmiş olacak.\n- Oyunumuzda çocuğunuzun gelişim sürecinde öğrenmesi gereken altı önemli kavram bulunmaktadır.\n- Bu kavramlar: Hayvanlar, Yicecekler, Giysiler, Renkler, Ev Eşyaları ve Meslekler’dir.\n- Eşle Öğren oyununda çocuğunuzun bu kavramları eğlenerek öğrenmesi hedeflenmiştir.\n- Her oyun, içinde yer alan farklı kategorilerle ayrıntılı bir çeşitlendirmeyle zenginleştirilmiştir. Örneğin: Hayvanlar kavramında: Çiftlik Hayvanları-Uçan Hayvanlar-Denizde Yaşayan Hayvanlar-Vahşi Hayvanlar ve Evcil Hayvanlar kategorileri bulunmaktadır.\n- Oyunumuz, özenle seçilmiş kavramlar ve içeriğinde yer alan ayrıntılı kategoriler ile çocuğunuzun merak duygusunu canlı tutarak; kavramlara ait ayrıntılı bilgiler edinmesine olanak sağlayacaktır.\n- Eşle Öğren kolay oynanabilir ve çocuklara uygun olarak tasarlandı.\n- Oyunumuz çocuk psikologları ve öğretmenler ile birlikte geliştirildi.\n- Çocuklar için güvenli içeriktir.\n- Çocuğunuz için en iyi eğitici oyunlar\n\nAİLELER İÇİN EŞLE ÖĞREN\nÇocukların aileleri ile birlikte kaliteli, eğlenceli ve eğitici zaman geçirebilmeleri için tasarlanmıştır. Bu sebeple çocuğunuzla birlikte oynamanız tavsiye edilir. Bu şekilde çocuğunuzun Eşle Öğren oyunundan azami derecede fayda sağlamasını ve eğlenmesini sağlamış olacaksınız."
+      },
+      "de": {
+        "name": "Eşle Öğren:Okul Öncesi Oyunlar",
+        "genre": "Games",
+        "description": "CodingTech Eşle Öğren uygulaması, eğlenceli ve eğitici oyunlarıyla çocuklarda; görsel, bilişsel ve kavramsal beceriler gibi birçok önemli alanı geliştirerek öğrenme süreçlerini destekliyor.\n\nCodingTech Bilişim’den çocukların çok seveceği, anne babaların çok yararlı bulacağı bir oyun daha: Eşle Öğren! Eşle Öğren oyunu hem çok kolay hem de çok öğretici. Çocuklar eğlenerek eşleme yaparken, bir çok kavramı ve o kavramlarla ilgili bilgileri de öğrenmiş olacak. Çocuk psikologları ve öğretmenler ile birlikte geliştirilen oyunumuz hem güvenli içerikli hem de eğlenceli bir öğrenme fırsatı sunmaktadır. Haydi hemen indirin, çocuğunuzla birlikte eğlenirken Hayvanlar, Yiyecekler, Meslekler gibi birçok kategoride oyunlar oynamanın tadını çıkarın! Dijital eğitim oyunlarına büyük önem veren CodingTech Bilişim’nin diğer oyunlarından çocuğunuza uygun olanları indirerek, çocuğunuzun gelişimine destek olabilirsiniz.\n\n4 YAŞ VE ÜZERİ ÇOCUKLAR İÇİN EŞLE ÖĞREN OYUNU\n- Oyun genel olarak kavram öğrenimi ve isimlendirmesiyle çocuğunuzun eşleme becerisini birleştirmektedir.\n- Çocuğunuz kavramları öğrenirken aynı zamanda da eşleme becerisini geliştirmiş olacak.\n- Oyunumuzda çocuğunuzun gelişim sürecinde öğrenmesi gereken altı önemli kavram bulunmaktadır.\n- Bu kavramlar: Hayvanlar, Yicecekler, Giysiler, Renkler, Ev Eşyaları ve Meslekler’dir.\n- Eşle Öğren oyununda çocuğunuzun bu kavramları eğlenerek öğrenmesi hedeflenmiştir.\n- Her oyun, içinde yer alan farklı kategorilerle ayrıntılı bir çeşitlendirmeyle zenginleştirilmiştir. Örneğin: Hayvanlar kavramında: Çiftlik Hayvanları-Uçan Hayvanlar-Denizde Yaşayan Hayvanlar-Vahşi Hayvanlar ve Evcil Hayvanlar kategorileri bulunmaktadır.\n- Oyunumuz, özenle seçilmiş kavramlar ve içeriğinde yer alan ayrıntılı kategoriler ile çocuğunuzun merak duygusunu canlı tutarak; kavramlara ait ayrıntılı bilgiler edinmesine olanak sağlayacaktır.\n- Eşle Öğren kolay oynanabilir ve çocuklara uygun olarak tasarlandı.\n- Oyunumuz çocuk psikologları ve öğretmenler ile birlikte geliştirildi.\n- Çocuklar için güvenli içeriktir.\n- Çocuğunuz için en iyi eğitici oyunlar\n\nAİLELER İÇİN EŞLE ÖĞREN\nÇocukların aileleri ile birlikte kaliteli, eğlenceli ve eğitici zaman geçirebilmeleri için tasarlanmıştır. Bu sebeple çocuğunuzla birlikte oynamanız tavsiye edilir. Bu şekilde çocuğunuzun Eşle Öğren oyunundan azami derecede fayda sağlamasını ve eğlenmesini sağlamış olacaksınız."
+      },
+      "rating": 5,
+      "ratingCount": 15
     },
     {
       "id": 6836943130,
@@ -372,6 +372,32 @@
       "ratingCount": 1
     },
     {
+      "id": 6852787013,
+      "url": "https://apps.apple.com/app/id6852787013",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/8f/78/808f7827-2a9a-87ec-c350-329ffebc37e1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-12-29T08:00:00Z",
+      "updated": "2026-12-29T17:55:46Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Verse Near: Bible Widget",
+        "genre": "Reference",
+        "description": "Some days you need a verse for the day you are actually having.\n\nTell Verse Near what you are going through, and a verse that speaks to it appears on your Lock Screen and Home Screen.\n\n12 TOPICS\nAnxiety, grief, loneliness, sleepless nights, work, a big decision, illness, love under strain, a new baby, guilt, starting over and gratitude.\n\nFREE\n• A verse a day for your topic\n• Lock Screen widget and small Home Screen widget\n• A daily reminder at the time you choose\n• Listen to the verse\n• The first 2 days of every journey\n• A private prayer journal with 3 entries\n\nPREMIUM\n• All 12 journeys, 126 days, each with one small step\n• A different verse for morning, midday and night\n• Medium and large widgets\n• 15 designs, your own photo, fonts and colors\n• Night listening that stops by itself\n• Unlimited prayer journal\n\nPRIVATE\nNo account, no ads, no data collection. Your prayers stay on your iPhone.\n\nBIBLE TEXTS\nKing James Version, World English Bible and Reina-Valera 1909 (Spanish).\n\nPremium is $29.99 a year or $49.99 once in the United States. New subscribers can try the yearly plan free for 7 days. The subscription renews every year unless you cancel at least 24 hours before it ends, in your Apple Account settings.\n\nVerse Near is not a replacement for professional care. In the United States you can call or text 988 at any hour.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://akgunali.github.io/versenear/privacy.html"
+      },
+      "en": {
+        "name": "Verse Near: Bible Widget",
+        "genre": "Reference",
+        "description": "Some days you need a verse for the day you are actually having.\n\nTell Verse Near what you are going through, and a verse that speaks to it appears on your Lock Screen and Home Screen.\n\n12 TOPICS\nAnxiety, grief, loneliness, sleepless nights, work, a big decision, illness, love under strain, a new baby, guilt, starting over and gratitude.\n\nFREE\n• A verse a day for your topic\n• Lock Screen widget and small Home Screen widget\n• A daily reminder at the time you choose\n• Listen to the verse\n• The first 2 days of every journey\n• A private prayer journal with 3 entries\n\nPREMIUM\n• All 12 journeys, 126 days, each with one small step\n• A different verse for morning, midday and night\n• Medium and large widgets\n• 15 designs, your own photo, fonts and colors\n• Night listening that stops by itself\n• Unlimited prayer journal\n\nPRIVATE\nNo account, no ads, no data collection. Your prayers stay on your iPhone.\n\nBIBLE TEXTS\nKing James Version, World English Bible and Reina-Valera 1909 (Spanish).\n\nPremium is $29.99 a year or $49.99 once in the United States. New subscribers can try the yearly plan free for 7 days. The subscription renews every year unless you cancel at least 24 hours before it ends, in your Apple Account settings.\n\nVerse Near is not a replacement for professional care. In the United States you can call or text 988 at any hour.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://akgunali.github.io/versenear/privacy.html"
+      },
+      "de": {
+        "name": "Verse Near: Bible Widget",
+        "genre": "Reference",
+        "description": "Some days you need a verse for the day you are actually having.\n\nTell Verse Near what you are going through, and a verse that speaks to it appears on your Lock Screen and Home Screen.\n\n12 TOPICS\nAnxiety, grief, loneliness, sleepless nights, work, a big decision, illness, love under strain, a new baby, guilt, starting over and gratitude.\n\nFREE\n• A verse a day for your topic\n• Lock Screen widget and small Home Screen widget\n• A daily reminder at the time you choose\n• Listen to the verse\n• The first 2 days of every journey\n• A private prayer journal with 3 entries\n\nPREMIUM\n• All 12 journeys, 126 days, each with one small step\n• A different verse for morning, midday and night\n• Medium and large widgets\n• 15 designs, your own photo, fonts and colors\n• Night listening that stops by itself\n• Unlimited prayer journal\n\nPRIVATE\nNo account, no ads, no data collection. Your prayers stay on your iPhone.\n\nBIBLE TEXTS\nKing James Version, World English Bible and Reina-Valera 1909 (Spanish).\n\nPremium is $29.99 a year or $49.99 once in the United States. New subscribers can try the yearly plan free for 7 days. The subscription renews every year unless you cancel at least 24 hours before it ends, in your Apple Account settings.\n\nVerse Near is not a replacement for professional care. In the United States you can call or text 988 at any hour.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://akgunali.github.io/versenear/privacy.html"
+      },
+      "rating": null,
+      "ratingCount": 0
+    },
+    {
       "id": 6834449885,
       "url": "https://apps.apple.com/app/id6834449885",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/6c/04/016c04bb-e3be-ad0a-c314-fafa11f40de7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
@@ -452,25 +478,25 @@
     {
       "id": 6842317784,
       "url": "https://apps.apple.com/app/id6842317784",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/a3/dd/54a3dd60-38e3-5031-333d-859a658b0f14/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/59/4a/ca594a96-c7c5-4132-ee77-54eaa7240033/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
       "released": "2026-12-03T08:00:00Z",
-      "updated": "2026-12-27T22:36:16Z",
-      "version": "1.2",
+      "updated": "2026-12-31T10:03:04Z",
+      "version": "1.3",
       "price": 0,
       "tr": {
         "name": "Anlat Bul: Party Game",
         "genre": "Games",
-        "description": "Anlat Bul is the game for your next party: one player describes, acts out or hums the word on the card, the others shout guesses before the clock runs out.\n\nThe cards are written for your country: the singers, rappers, celebrities, teams, shows, memes and food everyone around you knows. Pick a country, pick categories, split into teams and play.\n\n• Describe: explain the word without the four forbidden ones. The microphone listens and buzzes when you slip.\n• Forehead: hold the phone to your forehead. Tilt right for correct, left to pass.\n• Say \"hint\" out loud and the phone gives a clue, never the answer: a song for a singer, a player for a team.\n• Charades and Hum it: act it out or hum it, no words allowed.\n• Country packs with current cards in 8 categories, 30 cards each.\n• An optional 18+ Party Night category stays hidden until you turn it on in Settings."
+        "description": "Anlat Bul is the game for your next party: one player describes, acts out or hums the word on the card, the others shout guesses before the clock runs out.\n\nThe cards are written for your country: the singers, rappers, celebrities, teams, shows, memes and food everyone around you knows. Pick a country, pick categories, split into teams and play.\n\n• Describe: explain the word without the four forbidden ones. The microphone listens and buzzes when you slip.\n• Forehead: hold the phone to your forehead. Tilt right for correct, left to pass.\n• Say \"hint\" out loud and the phone gives a clue, never the answer: a song for a singer, a player for a team.\n• Charades and Hum it: act it out or hum it, no words allowed.\n• Country packs with current cards in 8 categories, 30 cards each.\n• Imposter: everyone sees the word except one player. One clue each, then vote. My words: play with your own list.\n• All seven games and 4 categories are free. An optional one-time purchase, the Full Pack, adds 4 more categories, including Party Night (18+, asks your age first)."
       },
       "en": {
         "name": "Anlat Bul: Party Game",
         "genre": "Games",
-        "description": "Anlat Bul is the game for your next party: one player describes, acts out or hums the word on the card, the others shout guesses before the clock runs out.\n\nThe cards are written for your country: the singers, rappers, celebrities, teams, shows, memes and food everyone around you knows. Pick a country, pick categories, split into teams and play.\n\n• Describe: explain the word without the four forbidden ones. The microphone listens and buzzes when you slip.\n• Forehead: hold the phone to your forehead. Tilt right for correct, left to pass.\n• Say \"hint\" out loud and the phone gives a clue, never the answer: a song for a singer, a player for a team.\n• Charades and Hum it: act it out or hum it, no words allowed.\n• Country packs with current cards in 8 categories, 30 cards each.\n• An optional 18+ Party Night category stays hidden until you turn it on in Settings."
+        "description": "Anlat Bul is the game for your next party: one player describes, acts out or hums the word on the card, the others shout guesses before the clock runs out.\n\nThe cards are written for your country: the singers, rappers, celebrities, teams, shows, memes and food everyone around you knows. Pick a country, pick categories, split into teams and play.\n\n• Describe: explain the word without the four forbidden ones. The microphone listens and buzzes when you slip.\n• Forehead: hold the phone to your forehead. Tilt right for correct, left to pass.\n• Say \"hint\" out loud and the phone gives a clue, never the answer: a song for a singer, a player for a team.\n• Charades and Hum it: act it out or hum it, no words allowed.\n• Country packs with current cards in 8 categories, 30 cards each.\n• Imposter: everyone sees the word except one player. One clue each, then vote. My words: play with your own list.\n• All seven games and 4 categories are free. An optional one-time purchase, the Full Pack, adds 4 more categories, including Party Night (18+, asks your age first)."
       },
       "de": {
         "name": "Anlat Bul: Party Game",
         "genre": "Games",
-        "description": "Anlat Bul ist das Spiel für deine nächste Party: Einer erklärt, spielt vor oder summt das Wort auf der Karte, die anderen raten, bevor die Zeit abläuft.\n\nDie Karten sind für dein Land geschrieben: Sänger, Rapper, Promis, Vereine, Serien, Memes und Essen, die alle kennen. Land wählen, Kategorien wählen, Teams bilden, los.\n\n• Erklären: Beschreib das Wort ohne die vier verbotenen. Das Mikrofon hört mit und summt, wenn dir eins rausrutscht.\n• Stirn: Halt das Handy an die Stirn. Nach rechts kippen = richtig, nach links = passen.\n• Sag laut „Tipp“ und das Handy gibt einen Hinweis, nie die Lösung: ein Lied zum Sänger, ein Spieler zum Verein.\n• Pantomime und Summen: vorspielen oder summen, ohne Worte.\n• Länderpakete mit aktuellen Karten in 8 Kategorien, je 30 Karten.\n• Die optionale 18+ Kategorie Partynacht bleibt verborgen, bis du sie in den Einstellungen einschaltest."
+        "description": "Anlat Bul ist das Spiel für deine nächste Party: Einer erklärt, spielt vor oder summt das Wort auf der Karte, die anderen raten, bevor die Zeit abläuft.\n\nDie Karten sind für dein Land geschrieben: Sänger, Rapper, Promis, Vereine, Serien, Memes und Essen, die alle kennen. Land wählen, Kategorien wählen, Teams bilden, los.\n\n• Erklären: Beschreib das Wort ohne die vier verbotenen. Das Mikrofon hört mit und summt, wenn dir eins rausrutscht.\n• Stirn: Halt das Handy an die Stirn. Nach rechts kippen = richtig, nach links = passen.\n• Sag laut „Tipp“ und das Handy gibt einen Hinweis, nie die Lösung: ein Lied zum Sänger, ein Spieler zum Verein.\n• Pantomime und Summen: vorspielen oder summen, ohne Worte.\n• Länderpakete mit aktuellen Karten in 8 Kategorien, je 30 Karten.\n• Wer ist der Spion?: Alle sehen das Wort, nur einer nicht. Ein Hinweis pro Person, dann abstimmen. Meine Wörter: Spielt mit eurer eigenen Liste.\n• Alle sieben Spiele und 4 Kategorien sind gratis. Das optionale Komplettpaket (Einmalkauf) bringt 4 weitere, darunter Partynacht (18+, mit Altersabfrage)."
       },
       "rating": null,
       "ratingCount": 0
@@ -549,6 +575,32 @@
         "name": "Fit: Block-Muster-Puzzle",
         "genre": "Games",
         "description": "Zieh eines von drei Teilen aufs Brett. Füll eine ganze Reihe oder Spalte und sie verschwindet. Irgendwo leuchtet ein Muster aus Feldern golden: Füll alle davon für einen großen Bonus.\n\nFit ist schnell gelernt und schwer wegzulegen. Kombos bis ×5, doppelte Punkte für einfarbige Reihen, goldene Felder, und Drehen, Hammer oder neue Teile, wenn das Brett voll wird.\n\n• Ziehen, ablegen, leeren: schnell gelernt\n• Ein leuchtendes Muster für große Boni\n• Drehen, Hammer und neue Teile in der Not\n• Ein Tagesrätsel mit denselben Teilen für alle\n• Bestenlisten für heute und alle Zeiten, ohne Konto\n• Steinfarben freischalten, keine Werbung, 70 Sprachen"
+      },
+      "rating": null,
+      "ratingCount": 0
+    },
+    {
+      "id": 6852810009,
+      "url": "https://apps.apple.com/app/id6852810009",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/39/8b/fe398be4-608e-0ad2-5876-caab38af3edd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-12-29T08:00:00Z",
+      "updated": "2026-12-29T18:21:45Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Unclaimed: Lost Bag Mysteries",
+        "genre": "Games",
+        "description": "Every bag down here belongs to somebody. Everybody at the window says it’s theirs. Open the bag and find out who is lying.\n\nTap the things in the bag and look closely. Find the sentence that doesn’t fit. Show the thing that proves it. Whoever is left at the end gets the bag.\n\n• 40 bags, 40 little stories\n• Lies that take two things to catch, and bags nobody owns\n• The story of bag 0001, from start to finish\n• Bag of the day: The same bag for everyone. A new one every day.\n• Walt’s logbook\n• No ads, works offline\n• Leaderboards (Game Center)\n\nThe first ten bags and the bag of the day are free. One purchase opens the other thirty. One-time purchase. No subscription. Yours on this Apple Account."
+      },
+      "en": {
+        "name": "Unclaimed: Lost Bag Mysteries",
+        "genre": "Games",
+        "description": "Every bag down here belongs to somebody. Everybody at the window says it’s theirs. Open the bag and find out who is lying.\n\nTap the things in the bag and look closely. Find the sentence that doesn’t fit. Show the thing that proves it. Whoever is left at the end gets the bag.\n\n• 40 bags, 40 little stories\n• Lies that take two things to catch, and bags nobody owns\n• The story of bag 0001, from start to finish\n• Bag of the day: The same bag for everyone. A new one every day.\n• Walt’s logbook\n• No ads, works offline\n• Leaderboards (Game Center)\n\nThe first ten bags and the bag of the day are free. One purchase opens the other thirty. One-time purchase. No subscription. Yours on this Apple Account."
+      },
+      "de": {
+        "name": "Unclaimed: Fundbüro-Rätsel",
+        "genre": "Games",
+        "description": "Jede Tasche hier unten gehört jemandem. Am Fenster sagen alle: „Meine!“ Öffne sie und finde heraus, wer lügt.\n\nTippe die Dinge in der Tasche an und schau genau hin. Finde den Satz, der nicht passt. Zeig das Ding, das die Lüge beweist. Wer am Ende übrig bleibt, bekommt die Tasche.\n\n• 40 Taschen, 40 kleine Geschichten\n• Lügen, für die man zwei Dinge braucht, und Taschen ohne Besitzer\n• Die Geschichte von Tasche 0001, von Anfang bis Ende\n• Tasche des Tages: Für alle dieselbe. Jeden Tag eine neue.\n• Walts Dienstbuch\n• Keine Werbung, läuft offline\n• Bestenlisten (Game Center)\n\nDie ersten zehn Taschen und die Tasche des Tages sind gratis. Ein Kauf öffnet die übrigen dreißig. Einmaliger Kauf. Kein Abo. Bleibt auf diesem Apple Account."
       },
       "rating": null,
       "ratingCount": 0
