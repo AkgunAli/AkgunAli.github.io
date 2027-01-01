@@ -1,6 +1,6 @@
 {
   "$comment": "OTOMATİK ÜRETİLİR — elle düzenlemeyin. scripts/build.mjs --sync tarafından App Store'dan çekilir. Kısa açıklama/isim değişiklikleri için data/appstore.json içindeki overrides alanını kullanın.",
-  "syncedAt": "2026-12-31T12:20:56.718Z",
+  "syncedAt": "2027-01-01T12:49:43.671Z",
   "developer": {
     "id": 1672967762,
     "name": "Ali Akgun",
@@ -60,30 +60,30 @@
       "ratingCount": 3
     },
     {
-      "id": 6759307332,
-      "url": "https://apps.apple.com/app/id6759307332",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/c1/8d/b2c18df2-24d5-0092-64db-354718108b0e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
-      "released": "2026-02-28T08:00:00Z",
-      "updated": "2026-02-28T09:07:45Z",
-      "version": "1.0",
+      "id": 6842317784,
+      "url": "https://apps.apple.com/app/id6842317784",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/59/4a/ca594a96-c7c5-4132-ee77-54eaa7240033/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "released": "2026-12-03T08:00:00Z",
+      "updated": "2026-12-31T10:03:04Z",
+      "version": "1.3",
       "price": 0,
       "tr": {
-        "name": "Milu FM: Radyo, MP3 Player, AI",
-        "genre": "Lifestyle",
-        "description": "Milu FM, müzik ve radyo deneyiminizi bir üst seviyeye taşıyan modern bir eğlence platformudur. İster dünyanın dört bir yanından canlı radyoları dinleyin, ister kendi müzik kütüphanenizi yönetin.\n\nÖne Çıkan Özellikler: • Binlerce Radyo İstasyonu: Yerel ve küresel binlerce canlı radyo yayınına anında ulaşın. • Yapay Zeka (AI) Desteği: Müzik asistanınızla sohbet edin, yeni şarkılar keşfedin ve müzik hakkında merak ettiklerinizi sorun. • Gelişmiş MP3 Çalar: Cihazınızdaki yerel müzikleri yüksek ses kalitesi ve şık bir arayüzle dinleyin. • Kişiselleştirilmiş Liste: Favori istasyonlarınızı kaydedin, dinleme kuyruğunuzu kolayca yönetin.\n\nModern tasarımı ve kullanıcı dostu arayüzüyle Milu FM, her anınıza eşlik etmek için tasarlandı. Hemen indirin ve kesintisiz müziğin keyfini çıkarın!"
+        "name": "Anlat Bul: Party Game",
+        "genre": "Games",
+        "description": "Anlat Bul is the game for your next party: one player describes, acts out or hums the word on the card, the others shout guesses before the clock runs out.\n\nThe cards are written for your country: the singers, rappers, celebrities, teams, shows, memes and food everyone around you knows. Pick a country, pick categories, split into teams and play.\n\n• Describe: explain the word without the four forbidden ones. The microphone listens and buzzes when you slip.\n• Forehead: hold the phone to your forehead. Tilt right for correct, left to pass.\n• Say \"hint\" out loud and the phone gives a clue, never the answer: a song for a singer, a player for a team.\n• Charades and Hum it: act it out or hum it, no words allowed.\n• Country packs with current cards in 8 categories, 30 cards each.\n• Imposter: everyone sees the word except one player. One clue each, then vote. My words: play with your own list.\n• All seven games and 4 categories are free. An optional one-time purchase, the Full Pack, adds 4 more categories, including Party Night (18+, asks your age first)."
       },
       "en": {
-        "name": "Milu FM: Radyo, MP3 Player, AI",
-        "genre": "Lifestyle",
-        "description": "Milu FM, müzik ve radyo deneyiminizi bir üst seviyeye taşıyan modern bir eğlence platformudur. İster dünyanın dört bir yanından canlı radyoları dinleyin, ister kendi müzik kütüphanenizi yönetin.\n\nÖne Çıkan Özellikler: • Binlerce Radyo İstasyonu: Yerel ve küresel binlerce canlı radyo yayınına anında ulaşın. • Yapay Zeka (AI) Desteği: Müzik asistanınızla sohbet edin, yeni şarkılar keşfedin ve müzik hakkında merak ettiklerinizi sorun. • Gelişmiş MP3 Çalar: Cihazınızdaki yerel müzikleri yüksek ses kalitesi ve şık bir arayüzle dinleyin. • Kişiselleştirilmiş Liste: Favori istasyonlarınızı kaydedin, dinleme kuyruğunuzu kolayca yönetin.\n\nModern tasarımı ve kullanıcı dostu arayüzüyle Milu FM, her anınıza eşlik etmek için tasarlandı. Hemen indirin ve kesintisiz müziğin keyfini çıkarın!"
+        "name": "Anlat Bul: Party Game",
+        "genre": "Games",
+        "description": "Anlat Bul is the game for your next party: one player describes, acts out or hums the word on the card, the others shout guesses before the clock runs out.\n\nThe cards are written for your country: the singers, rappers, celebrities, teams, shows, memes and food everyone around you knows. Pick a country, pick categories, split into teams and play.\n\n• Describe: explain the word without the four forbidden ones. The microphone listens and buzzes when you slip.\n• Forehead: hold the phone to your forehead. Tilt right for correct, left to pass.\n• Say \"hint\" out loud and the phone gives a clue, never the answer: a song for a singer, a player for a team.\n• Charades and Hum it: act it out or hum it, no words allowed.\n• Country packs with current cards in 8 categories, 30 cards each.\n• Imposter: everyone sees the word except one player. One clue each, then vote. My words: play with your own list.\n• All seven games and 4 categories are free. An optional one-time purchase, the Full Pack, adds 4 more categories, including Party Night (18+, asks your age first)."
       },
       "de": {
-        "name": "Milu FM: Radyo, MP3 Player, AI",
-        "genre": "Lifestyle",
-        "description": "Milu FM, müzik ve radyo deneyiminizi bir üst seviyeye taşıyan modern bir eğlence platformudur. İster dünyanın dört bir yanından canlı radyoları dinleyin, ister kendi müzik kütüphanenizi yönetin.\n\nÖne Çıkan Özellikler: • Binlerce Radyo İstasyonu: Yerel ve küresel binlerce canlı radyo yayınına anında ulaşın. • Yapay Zeka (AI) Desteği: Müzik asistanınızla sohbet edin, yeni şarkılar keşfedin ve müzik hakkında merak ettiklerinizi sorun. • Gelişmiş MP3 Çalar: Cihazınızdaki yerel müzikleri yüksek ses kalitesi ve şık bir arayüzle dinleyin. • Kişiselleştirilmiş Liste: Favori istasyonlarınızı kaydedin, dinleme kuyruğunuzu kolayca yönetin.\n\nModern tasarımı ve kullanıcı dostu arayüzüyle Milu FM, her anınıza eşlik etmek için tasarlandı. Hemen indirin ve kesintisiz müziğin keyfini çıkarın!"
+        "name": "Anlat Bul: Party Game",
+        "genre": "Games",
+        "description": "Anlat Bul ist das Spiel für deine nächste Party: Einer erklärt, spielt vor oder summt das Wort auf der Karte, die anderen raten, bevor die Zeit abläuft.\n\nDie Karten sind für dein Land geschrieben: Sänger, Rapper, Promis, Vereine, Serien, Memes und Essen, die alle kennen. Land wählen, Kategorien wählen, Teams bilden, los.\n\n• Erklären: Beschreib das Wort ohne die vier verbotenen. Das Mikrofon hört mit und summt, wenn dir eins rausrutscht.\n• Stirn: Halt das Handy an die Stirn. Nach rechts kippen = richtig, nach links = passen.\n• Sag laut „Tipp“ und das Handy gibt einen Hinweis, nie die Lösung: ein Lied zum Sänger, ein Spieler zum Verein.\n• Pantomime und Summen: vorspielen oder summen, ohne Worte.\n• Länderpakete mit aktuellen Karten in 8 Kategorien, je 30 Karten.\n• Wer ist der Spion?: Alle sehen das Wort, nur einer nicht. Ein Hinweis pro Person, dann abstimmen. Meine Wörter: Spielt mit eurer eigenen Liste.\n• Alle sieben Spiele und 4 Kategorien sind gratis. Das optionale Komplettpaket (Einmalkauf) bringt 4 weitere, darunter Partynacht (18+, mit Altersabfrage)."
       },
-      "rating": 5,
-      "ratingCount": 2
+      "rating": null,
+      "ratingCount": 0
     },
     {
       "id": 6759639265,
@@ -110,6 +110,32 @@
       },
       "rating": 5,
       "ratingCount": 4
+    },
+    {
+      "id": 6759307332,
+      "url": "https://apps.apple.com/app/id6759307332",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/c1/8d/b2c18df2-24d5-0092-64db-354718108b0e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
+      "released": "2026-02-28T08:00:00Z",
+      "updated": "2026-02-28T09:07:45Z",
+      "version": "1.0",
+      "price": 0,
+      "tr": {
+        "name": "Milu FM: Radyo, MP3 Player, AI",
+        "genre": "Lifestyle",
+        "description": "Milu FM, müzik ve radyo deneyiminizi bir üst seviyeye taşıyan modern bir eğlence platformudur. İster dünyanın dört bir yanından canlı radyoları dinleyin, ister kendi müzik kütüphanenizi yönetin.\n\nÖne Çıkan Özellikler: • Binlerce Radyo İstasyonu: Yerel ve küresel binlerce canlı radyo yayınına anında ulaşın. • Yapay Zeka (AI) Desteği: Müzik asistanınızla sohbet edin, yeni şarkılar keşfedin ve müzik hakkında merak ettiklerinizi sorun. • Gelişmiş MP3 Çalar: Cihazınızdaki yerel müzikleri yüksek ses kalitesi ve şık bir arayüzle dinleyin. • Kişiselleştirilmiş Liste: Favori istasyonlarınızı kaydedin, dinleme kuyruğunuzu kolayca yönetin.\n\nModern tasarımı ve kullanıcı dostu arayüzüyle Milu FM, her anınıza eşlik etmek için tasarlandı. Hemen indirin ve kesintisiz müziğin keyfini çıkarın!"
+      },
+      "en": {
+        "name": "Milu FM: Radyo, MP3 Player, AI",
+        "genre": "Lifestyle",
+        "description": "Milu FM, müzik ve radyo deneyiminizi bir üst seviyeye taşıyan modern bir eğlence platformudur. İster dünyanın dört bir yanından canlı radyoları dinleyin, ister kendi müzik kütüphanenizi yönetin.\n\nÖne Çıkan Özellikler: • Binlerce Radyo İstasyonu: Yerel ve küresel binlerce canlı radyo yayınına anında ulaşın. • Yapay Zeka (AI) Desteği: Müzik asistanınızla sohbet edin, yeni şarkılar keşfedin ve müzik hakkında merak ettiklerinizi sorun. • Gelişmiş MP3 Çalar: Cihazınızdaki yerel müzikleri yüksek ses kalitesi ve şık bir arayüzle dinleyin. • Kişiselleştirilmiş Liste: Favori istasyonlarınızı kaydedin, dinleme kuyruğunuzu kolayca yönetin.\n\nModern tasarımı ve kullanıcı dostu arayüzüyle Milu FM, her anınıza eşlik etmek için tasarlandı. Hemen indirin ve kesintisiz müziğin keyfini çıkarın!"
+      },
+      "de": {
+        "name": "Milu FM: Radyo, MP3 Player, AI",
+        "genre": "Lifestyle",
+        "description": "Milu FM, müzik ve radyo deneyiminizi bir üst seviyeye taşıyan modern bir eğlence platformudur. İster dünyanın dört bir yanından canlı radyoları dinleyin, ister kendi müzik kütüphanenizi yönetin.\n\nÖne Çıkan Özellikler: • Binlerce Radyo İstasyonu: Yerel ve küresel binlerce canlı radyo yayınına anında ulaşın. • Yapay Zeka (AI) Desteği: Müzik asistanınızla sohbet edin, yeni şarkılar keşfedin ve müzik hakkında merak ettiklerinizi sorun. • Gelişmiş MP3 Çalar: Cihazınızdaki yerel müzikleri yüksek ses kalitesi ve şık bir arayüzle dinleyin. • Kişiselleştirilmiş Liste: Favori istasyonlarınızı kaydedin, dinleme kuyruğunuzu kolayca yönetin.\n\nModern tasarımı ve kullanıcı dostu arayüzüyle Milu FM, her anınıza eşlik etmek için tasarlandı. Hemen indirin ve kesintisiz müziğin keyfini çıkarın!"
+      },
+      "rating": 5,
+      "ratingCount": 2
     },
     {
       "id": 6768466757,
@@ -471,32 +497,6 @@
         "name": "Maple Hollow: Krimi-Rätsel",
         "genre": "Games",
         "description": "In Maple Hollow ist schon wieder etwas verschwunden.\n\nDer preisgekrönte Kuchen ist vom Jahrmarkt verschwunden. Das Trinkgeldglas im Diner ist leer. Jemand hat Gus’ Preiskuh mit lila Punkten bemalt. Jeder, der dabei war, hat eine Geschichte: wo er um drei Uhr war, was er im Regen gesehen hat, für wen er sich verbürgt. Aber nicht alle sagen die Wahrheit.\n\nMaple Hollow ist ein gemütliches Logikrätsel. Ehrliche Leute sagen immer die Wahrheit. Der Dieb lügt immer, und ein paar Freunde lügen auch, um jemanden zu decken. Deine Aufgabe: herausfinden, wer ehrlich ist, wer lügt und wer es war.\n\nSO FUNKTIONIERT’S\n• Du beginnst mit einem ehrlichen Zeugen und seiner Aussage.\n• Stemple jemanden als EHRLICH oder LÜGNER, sobald die Aussagen es beweisen, und seine eigene Aussage wird frei.\n• Erwisch einen Lügner und dreh seine Worte um: Das Gegenteil stimmt.\n• Jedes Gesicht ist ein Beweis. Hüte, Brillen, Bärte und Schürzen zählen, und jede Reihe ist ein Ort in der Stadt.\n• Wenn die Aussagen beweisen, wer es war, beschuldige den Dieb und schließe den Fall.\n\nKEIN RATEN\nJeder Fall wird so gebaut und geprüft, dass er genau eine Lösung hat, die du allein mit Logik erreichst. Raten ist gesperrt, also ist jeder Stempel ein kleines „Aha!“.\n\nJEDEN TAG EIN NEUES RÄTSEL\n• Tagesfall: für alle gleich, mit 9 Verdächtigen. Halte deine Serie.\n• Schwerer Fall: 16 Verdächtige und ausweichende Aussagen.\n• Expertenfall: 16 Verdächtige, 6 Lügner, keine leichten Hinweise.\n• Übung: endlos neue Fälle in der Schwierigkeit deiner Wahl.\n\nWAHRE FÄLLE\nEinmal im Jahr veranstaltet die Historische Gesellschaft von Maple Hollow die Rätselnacht: 48 berühmte wahre Rätsel aus 23 Ländern, nachgespielt von den Leuten im Ort. Ein gestohlenes Meisterwerk, eine 100-Kilo-Goldmünze, ein verschwundener WM-Pokal, ein Schimpanse, der die Kritiker täuschte... Drei Fälle sind gratis, ein einziger Kauf schaltet den Rest für immer frei. Löse jeden Fall, lies, was wirklich geschah, und sammle für jedes Land einen Stempel in deinem Detektivpass.\n\nEINE STADT VOLLER CHARAKTERE\nBäckerin Martha, Mechaniker Hank, Hilfssheriff Lyle und der Rest von Maple Hollow blinzeln, reden, lächeln und schwitzen, während du sie verhörst. Jeder Stempel landet mit einem satten Knall, und jeder Fall endet mit einem Geständnis.\n\nRuhig und gemütlich: keine Werbung, kein Konto, keine Datenerfassung, und es läuft komplett offline.\n\nTÄGLICHE ERINNERUNG\nSchalte einen sanften Hinweis um 9:00 ein, wenn der neue Fall bereit ist. Er ist aus, bis du ihn einschaltest."
-      },
-      "rating": null,
-      "ratingCount": 0
-    },
-    {
-      "id": 6842317784,
-      "url": "https://apps.apple.com/app/id6842317784",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/59/4a/ca594a96-c7c5-4132-ee77-54eaa7240033/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
-      "released": "2026-12-03T08:00:00Z",
-      "updated": "2026-12-31T10:03:04Z",
-      "version": "1.3",
-      "price": 0,
-      "tr": {
-        "name": "Anlat Bul: Party Game",
-        "genre": "Games",
-        "description": "Anlat Bul is the game for your next party: one player describes, acts out or hums the word on the card, the others shout guesses before the clock runs out.\n\nThe cards are written for your country: the singers, rappers, celebrities, teams, shows, memes and food everyone around you knows. Pick a country, pick categories, split into teams and play.\n\n• Describe: explain the word without the four forbidden ones. The microphone listens and buzzes when you slip.\n• Forehead: hold the phone to your forehead. Tilt right for correct, left to pass.\n• Say \"hint\" out loud and the phone gives a clue, never the answer: a song for a singer, a player for a team.\n• Charades and Hum it: act it out or hum it, no words allowed.\n• Country packs with current cards in 8 categories, 30 cards each.\n• Imposter: everyone sees the word except one player. One clue each, then vote. My words: play with your own list.\n• All seven games and 4 categories are free. An optional one-time purchase, the Full Pack, adds 4 more categories, including Party Night (18+, asks your age first)."
-      },
-      "en": {
-        "name": "Anlat Bul: Party Game",
-        "genre": "Games",
-        "description": "Anlat Bul is the game for your next party: one player describes, acts out or hums the word on the card, the others shout guesses before the clock runs out.\n\nThe cards are written for your country: the singers, rappers, celebrities, teams, shows, memes and food everyone around you knows. Pick a country, pick categories, split into teams and play.\n\n• Describe: explain the word without the four forbidden ones. The microphone listens and buzzes when you slip.\n• Forehead: hold the phone to your forehead. Tilt right for correct, left to pass.\n• Say \"hint\" out loud and the phone gives a clue, never the answer: a song for a singer, a player for a team.\n• Charades and Hum it: act it out or hum it, no words allowed.\n• Country packs with current cards in 8 categories, 30 cards each.\n• Imposter: everyone sees the word except one player. One clue each, then vote. My words: play with your own list.\n• All seven games and 4 categories are free. An optional one-time purchase, the Full Pack, adds 4 more categories, including Party Night (18+, asks your age first)."
-      },
-      "de": {
-        "name": "Anlat Bul: Party Game",
-        "genre": "Games",
-        "description": "Anlat Bul ist das Spiel für deine nächste Party: Einer erklärt, spielt vor oder summt das Wort auf der Karte, die anderen raten, bevor die Zeit abläuft.\n\nDie Karten sind für dein Land geschrieben: Sänger, Rapper, Promis, Vereine, Serien, Memes und Essen, die alle kennen. Land wählen, Kategorien wählen, Teams bilden, los.\n\n• Erklären: Beschreib das Wort ohne die vier verbotenen. Das Mikrofon hört mit und summt, wenn dir eins rausrutscht.\n• Stirn: Halt das Handy an die Stirn. Nach rechts kippen = richtig, nach links = passen.\n• Sag laut „Tipp“ und das Handy gibt einen Hinweis, nie die Lösung: ein Lied zum Sänger, ein Spieler zum Verein.\n• Pantomime und Summen: vorspielen oder summen, ohne Worte.\n• Länderpakete mit aktuellen Karten in 8 Kategorien, je 30 Karten.\n• Wer ist der Spion?: Alle sehen das Wort, nur einer nicht. Ein Hinweis pro Person, dann abstimmen. Meine Wörter: Spielt mit eurer eigenen Liste.\n• Alle sieben Spiele und 4 Kategorien sind gratis. Das optionale Komplettpaket (Einmalkauf) bringt 4 weitere, darunter Partynacht (18+, mit Altersabfrage)."
       },
       "rating": null,
       "ratingCount": 0
